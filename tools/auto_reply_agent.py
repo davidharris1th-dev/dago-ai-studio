@@ -18,7 +18,7 @@ Stdlib only.
 
 Env:
   MISTRAL_API_KEY    required (gateway + chat completions)
-  GMAIL_CREDENTIALS  comma separated, default all three mailboxes
+  GMAIL_CREDENTIALS  comma separated, default the connected mailbox
   REPLY_CAP          max replies per run, default 12
   REPLY_DRY_RUN      set to 1 to classify and draft but not send
 """
@@ -35,7 +35,7 @@ SUPP_F = os.path.join(TOOLS, "suppression_list.json")
 LOG_F = os.path.join(TOOLS, "auto_reply_log.csv")
 REPORT_F = os.path.join(TOOLS, "auto_reply_report.json")
 MAILBOXES = [m.strip() for m in os.environ.get(
-    "GMAIL_CREDENTIALS", "gmail_cred11788539,irebamiwaree,shopify").split(",") if m.strip()]
+    "GMAIL_CREDENTIALS", "gmail_cred48522689").split(",") if m.strip()]
 REPLY_CAP = int(os.environ.get("REPLY_CAP", "12"))
 DRY_RUN = os.environ.get("REPLY_DRY_RUN", "") == "1"
 OUR_MARKERS = ("nicostudioglobal.ai@gmail.com", "irebamiwaree", "shopify", "noreply")

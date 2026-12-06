@@ -23,7 +23,7 @@ jobs:
       - name: Send batch (ramp cap, timezone-gated, MX-verified, SB7 template)
         env:
           MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
-          GMAIL_CREDENTIAL: gmail_cred11788539
+          GMAIL_CREDENTIAL: gmail_cred48522689
           TEST_SEND_TO: ${{ github.event.inputs.test_send_to }}
         run: python tools/cold_sender_bot.py
       - name: Commit send log

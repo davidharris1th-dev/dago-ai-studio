@@ -26,7 +26,7 @@ TARGETS_F = os.path.join(BASE, "followup_targets.json")
 LOG_F = os.path.join(BASE, "followup_log.csv")
 SUPP_F = os.path.join(BASE, "suppression_list.json")
 API = "https://api.mistral.ai/v1/connectors/gmail/tools/send_email/call"
-MAILBOXES = ["gmail_cred11788539", "irebamiwaree", "shopify"]
+MAILBOXES = ["gmail_cred48522689"]
 DAILY_CAP = 100
 CTX = ssl.create_default_context(); CTX.check_hostname = False; CTX.verify_mode = ssl.CERT_NONE
 OUR_MARKERS = ("nicostudioglobal.ai@gmail.com", "irebamiwaree", "shopify", "noreply")

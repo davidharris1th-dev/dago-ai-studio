@@ -2,7 +2,7 @@
 """Cold Sender Bot v2: unattended cold outreach with ramp + mailbox rotation.
 
 Sends via the Mistral Gmail gateway, rotating across 3 mailboxes
-(nico default, irebamiwaree, shopify) so no single mailbox exceeds ~170/day.
+(single mailbox (gmail_cred48522689) until more mailboxes are connected in Studio.
 
 Daily cap RAMP (protects deliverability, reaches 500/day):
   Ramp restarts at 40 on RAMP_START_DATE, then +60 per day, hard ceiling 500.
@@ -25,7 +25,7 @@ LEADS_F = os.path.join(BASE, "apify_leads.json")
 LOG_F = os.path.join(BASE, "cold_sent_log.csv")
 SUPP_F = os.path.join(BASE, "suppression_list.json")
 API = "https://api.mistral.ai/v1/connectors/gmail/tools/send_email/call"
-MAILBOXES = ["gmail_cred11788539", "irebamiwaree", "shopify"]
+MAILBOXES = ["gmail_cred48522689"]
 PER_MAILBOX_CAP = 170
 HARD_CEILING = 500
 DAILY_OVERRIDES = {}

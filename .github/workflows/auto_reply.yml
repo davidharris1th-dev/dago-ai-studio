@@ -18,7 +18,7 @@ jobs:
       - name: Sweep, think, reply
         env:
           MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
-          GMAIL_CREDENTIALS: "gmail_cred11788539,irebamiwaree,shopify"
+          GMAIL_CREDENTIALS: "gmail_cred48522689"
           REPLY_CAP: "12"
         run: python tools/auto_reply_agent.py
       - name: Commit reply log

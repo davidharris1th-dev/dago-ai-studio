@@ -11,13 +11,13 @@ Stdout report + tools/lead_replies_report.json. Stdlib only, no pip installs.
 
 Env:
   MISTRAL_API_KEY   required
-  GMAIL_CREDENTIAL  optional, default gmail_cred11788539 (nico default mailbox)
+  GMAIL_CREDENTIAL  optional, default gmail_cred48522689 (connected mailbox)
 """
 import json, os, re, sys, time, urllib.request, urllib.error
 from datetime import datetime, timezone
 
 API = "https://api.mistral.ai/v1/connectors/gmail/tools/search_threads/call"
-CREDENTIAL = os.environ.get("GMAIL_CREDENTIAL", "gmail_cred11788539")
+CREDENTIAL = os.environ.get("GMAIL_CREDENTIAL", "gmail_cred48522689")
 OUT = os.path.join(os.path.dirname(__file__), "lead_replies_report.json")
 
 MARKETING_PAT = re.compile(
