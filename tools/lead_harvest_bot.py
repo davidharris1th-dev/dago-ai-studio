@@ -98,13 +98,35 @@ DESC_RE = re.compile(r'<td class="text-base-content/70">([^<]+)</td>')
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"}
 CTX = ssl.create_default_context(); CTX.check_hostname = False; CTX.verify_mode = ssl.CERT_NONE
 
+def strip_www(dom):
+    """Drop a leading www. WITHOUT lstrip, which eats any leading w/. chars
+    (woodwick.com became oodwick.com)."""
+    return dom[4:] if dom.startswith("www.") else dom
+
 def get(url, timeout=20, limit=900000):
     req = urllib.request.Request(url, headers=UA)
     with urllib.request.urlopen(req, timeout=timeout, context=CTX) as r:
         return r.read(limit).decode("utf-8", "ignore")
 
+def mx_ok_doh(domain):
+    """DNS-over-HTTPS MX fallback for networks where UDP:53 is blocked."""
+    for url in (f"https://dns.google/resolve?name={domain}&type=MX",
+                f"https://cloudflare-dns.com/dns-query?name={domain}&type=MX"):
+        try:
+            req = urllib.request.Request(url, headers={"accept": "application/dns-json",
+                                                       "User-Agent": UA["User-Agent"]})
+            with urllib.request.urlopen(req, timeout=10, context=CTX) as r:
+                data = json.loads(r.read().decode())
+            if any(a.get("type") == 15 for a in (data.get("Answer") or [])):
+                return True
+        except Exception:
+            continue
+    return False
+
 def mx_ok(email):
-    dom = email.split("@")[-1]
+    dom = email.split("@")[-1].strip().lower()
+    if not dom or "." not in dom:
+        return False
     for server in ("8.8.8.8", "1.1.1.1", "9.9.9.9"):
         try:
             q = (b"\x12\x34\x01\x00\x00\x01\x00\x00\x00\x00\x00\x00" +
@@ -117,7 +139,7 @@ def mx_ok(email):
                 return True
         except Exception:
             continue
-    return False
+    return mx_ok_doh(dom)
 
 # User-selected core niche: candles and home, first in every rotation.
 # Expanded with verified-live product niches to feed the 500/day send
@@ -208,7 +230,7 @@ def rows_from(page):
         m = re.search(r'<td class="whitespace-nowrap text-base-content/70">([A-Z]{2})</td>', tr)
         country = m.group(1) if m else ""
         d = DESC_RE.search(tr)
-        out.append((dom.group(1).lower().lstrip("www."), (html.unescape(d.group(1).strip()) if d else ""), country))
+        out.append((strip_www(dom.group(1).lower()), (html.unescape(d.group(1).strip()) if d else ""), country))
     return out
 
 def site_probe(domain):
@@ -237,11 +259,12 @@ def main():
     print(f"LEAD HARVEST {datetime.now(timezone.utc):%Y-%m-%d %H:%M UTC} | max sites {MAX_SITES}")
     queue = json.load(open(QUEUE_F))
     q_emails = {l.get("email", "").lower() for l in queue if l.get("email")}
-    q_doms = {(l.get("site") or "").split("//")[-1].split("/")[0].lstrip("www.").lower() for l in queue}
+    q_doms = {strip_www((l.get("site") or "").split("//")[-1].split("/")[0].lower()) for l in queue}
     sent = set()
     if os.path.exists(LOG_F):
         for row in csv_reader():
             sent.add(row[1].lower())
+    sent_doms = {e.split("@")[-1] for e in sent if "@" in e}
     supp = json.load(open(SUPP_F))
     s_emails = {e.lower() for e in supp.get("emails", [])}
     s_doms = {d.lower() for d in supp.get("domains", [])}
@@ -269,7 +292,7 @@ def main():
             if dom in q_doms or any(dom == d or dom.endswith("." + d) for d in s_doms):
                 continue
             base = dom.split("//")[-1].split("/")[0]
-            if base in sent or any(e == f"?@{base}" for e in []) or base in q_doms:
+            if base in sent_doms or base in q_doms or dom in sent_doms:
                 continue
             candidates.append({"domain": base, "desc": desc, "platform": src["platform"]})
     print(f"directory US candidates: {len(candidates)}")

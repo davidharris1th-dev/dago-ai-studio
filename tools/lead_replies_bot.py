@@ -126,10 +126,12 @@ def main():
                 continue
             if msg.get("sender") == "nicostudioglobal.ai@gmail.com":
                 continue
+            if "SENT" in (msg.get("labelIds") or []):
+                continue
             snip = msg.get("snippet") or ""
             tag = "AUTO-REPLY" if "automated response" in snip.lower() else "HUMAN"
             report["replies"].append({
-                "thread": t["id"], "msg": msg["id"], "from": sender,
+                "thread": t.get("id"), "msg": msg.get("id"), "from": sender,
                 "tag": tag,
                 "subject": subj, "date": msg.get("date"),
                 "snippet": snip[:160]})

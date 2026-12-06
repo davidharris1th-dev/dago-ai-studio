@@ -11,7 +11,7 @@ Rules carried over from the cold sender:
   - no em/en dashes, no $ (asserted)
   - plain text sign-off, no signature card
   - per-lead try/except, one bad row never kills the run
-  - daily cap 100 across 3 mailboxes (rotation), logged to followup_log.csv
+  - daily cap 100 through the connected mailbox, logged to followup_log.csv
 
 Env: MISTRAL_API_KEY (repo secret).
 """
@@ -89,6 +89,15 @@ def gw_thread(key, credential, thread_id):
         return None
 
 
+def is_us(m):
+    """True when a message was sent by us. Label check first: Gmail marks
+    every message sent by this account with the SENT label, which works no
+    matter which mailbox credential is active; address markers are fallback."""
+    if "SENT" in (m.get("labelIds") or []):
+        return True
+    sender = (m.get("sender") or "").lower()
+    return any(mk in sender for mk in OUR_MARKERS)
+
 def thread_messages(msgs):
     """Normalize gateway messages into brain digest rows (oldest first)."""
     out = []
@@ -96,7 +105,7 @@ def thread_messages(msgs):
         sender = (m.get("sender") or "").lower()
         if "mailer-daemon" in sender:
             who = "other"
-        elif any(mk in sender for mk in OUR_MARKERS):
+        elif is_us(m):
             who = "us"
         else:
             who = "lead"
@@ -151,7 +160,11 @@ def gw_send(key, credential, to, subject, html, reply_to_msg_id):
                 return json.loads(r.read())
         except urllib.error.HTTPError as e:
             if e.code == 401:
-                sys.exit("FATAL: 401 Unauthorized, key problem.")
+                try:
+                    detail = e.read().decode("utf-8", "ignore")[:500]
+                except Exception:
+                    detail = "(no body)"
+                sys.exit(f"FATAL: 401 Unauthorized. API said: {detail}")
             last = e
             time.sleep(20 * (attempt + 1))
         except Exception as e:
@@ -176,6 +189,13 @@ def build_msg(name, brand):
     return ('<div style="font-family:Tahoma,Verdana,sans-serif;font-size:14px;line-height:22px;'
             'color:#000000">' + body + "</div>")
 
+
+def ref_of(res):
+    """Best-effort gateway reference from a send response, never raises."""
+    try:
+        return res["content"][0]["text"][:50]
+    except Exception:
+        return ""
 
 def load_log():
     done, n_today, mb_today = set(), 0, {m: 0 for m in MAILBOXES}
@@ -219,7 +239,10 @@ def main():
         if email in supp_emails or any(email.endswith("@" + d) or email.endswith("." + d) for d in supp_domains):
             rows.append([datetime.now(timezone.utc).isoformat(), email, brand, "SUPPRESSED", "", ""])
             continue
-        domain = email.split("@")[1]
+        domain = email.split("@")[-1]
+        if not domain or "." not in domain:
+            rows.append([datetime.now(timezone.utc).isoformat(), email, brand, "BAD_EMAIL", "", ""])
+            continue
         if not mx_ok(domain):
             rows.append([datetime.now(timezone.utc).isoformat(), email, brand, "MX_DEAD", "", ""])
             print(f"  MX DEAD {email}")
@@ -267,7 +290,7 @@ def main():
         res = gw_send(key, mailbox, email, subject, html, t.get("msgId") or t.get("threadId"))
         status = "SENT" if res else "SEND_FAILED"
         rows.append([datetime.now(timezone.utc).isoformat(), email, brand, status,
-                     (res["content"][0]["text"][:50] if res else ""), mailbox])
+                     ref_of(res), mailbox])
         if res:
             done.add(email); quota -= 1; sent_count += 1; mb_today[mailbox] += 1
             print(f"  [{mailbox[:14]}] SENT {brand[:32]:32s} {email}")

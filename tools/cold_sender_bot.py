@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """Cold Sender Bot v2: unattended cold outreach with ramp + mailbox rotation.
 
-Sends via the Mistral Gmail gateway, rotating across 3 mailboxes
-(single mailbox (gmail_cred48522689) until more mailboxes are connected in Studio.
+Sends via the Mistral Gmail gateway through the connected Studio mailbox
+(gmail_cred48522689 until more mailboxes are connected in Studio).
 
 Daily cap RAMP (protects deliverability, reaches 500/day):
-  Ramp restarts at 40 on RAMP_START_DATE, then +60 per day, hard ceiling 500.
+  Ramp restarts at 40 on RAMP_START_DATE, then +90 per day, hard ceiling 500.
   Send counter: tools/cold_sent_log.csv (mailbox column added in v2).
 
 Every send: MX-verified, SB7 compressed template, plain text sign-off,
@@ -88,6 +88,13 @@ def daily_cap():
 def per_mailbox_cap():
     today = datetime.now(timezone.utc).date().isoformat()
     return PER_MAILBOX_OVERRIDES.get(today, PER_MAILBOX_CAP)
+
+def ref_of(res):
+    """Best-effort gateway reference from a send response, never raises."""
+    try:
+        return res["content"][0]["text"][:50]
+    except Exception:
+        return ""
 
 def gw_send(key, credential, to, subject, html):
     payload = {"credentialsName": credential,
@@ -220,7 +227,7 @@ def test_send(key):
     with open(LOG_F, "a", newline="") as f:
         w = csv.writer(f)
         w.writerow([datetime.now(timezone.utc).isoformat(), to, "TEST SEND", status,
-                    (res["content"][0]["text"][:50] if res else ""), MAILBOXES[0], "TEST"])
+                    ref_of(res), MAILBOXES[0], "TEST"])
     print(f"TEST SEND -> {to}: {status}")
     return True
 
@@ -303,7 +310,7 @@ def main():
             print(f"  send error: {e}")
         status = "SENT" if res else "SEND_FAILED"
         rows.append([datetime.now(timezone.utc).isoformat(), email, name, status,
-                     (res["content"][0]["text"][:50] if res else ""), mailbox, state])
+                     ref_of(res), mailbox, state])
         if res:
             sent.add(email); quota -= 1; mb_today[mailbox] += 1
             print(f"  [{mailbox[:14]}] SENT {name[:30]:30s} {email} [{state}]")

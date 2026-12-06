@@ -91,6 +91,15 @@ def gw(tool, arguments, key, credential):
         return body
 
 
+def is_us(m):
+    """True when a message was sent by us. Gmail marks everything this account
+    sent with the SENT label, which works no matter which mailbox credential
+    is active; the address markers are only a fallback."""
+    if "SENT" in (m.get("labelIds") or []):
+        return True
+    sender = (m.get("sender") or "").lower()
+    return any(mk in sender for mk in OUR_MARKERS)
+
 def threads(query, key, credential):
     out, token = [], None
     while True:
@@ -235,7 +244,10 @@ def msg_text(msg):
 def main():
     key = get_key()
     now = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
-    playbook = open(PLAYBOOK_F, encoding="utf-8").read()
+    try:
+        playbook = open(PLAYBOOK_F, encoding="utf-8").read()
+    except OSError as e:
+        sys.exit(f"FATAL: cannot read {PLAYBOOK_F}: {e}")
     answered = load_log()
     supp, s_emails, s_doms = load_supp()
     report = {"run": now, "dry_run": DRY_RUN, "bounces": {}, "replied": [],
@@ -245,7 +257,12 @@ def main():
 
     for mailbox in MAILBOXES:
         print(f"== mailbox {mailbox} ==")
-        bthreads = threads("from:mailer-daemon newer_than:2d", key, mailbox)
+        try:
+            bthreads = threads("from:mailer-daemon newer_than:2d", key, mailbox)
+            rthreads = threads("in:inbox newer_than:2d -from:mailer-daemon", key, mailbox)
+        except urllib.error.HTTPError as e:
+            sys.exit(f"FATAL: gateway returned {e.code} on mailbox {mailbox}. "
+                     f"Check the MISTRAL_API_KEY secret and the credential name. Detail: {e}")
         perm = []
         for t in bthreads:
             for msg in (t.get("messages") or []):
@@ -262,10 +279,8 @@ def main():
             report["suppressed"].extend(perm)
             print(f"  suppressed {len(perm)} permanent bounces")
 
-        rthreads = threads("in:inbox newer_than:2d -from:mailer-daemon", key, mailbox)
         for t in rthreads:
-            msgs = [m for m in (t.get("messages") or [])
-                    if not any(mk in (m.get("sender") or "") for mk in OUR_MARKERS)]
+            msgs = [m for m in (t.get("messages") or []) if not is_us(m)]
             if not msgs:
                 continue
             last = msgs[-1]
@@ -300,7 +315,7 @@ def main():
                 snd = (m2.get("sender") or "").lower()
                 if "mailer-daemon" in snd:
                     who = "other"
-                elif any(mk in snd for mk in OUR_MARKERS):
+                elif is_us(m2):
                     who = "us"
                 else:
                     who = "lead"
