@@ -1,5 +1,5 @@
 {
- "harvested_utc": "2026-12-06T19:52:55.979146+00:00",
+ "harvested_utc": "2026-12-06T19:55:57.096312+00:00",
  "sources": [
   {
    "url": "https://www.eachspy.com/woocommerce/stores/",
@@ -54,226 +54,237 @@
  ],
  "new_leads": [
   {
-   "name": "Sand + Fog - Investment in Relaxation",
-   "site": "https://sandandfoghome.com/",
-   "email": "customerservice@sandandfog.com",
+   "name": "CoSM Shop",
+   "site": "https://shop.cosm.org/",
+   "email": "support@cosm.org",
    "category": "shopify store",
-   "city": "CA"
+   "city": ""
+  },
+  {
+   "name": "American Carnival Mart",
+   "site": "https://funcarnival.com/",
+   "email": "info@funcarnival.com",
+   "category": "shopify store",
+   "city": ""
+  },
+  {
+   "name": "South's Largest Christmas Shopping Village \u2013 Christmas Place",
+   "site": "https://christmasplace.com/",
+   "email": "santa@christmasplace.com",
+   "category": "shopify store",
+   "city": ""
+  },
+  {
+   "name": "LiveAquaria | Quality Aquarium Fish, Supplies & Equipment",
+   "site": "https://liveaquaria.com/",
+   "email": "customerservice@liveaquariastore.com",
+   "category": "shopify store",
+   "city": ""
+  },
+  {
+   "name": "Fruiting, Rare & Tropical Plants for Sale at \u2026",
+   "site": "https://logees.com/",
+   "email": "info@logees.com",
+   "category": "shopify store",
+   "city": ""
+  },
+  {
+   "name": "Houseplant Fertilizer & Plant Food | Houseplant Harmony",
+   "site": "https://houseplantharmony.shop/",
+   "email": "hello@houseplantharmony.shop",
+   "category": "shopify store",
+   "city": ""
   }
  ],
  "dropped": [
   [
    "atmosfx.com",
-   "state unknown"
-  ],
-  [
-   "shop.cosm.org",
-   "state unknown"
-  ],
-  [
-   "funcarnival.com",
-   "state unknown"
-  ],
-  [
-   "heirloomroses.com",
-   "state unknown"
+   "no email found"
   ],
   [
    "department56.com",
-   "state unknown"
+   "no email found"
   ],
   [
-   "christmasplace.com",
-   "state unknown"
-  ],
-  [
-   "liveaquaria.com",
-   "state unknown"
+   "heirloomroses.com",
+   "no email found"
   ],
   [
    "ajdesignllc.com",
-   "state unknown"
-  ],
-  [
-   "logees.com",
-   "state unknown"
-  ],
-  [
-   "houseplantharmony.shop",
-   "state unknown"
-  ],
-  [
-   "trilogeneseed.com",
-   "state unknown"
-  ],
-  [
-   "trilogenelab.com",
-   "state unknown"
-  ],
-  [
-   "trilogenseeds.com",
-   "state unknown"
+   "no email found"
   ],
   [
    "sdmarketplace.us",
-   "state unknown"
+   "no email found"
+  ],
+  [
+   "trilogeneseed.com",
+   "no email found"
   ],
   [
    "trilodnaseeds.com",
-   "state unknown"
+   "no email found"
   ],
   [
-   "dawnsouthart.com",
-   "state unknown"
+   "trilogenelab.com",
+   "no email found"
+  ],
+  [
+   "trilogenseeds.com",
+   "no email found"
   ],
   [
    "minecraftshop.com",
-   "state unknown"
-  ],
-  [
-   "triloseeds.com",
-   "state unknown"
-  ],
-  [
-   "triloseed.com",
-   "state unknown"
+   "no email found"
   ],
   [
    "scentsplit.com",
-   "state unknown"
-  ],
-  [
-   "thesatanictemple.com",
-   "state unknown"
+   "no email found"
   ],
   [
    "laurelmercantile.com",
-   "state unknown"
+   "no email found"
   ],
   [
-   "payneforward.com",
-   "state unknown"
+   "triloseeds.com",
+   "no email found"
+  ],
+  [
+   "thesatanictemple.com",
+   "no email found"
+  ],
+  [
+   "triloseed.com",
+   "no email found"
   ],
   [
    "amazeumstore.org",
-   "state unknown"
+   "no email found"
   ],
   [
-   "maisonmariemargaux.com",
-   "state unknown"
-  ],
-  [
-   "litfarms.com",
-   "state unknown"
+   "payneforward.com",
+   "no email found"
   ],
   [
    "soapyfluff.com",
-   "state unknown"
+   "no email found"
   ],
   [
    "lkloset.com",
-   "state unknown"
+   "no email found"
   ],
   [
    "zulily.com",
-   "state unknown"
+   "no email found"
   ],
   [
-   "casafebuspuertorico.com",
-   "state unknown"
+   "maisonmariemargaux.com",
+   "no email found"
   ],
   [
-   "redhen.org",
-   "state unknown"
+   "litfarms.com",
+   "no email found"
   ],
   [
    "dailyusedly.com",
-   "state unknown"
+   "no email found"
   ],
   [
    "southparkshop.com",
-   "state unknown"
+   "no email found"
+  ],
+  [
+   "redhen.org",
+   "no email found"
   ],
   [
    "oakandlace.com",
-   "state unknown"
+   "no email found"
+  ],
+  [
+   "casafebuspuertorico.com",
+   "no email found"
   ],
   [
    "shop.hbomax.com",
-   "state unknown"
+   "no email found"
   ],
   [
    "shop.cinemark.com",
-   "state unknown"
+   "no email found"
   ],
   [
    "merchandise.ford.com",
-   "state unknown"
+   "no email found"
   ],
   [
    "a7xworld.com",
-   "state unknown"
+   "no email found"
   ],
   [
    "mypetchicken.com",
-   "state unknown"
-  ],
-  [
-   "fangamer.com",
-   "state unknown"
-  ],
-  [
-   "shop-us.kurzgesagt.org",
-   "state unknown"
-  ],
-  [
-   "mondoshop.com",
-   "state unknown"
-  ],
-  [
-   "shopkissonline.com",
-   "state unknown"
-  ],
-  [
-   "guttergarbs.com",
-   "state unknown"
-  ],
-  [
-   "arehouse-lighting.com",
-   "state unknown"
-  ],
-  [
-   "outdoorsolaroutlet.com",
-   "state unknown"
-  ],
-  [
-   "infinityx1.com",
-   "state unknown"
-  ],
-  [
-   "pabstblueribbon.com",
-   "state unknown"
+   "no email found"
   ],
   [
    "mycupofhue.studio",
-   "state unknown"
-  ],
-  [
-   "infinityliquidations.com",
-   "state unknown"
-  ],
-  [
-   "alexawarner.com",
-   "state unknown"
-  ],
-  [
-   "duttonbrown.live",
-   "state unknown"
+   "no email found"
   ],
   [
    "trilogenseeds.co",
-   "state unknown"
+   "no email found"
+  ],
+  [
+   "shop-us.kurzgesagt.org",
+   "no email found"
+  ],
+  [
+   "mondoshop.com",
+   "no email found"
+  ],
+  [
+   "fangamer.com",
+   "no email found"
+  ],
+  [
+   "shopkissonline.com",
+   "no email found"
+  ],
+  [
+   "arehouse-lighting.com",
+   "no email found"
+  ],
+  [
+   "pabstblueribbon.com",
+   "no email found"
+  ],
+  [
+   "outdoorsolaroutlet.com",
+   "no email found"
+  ],
+  [
+   "guttergarbs.com",
+   "no email found"
+  ],
+  [
+   "infinityx1.com",
+   "no email found"
+  ],
+  [
+   "infinityliquidations.com",
+   "no email found"
+  ],
+  [
+   "alexawarner.com",
+   "no email found"
+  ],
+  [
+   "duttonbrown.live",
+   "MX dead"
+  ],
+  [
+   "dawnsouthart.com",
+   "no email found"
   ]
  ],
- "queue_total": 1
+ "queue_total": 7
 }
