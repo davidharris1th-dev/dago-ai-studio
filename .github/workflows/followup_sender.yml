@@ -1,0 +1,30 @@
+name: Follow-Up Sender Bot
+on:
+  schedule:
+    - cron: "0 * * * *"  # hourly; script filters leads by recipient-local 9:00-11:30 AM weekday window
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  followup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Send day-3 follow-ups (cap 100, MX-verified, in-thread replies)
+        env:
+          MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+        run: python tools/followup_sender_bot.py
+      - name: Commit follow-up log
+        run: |
+          git config user.name "followup-sender-bot"
+          git config user.email "actions@noreply.github.com"
+          git add tools/followup_log.csv
+          git diff --cached --quiet || git commit -m "Follow-up log update $(date -u +%F-%H%M)"
+          git pull --rebase origin main || true
+          git push
+          git push 2>/dev/null || (git pull --rebase origin main && git push)

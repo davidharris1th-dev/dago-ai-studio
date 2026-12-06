@@ -1,0 +1,36 @@
+{
+ "comment": "Suppression list: emails the machine must never contact again. Removal requests + permanent bounces + junk domains. Sender checks this before every send.",
+ "updated": "2026-12-03",
+ "emails": [
+  "norma@yoganorma.com",
+  "info@artisanpilates.com",
+  "symcnyc@siddhayoganyc.org",
+  "hello@onyxpilates.com",
+  "memberships@rephormpilates.com",
+  "contact@yogasix.com",
+  "hi@mystore.com",
+  "orders@labelm-usa.com",
+  "support@trynatics.com",
+  "samuel@byforgo.com",
+  "info@bugoutservice.com",
+  "daisogardenaec@daiso-usa.com",
+  "info@projerseysports.com",
+  "info@centralnailbeauty.com",
+  "service@aminnah.com",
+  "contact@aquajetrazor.com",
+  "customer-service@jackssurfboards.com",
+  "support@67supplements.com",
+  "support@4x4colorado.com",
+  "support@4-rth.com",
+  "info@3dlettering.com",
+  "dazzlenails@favesalon.com",
+  "some@gmail.com",
+  "info@niagarassage.com",
+  "info@vitalitystudios.com",
+  "info@agtwc.com",
+  "hello@e.instantly.ai"
+ ],
+ "domains": [
+  "mystore.com"
+ ]
+}

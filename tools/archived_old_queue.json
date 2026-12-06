@@ -1,0 +1,3183 @@
+{
+ "purged_utc": "2026-11-29T20:40Z",
+ "rule": "fresh states only (CA WA OR CO NC TN NV) + shopify/woocommerce only, per HANDOVER section 1",
+ "count": 397,
+ "leads": [
+  {
+   "name": "10 Hours of Fashion",
+   "site": "https://10hoursoffashion.net/",
+   "email": "info@10hoursoffashion.net",
+   "category": "shopify store",
+   "city": "TX",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "110 Party Supply",
+   "site": "https://110partysupply.com/",
+   "email": "order@110partysupply.com",
+   "category": "shopify store",
+   "city": "NY",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "111 Life",
+   "site": "https://111.life/",
+   "email": "thrive@111.life",
+   "category": "shopify store",
+   "city": "AZ",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "123AutoParts",
+   "site": "https://123autoparts.com/",
+   "email": "service@123autoparts.com",
+   "category": "shopify store",
+   "city": "DE",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "12Volt.Solutions",
+   "site": "https://12volt.solutions/",
+   "email": "info@12volt.solutions",
+   "category": "shopify store",
+   "city": "Oklahoma",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "17th Street Surf Shop",
+   "site": "https://17thst.com/",
+   "email": "info@17thst.com",
+   "category": "shopify store",
+   "city": "VA",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "1800awnings.com",
+   "site": "https://1800awnings.com/",
+   "email": "sales@1800awnings.com",
+   "category": "shopify store",
+   "city": "FL",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "1800ceiling",
+   "site": "https://1800ceiling.com/",
+   "email": "sales@1800ceiling.com",
+   "category": "shopify store",
+   "city": "New York",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "1-800-stencil. 1800stencil.com is",
+   "site": "https://1800stencil.com/",
+   "email": "info@1800stencil.com",
+   "category": "shopify store",
+   "city": "IL",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "180s Inc",
+   "site": "https://180s.com/",
+   "email": "kstelmack@180s.com",
+   "category": "shopify store",
+   "city": "NY",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "18.21 Man Made LLC",
+   "site": "https://1821manmade.com/",
+   "email": "info@1821manmade.com",
+   "category": "shopify store",
+   "city": "TX",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "18th Force",
+   "site": "https://18thforce.com/",
+   "email": "jocelynbrun47@gmail.com",
+   "category": "shopify store",
+   "city": "TX",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "Farm",
+   "site": "https://1915farm.com/",
+   "email": "catherine@1915farm.com",
+   "category": "shopify store",
+   "city": "TX",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "Luke Adams Glass Blowing Studio",
+   "site": "https://1hotpieceofglass.com/",
+   "email": "lukeadamsglass@hotmail.com",
+   "category": "shopify store",
+   "city": "MA",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "1K Motorsports LLC",
+   "site": "https://1kmotorsports.com/",
+   "email": "sales@1kmotorsports.com",
+   "category": "shopify store",
+   "city": "FL",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "1st Phorm",
+   "site": "https://1stphorm.com/",
+   "email": "customerservice@1stphorm.com",
+   "category": "shopify store",
+   "city": "MO",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "1Wheel Parts",
+   "site": "https://1wheelparts.com/",
+   "email": "emailsupport@1wheelparts.com",
+   "category": "shopify store",
+   "city": "TX",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "TwentyAught",
+   "site": "https://20aught.com/",
+   "email": "info@20aught.com",
+   "category": "shopify store",
+   "city": "RI",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "20 Buck Spin",
+   "site": "https://20buckspin.com/",
+   "email": "mailorder@20buckspin.com",
+   "category": "shopify store",
+   "city": "PA",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "21BroncoParts",
+   "site": "https://21broncoparts.com/",
+   "email": "j.amato@velocity-group.us",
+   "category": "shopify store",
+   "city": "NJ",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "239flies Co",
+   "site": "https://239flies.com/",
+   "email": "nick@239flies.com",
+   "category": "shopify store",
+   "city": "FL",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "247 Fishing, LLC",
+   "site": "https://247lures.com/",
+   "email": "jeff@247lures.com",
+   "category": "shopify store",
+   "city": "Connecticut",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "24 Game Shop",
+   "site": "https://24game.com/",
+   "email": "info@24game.com",
+   "category": "shopify store",
+   "city": "PA",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "24HourViews",
+   "site": "https://24hourviews.com/",
+   "email": "support@24hourviews.com",
+   "category": "shopify store",
+   "city": "Delaware",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "26 Shirts",
+   "site": "https://26shirts.com/",
+   "email": "del@26shirts.com",
+   "category": "shopify store",
+   "city": "NY",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "2 Hip Chicks Roadshow",
+   "site": "https://2hipchicksroadshows.com/",
+   "email": "twohipchicks@outlook.com",
+   "category": "shopify store",
+   "city": "OK",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "Kudu Apparel 2 Gear",
+   "site": "https://2kudu.com/",
+   "email": "info@2kudu.com",
+   "category": "shopify store",
+   "city": "AR",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "2 MOONS Art Loft",
+   "site": "https://2moonsartloft.com/",
+   "email": "info@stagheaddesigns.com",
+   "category": "shopify store",
+   "city": "TX",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "2nd Hand Books",
+   "site": "https://2ndhandbooks.com/",
+   "email": "sales@2ndhandbooks.com",
+   "category": "shopify store",
+   "city": "LA",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "3D Printing Empire",
+   "site": "https://3-dprintingempire.com/",
+   "email": "3d.printing.empire.shop@gmail.com",
+   "category": "shopify store",
+   "city": "FL",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "Official 30A Gear",
+   "site": "https://30agear.com/",
+   "email": "mike@30a.com",
+   "category": "shopify store",
+   "city": "FL",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "30th Street Guitars",
+   "site": "https://30thstreetguitars.com/",
+   "email": "info@30thstreetguitars.com",
+   "category": "shopify store",
+   "city": "NY",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "360 Cookware",
+   "site": "https://360cookware.com/",
+   "email": "customer_inquiries@360cookware.com",
+   "category": "shopify store",
+   "city": "FL",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "360 ID Tag",
+   "site": "https://360idtag.com/",
+   "email": "info@360idtag.com",
+   "category": "shopify store",
+   "city": "MA",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "Scott Levine MD",
+   "site": "https://360smarthealth.com/",
+   "email": "info@levinemd.com",
+   "category": "shopify store",
+   "city": "FL",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "39 & Main Shoes",
+   "site": "https://39andmain.com/",
+   "email": "hello@39andmain.com",
+   "category": "shopify store",
+   "city": "UT",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "3B Industry",
+   "site": "https://3bindustry.com/",
+   "email": "sales@3bindustry.com",
+   "category": "shopify store",
+   "city": "NJ",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "3D Cauldron",
+   "site": "https://3dcauldron.com/",
+   "email": "questions@3dcauldron.com",
+   "category": "shopify store",
+   "city": "WV",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "3Forty",
+   "site": "https://3fortyinc.com/",
+   "email": "support@3fortyinc.com",
+   "category": "shopify store",
+   "city": "NJ",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "Three Georges",
+   "site": "https://3georges.com/",
+   "email": "sales@3georges.com",
+   "category": "shopify store",
+   "city": "AL",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "3 Sixteenths Site",
+   "site": "https://3sixteenths.com/",
+   "email": "info@3sixteenths.com",
+   "category": "shopify store",
+   "city": "Texas",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "4-Legger",
+   "site": "https://4-legger.com/",
+   "email": "acopple@looserein.com",
+   "category": "shopify store",
+   "city": "KY",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "405 Mods",
+   "site": "https://405mods.com/",
+   "email": "info@405mods.com",
+   "category": "shopify store",
+   "city": "OK",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "4204LYF",
+   "site": "https://4204lyf.com/",
+   "email": "hello@4204lyf.com",
+   "category": "shopify store",
+   "city": "TX",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "420 Supplies Shop",
+   "site": "https://420suppliesshop.com/",
+   "email": "feedback@istudiosg.com",
+   "category": "shopify store",
+   "city": "TX",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "43 Supply Company",
+   "site": "https://43supplyco.com/",
+   "email": "info@43supplyco.com",
+   "category": "shopify store",
+   "city": "ID",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "My Store",
+   "site": "https://47stbullion.com/",
+   "email": "info@47stbullion.com",
+   "category": "shopify store",
+   "city": "NY",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "4D Motion Sports",
+   "site": "https://4dmotion.co/",
+   "email": "support@4dmotionsports.com",
+   "category": "shopify store",
+   "city": "NJ",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "4everSpirit",
+   "site": "https://4everspirit.com/",
+   "email": "faithfultresure@gmail.com",
+   "category": "shopify store",
+   "city": "MD",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "4ProStylists",
+   "site": "https://4prostylists.com/",
+   "email": "sales@4prostylists.com",
+   "category": "shopify store",
+   "city": "FL",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "4State Rustic",
+   "site": "https://4staterustic.com/",
+   "email": "4staterustic@gmail.com",
+   "category": "shopify store",
+   "city": "MO",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "4thto5thAutomotive",
+   "site": "https://4thto5thautomotive.com/",
+   "email": "sales@4thto5thautomotive.com",
+   "category": "shopify store",
+   "city": "IN",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "4UATL",
+   "site": "https://4uatl.com/",
+   "email": "support@4uatl.com",
+   "category": "shopify store",
+   "city": "GA",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "Tom Wood's Custom Drive Shafts",
+   "site": "https://4xshaft.com/",
+   "email": "shawn@4xshaft.com",
+   "category": "shopify store",
+   "city": "UT",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "500 LEVEL",
+   "site": "https://500level.com/",
+   "email": "staff@500level.com",
+   "category": "shopify store",
+   "city": "TX",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "5050 Design Studio",
+   "site": "https://5050clothing.net/",
+   "email": "info@5050clothing.net",
+   "category": "shopify store",
+   "city": "FL",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "518 Kitchen",
+   "site": "https://518kitchen.com/",
+   "email": "info@518kitchen.com",
+   "category": "shopify store",
+   "city": "VT",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "57st. design",
+   "site": "https://57stdesign.com/",
+   "email": "info@57stdesign.com",
+   "category": "shopify store",
+   "city": "IL",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "589Motorsports",
+   "site": "https://589motorsports.com/",
+   "email": "info@589motorsports.com",
+   "category": "shopify store",
+   "city": "MI",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "5minskin",
+   "site": "https://5minskin.co/",
+   "email": "hello@5minskinipl.com",
+   "category": "shopify store",
+   "city": "FL",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "5Strands",
+   "site": "https://5strands.com/",
+   "email": "info@5strands.com",
+   "category": "shopify store",
+   "city": "GA",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "5thGear Parts",
+   "site": "https://5thgearparts.com/",
+   "email": "5thgearparts@gmail.com",
+   "category": "shopify store",
+   "city": "NY",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "5th Layer Studios",
+   "site": "https://5thlayerstudios.com/",
+   "email": "5thlayerstudios@gmail.com",
+   "category": "shopify store",
+   "city": "NJ",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "My Store",
+   "site": "https://677fb1-1f.myshopify.com/",
+   "email": "shirley@jumpstartcreativesolutions.com",
+   "category": "shopify store",
+   "city": "FL",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "67wine se",
+   "site": "https://67wine.com/",
+   "email": "bernie@67wine.com",
+   "category": "shopify store",
+   "city": "NY",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "Soixante Neuf Inc",
+   "site": "https://69jewels.com/",
+   "email": "info@69jewels.com",
+   "category": "shopify store",
+   "city": "NY",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "6 Miles Mobile LLC",
+   "site": "https://6milesmobile.tech/",
+   "email": "6milesmobile@gmail.com",
+   "category": "shopify store",
+   "city": "NY",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "6Skates",
+   "site": "https://6skates.com/",
+   "email": "vito@6skates.com",
+   "category": "shopify store",
+   "city": "NY",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "Hazel & Orlaith",
+   "site": "https://hazelandorlaith.com/",
+   "email": "support@hazelandorlaith.com",
+   "category": "shopify store",
+   "city": "Wyoming",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "Nanit",
+   "site": "https://nanit.com/",
+   "email": "help@nanit.com",
+   "category": "shopify store",
+   "city": "New York",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "Party City",
+   "site": "https://partycity.com/",
+   "email": "customercare@partycity.com",
+   "category": "shopify store",
+   "city": "New Jersey",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "Tuckernuck",
+   "site": "https://tnuck.com/",
+   "email": "customerservice@tnuck.com",
+   "category": "shopify store",
+   "city": "District of Columbia",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "Steve Madden",
+   "site": "https://stevemadden.com/",
+   "email": "info@stevemaddendirect.com",
+   "category": "shopify store",
+   "city": "New York",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "Missouri Star Quilt Company",
+   "site": "https://missouriquiltco.com/",
+   "email": "info@missouriquiltco.com",
+   "category": "shopify store",
+   "city": "Missouri",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "Life Is Good",
+   "site": "https://lifeisgood.com/",
+   "email": "customer_service@lifeisgood.com",
+   "category": "shopify store",
+   "city": "New Hampshire",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "Natural Life",
+   "site": "https://naturallife.com/",
+   "email": "support@naturallife.com",
+   "category": "shopify store",
+   "city": "Florida",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "Vera Bradley",
+   "site": "https://verabradley.com/",
+   "email": "internationalcare@verabradley.com",
+   "category": "shopify store",
+   "city": "Indiana",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "Time4Learning",
+   "site": "https://time4learning.com/",
+   "email": "support@time4learning.com",
+   "category": "shopify store",
+   "city": "Texas",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "Youtooz Collectibles",
+   "site": "https://youtooz.com/",
+   "email": "support@youtooz.com",
+   "category": "shopify store",
+   "city": "Florida",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "Vera Bradley Outlet Store",
+   "site": "https://verabradleyoutlet.com/",
+   "email": "ecomteam@verabradley.com",
+   "category": "shopify store",
+   "city": "Indiana",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "Hume Health",
+   "site": "https://humehealth.com/",
+   "email": "research@humehealth.com",
+   "category": "shopify store",
+   "city": "Delaware",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "Orthofeet\u00ae",
+   "site": "https://orthofeet.com/",
+   "email": "cs@orthofeet.com",
+   "category": "shopify store",
+   "city": "New Jersey",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "Burton Snowboards",
+   "site": "https://burton.com/",
+   "email": "support.na@burton.com",
+   "category": "shopify store",
+   "city": "Vermont",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "BloomChic",
+   "site": "https://bloomchic.com/",
+   "email": "customerservice@bloomchic.com",
+   "category": "shopify store",
+   "city": "Delaware",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "The GLD Shop",
+   "site": "https://gld.com/",
+   "email": "support@gld.com",
+   "category": "shopify store",
+   "city": "Florida",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "edikted",
+   "site": "https://edikted.com/",
+   "email": "hello@edikted.com",
+   "category": "shopify store",
+   "city": "Delaware",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "Eddie Bauer",
+   "site": "https://eddiebauer.com/",
+   "email": "customerservice@eddiebauer.com",
+   "category": "shopify store",
+   "city": "New York",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "Lymphoria",
+   "site": "https://lymphoria.co/",
+   "email": "support@lymphoria.co",
+   "category": "shopify store",
+   "city": "Virginia",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "New Era Cap",
+   "site": "https://neweracap.com/",
+   "email": "questions@neweracap.com",
+   "category": "shopify store",
+   "city": "New York",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "Rainbow Shops",
+   "site": "https://rainbowshops.com/",
+   "email": "customerservice@rainbowshops.com",
+   "category": "shopify store",
+   "city": "Pennsylvania",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "Disturbia",
+   "site": "https://disturbia.us/",
+   "email": "help@disturbia.us",
+   "category": "shopify store",
+   "city": "Ohio",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "AKIRA",
+   "site": "https://shopakira.com/",
+   "email": "support@shopakira.com",
+   "category": "shopify store",
+   "city": "Illinois",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "Dooney & Bourke",
+   "site": "https://dooney.com/",
+   "email": "service@dooney.com",
+   "category": "shopify store",
+   "city": "Connecticut",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "Lustrenestpicks",
+   "site": "https://lustrenestpicks.com/",
+   "email": "support@lustrenestpicks.com",
+   "category": "shopify store",
+   "city": "Texas",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "RUDIS",
+   "site": "https://rudis.com/",
+   "email": "info@rudis.com",
+   "category": "shopify store",
+   "city": "Ohio",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "Lily & Fox",
+   "site": "https://lilyandfox.com/",
+   "email": "help@lilyandfox.com",
+   "category": "shopify store",
+   "city": "Illinois",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "J.",
+   "site": "https://junaidjamshed.com/",
+   "email": "eshop@junaidjamshed.com",
+   "category": "shopify store",
+   "city": "Texas",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "Gamer Supps",
+   "site": "https://gamersupps.gg/",
+   "email": "contact@gamersupps.gg",
+   "category": "shopify store",
+   "city": "Texas",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "The Loaded Tea Shop",
+   "site": "https://theloadedteashop.com/",
+   "email": "hello@theloadedteashop.com",
+   "category": "shopify store",
+   "city": "Mississippi",
+   "purge_reason": "state=unknown"
+  },
+  {
+   "name": "Indigo Tribe Yoga",
+   "site": "https://indigotribeyoga.com/",
+   "email": "info@indigotribeyoga.com",
+   "category": "Yoga studio, Meditation center",
+   "city": "East Building, 160 Broadway 7th floor, New York, NY 10038",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "ID Hot Yoga Lower East Side",
+   "site": "https://idhotyoga.com/",
+   "email": "info@idhotyoga.com",
+   "category": "Yoga studio",
+   "city": "172 Allen St Fl 2, New York, NY 10002",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Puppy Sphere | Puppy Yoga (Lower Manhattan)",
+   "site": "https://thepuppysphere.com/",
+   "email": "info@doggos.ca",
+   "category": "Yoga studio",
+   "city": "133 Beekman St, New York, NY 10038",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "VERAYOGA",
+   "site": "http://www.verayoga.com/",
+   "email": "frontdesk@verayoga.com",
+   "category": "Yoga studio",
+   "city": "406 Broadway 3rd level, New York, NY 10013",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Alma Yoga & Wellness Studio",
+   "site": "https://www.almayoganyc.com/",
+   "email": "almayoganyc@gmail.com",
+   "category": "Yoga studio, Fitness center",
+   "city": "68 W 39th St 5th FL, New York, NY 10018",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "The Yoga Common NYC",
+   "site": "http://yogacommonstudio.com/",
+   "email": "hello@yogacommonstudio.com",
+   "category": "Yoga studio",
+   "city": "322 E 39th St, New York, NY 10016",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Yoga Space LIC",
+   "site": "https://www.yogaspace.nyc/",
+   "email": "hi@yogaspace.nyc",
+   "category": "Yoga studio, Pilates studio",
+   "city": "21-25 44th Ave, Queens, NY 11101",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "The Studio",
+   "site": "http://thestudio.yoga/",
+   "email": "info@thestudio.yoga",
+   "category": "Yoga studio",
+   "city": "302 Bowery 2nd floor, New York, NY 10012",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "St. Marks Yoga",
+   "site": "http://www.stmarksyoga.com/",
+   "email": "info@stmarksyoga.com",
+   "category": "Yoga studio",
+   "city": "12 St Marks Pl, New York, NY 10003",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Integral Yoga Institute",
+   "site": "https://iyiny.org/",
+   "email": "info@iyiny.org",
+   "category": "Yoga studio, Ashram",
+   "city": "227 W 13th St, New York, NY 10011",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Om Factory NYC",
+   "site": "http://www.omfactory.yoga/",
+   "email": "info@omfactory.yoga",
+   "category": "Yoga studio",
+   "city": "873 Broadway #202, New York, NY 10003",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Iyengar Yoga Institute of New York",
+   "site": "http://www.iyengarnyc.org/",
+   "email": "info@iyengarnyc.org",
+   "category": "Yoga studio",
+   "city": "150 W 22nd St 2nd Fl, New York, NY 10011",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Inner Diamond Studio",
+   "site": "https://innerdiamondstudio.com/",
+   "email": "innerdiamondyoga@gmail.com",
+   "category": "Yoga studio, Event venue",
+   "city": "300 W 38th St #2F, New York, NY 10018",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "The Puppy Yoga Center",
+   "site": "http://www.thepuppyyogacenter.com/",
+   "email": "info@4pawspuppyyoga.ca",
+   "category": "Yoga studio, Entertainment agency",
+   "city": "1535 Broadway, New York, NY 10036",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "ISHTA Yoga",
+   "site": "https://ishtayoga.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp_listing",
+   "email": "info@ishtayoga.com",
+   "category": "Yoga studio, Spa",
+   "city": "816 Broadway, New York, NY 10003",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Yoga Spa Lounge1881",
+   "site": "https://www.yogaspa.nyc/",
+   "email": "lounge1881@gmail.com",
+   "category": "Yoga studio, Facial spa",
+   "city": "226 E 54th St 7th floor, New York, NY 10022",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Puppy Yoga USA",
+   "site": "https://puppyyogaus.com/",
+   "email": "help@puppyyogaus.com",
+   "category": "Yoga studio",
+   "city": "435 5th Ave Fl 6, New York, NY 10016",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Hot 8 Yoga",
+   "site": "https://www.hot8yoga.com/",
+   "email": "info@hot8yoga.com",
+   "category": "Yoga studio",
+   "city": "57 Court St, Brooklyn, NY 11201",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Chinatown Yoga Inc",
+   "site": "https://www.chinatownyoga.biz/",
+   "email": "chinatownyoga2025@gmail.com",
+   "category": "Wellness center",
+   "city": "11 Mott St Apt 2F, New York, NY 10013",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Spirit Lab Studio",
+   "site": "https://spiritlabyoga.com/",
+   "email": "info@spiritlabyoga.com",
+   "category": "Yoga studio",
+   "city": "54 W 39th St 5th Floor, New York, NY 10018",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Samamkaya Yoga Back Care & Scoliosis Collective",
+   "site": "http://www.samamkayabackcare.com/",
+   "email": "info@samamkayabackcare.com",
+   "category": "Yoga studio",
+   "city": "119 W 23rd St #406, New York, NY 10011",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Aura Yoga + Pilates Studio | Upper West Side",
+   "site": "https://www.aurastudionyc.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp&utm_content=website_button",
+   "email": "hello@aurastudionyc.com",
+   "category": "Yoga studio, Meditation center",
+   "city": "239 W 72nd St 2 Floor, New York, NY 10023",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "S\u014dl City Yoga",
+   "site": "https://www.solcityyoga.com/",
+   "email": "info@solcityyoga.com",
+   "category": "Yoga studio, Yoga instructor",
+   "city": "1601 Broadway, New York, NY 10018",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Tangerine Yoga",
+   "site": "https://tangerine.yoga/",
+   "email": "hello@tangerine.yoga",
+   "category": "Yoga studio",
+   "city": "225 Schermerhorn St, Brooklyn, NY 11201",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Heatwise",
+   "site": "https://www.heatwise-studio.com/",
+   "email": "info@heatwise-studio.com",
+   "category": "Yoga studio",
+   "city": "274 Bowery, New York, NY 10012",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Kal\u0101 Yoga",
+   "site": "https://kalayogabk.com/",
+   "email": "info@kalayogabk.com",
+   "category": "Yoga studio",
+   "city": "783 Driggs Ave, Brooklyn, NY 11211",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Broome Street Yoga",
+   "site": "https://eddiestern.com/",
+   "email": "yoga@eddiestern.com",
+   "category": "Yoga studio",
+   "city": "430 Broome St, New York, NY 10013",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "The Class",
+   "site": "http://www.theclass.com/",
+   "email": "info@theclass.com",
+   "category": "Fitness center, Wellness center",
+   "city": "22 Park Pl 3rd Floor, New York, NY 10007",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Rise Room NYC",
+   "site": "http://riseroomnyc.com/",
+   "email": "info@riseroomnyc.com",
+   "category": "Yoga studio, Pilates studio",
+   "city": "358 7th Ave 4th Floor, New York, NY 10001",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Move How You Feel",
+   "site": "http://movehowyoufeel.com/",
+   "email": "hi@mystore.com",
+   "category": "Yoga studio",
+   "city": "222 E 34th St Studio #14, New York, NY 10016",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Ofrenda Yoga Studio",
+   "site": "https://www.ofrendayoga.com/",
+   "email": "info@ofrendayogastudio.com",
+   "category": "Yoga studio",
+   "city": "210 E 111th St, New York, NY 10029",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "The Block: Neighborhood Yoga Studio & Cafe",
+   "site": "https://www.theblockyoga.com/",
+   "email": "hello@theblockyoga.com",
+   "category": "Yoga studio",
+   "city": "152 Manhattan Ave, Brooklyn, NY 11206",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Heidi's Yoga For All",
+   "site": "https://www.heidisyogaforall.com/",
+   "email": "heidi@heidisyogaforall.com",
+   "category": "Yoga studio, Meditation center",
+   "city": "2744 Broadway, New York, NY 10025",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Sahaja Yoga Meditation - NYC",
+   "site": "https://www.sahajayoganewyork.org/",
+   "email": "sahajayogatristate@gmail.com",
+   "category": "Meditation center",
+   "city": "34 W 15th St, New York, NY 10011",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "World Yoga Center",
+   "site": "http://worldyogacenter.com/",
+   "email": "worldyogacenter@gmail.com",
+   "category": "Yoga studio",
+   "city": "265 W 72nd St, New York, NY 10023",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Fyra Yoga",
+   "site": "https://fyrayoga.com/",
+   "email": "support@blackbird.xyz",
+   "category": "Yoga studio, Pilates studio",
+   "city": "109 Metropolitan Ave, Brooklyn, NY 11249",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "STILL STUDIO NYC",
+   "site": "https://www.stillnyc.us/",
+   "email": "hello@stillnyc.us",
+   "category": "Massage therapist, Martial arts club",
+   "city": "83 Canal St Ste 506, New York, NY 10002",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Yoga on Lex",
+   "site": "https://yogaonlex.com/",
+   "email": "info@yogaonlex.com",
+   "category": "Yoga studio",
+   "city": "965 Lexington Ave #2, New York, NY 10021",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "YO BK - Williamsburg",
+   "site": "http://www.yo-bk.com/",
+   "email": "info@yo-bk.com",
+   "category": "Yoga studio, Bikram yoga studio",
+   "city": "20 Broadway #108, Brooklyn, NY 11249",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "YOGASMOGA",
+   "site": "http://yogasmoga.com/",
+   "email": "micah@micahrich.com",
+   "category": "Corporate office, Clothing supplier",
+   "city": "15 Broad St, New York, NY 10005",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Lucent Yoga",
+   "site": "http://www.lucentyoga.com/",
+   "email": "hello@lucentyoga.com",
+   "category": "Yoga studio",
+   "city": "172 Norman Ave, Brooklyn, NY 11222",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Noir Yoga",
+   "site": "http://www.noiryogabk.com/",
+   "email": "info@noiryogabk.com",
+   "category": "Yoga studio",
+   "city": "109 Ralph Ave, Brooklyn, NY 11221",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Life Time",
+   "site": "https://www.lifetime.life/locations/ny/one-wall-street.html?utm_source=google&utm_medium=local&utm_campaign=google-local-club",
+   "email": "onewallstreet@ltfinc.onmicrosoft.com",
+   "category": "Yoga studio, Athletic club",
+   "city": "29 New St, New York, NY 10005",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "YogaSix West New York",
+   "site": "https://www.yogasix.com/",
+   "email": "contact@yogasix.com",
+   "category": "Yoga studio, Fitness center",
+   "city": "45 Riverwalk Pl Unit 3, West New York, NJ 07093",
+   "purge_reason": "state=NJ not_shopify_woo"
+  },
+  {
+   "name": "Love Child Yoga",
+   "site": "http://www.lovechildyoga.com/",
+   "email": "info@lovechildyoga.com",
+   "category": "Yoga studio, Childbirth class",
+   "city": "Gate code 1162, 9 Patchin Pl #1, New York, NY 10011",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "2B Studios",
+   "site": "http://2bstudios.org/",
+   "email": "stuart@mmxnyc.com",
+   "category": "Yoga studio",
+   "city": "51 W 14th St, New York, NY 10011",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Dou Yoga",
+   "site": "http://www.dou-yoga.com/",
+   "email": "info@dou-yoga.com",
+   "category": "Yoga studio, Pilates studio",
+   "city": "281 Greene Ave, Brooklyn, NY 11238",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "ALO",
+   "site": "https://www.aloyoga.com/?utm_source=extnet&utm_medium=yext",
+   "email": "support@aloyoga.com",
+   "category": "Clothing store",
+   "city": "96 Spring St, New York, NY 10012",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Harlem Yoga Studio",
+   "site": "http://www.harlemyogastudio.com/",
+   "email": "info@harlemyogastudio.com",
+   "category": "Yoga studio, Meditation instructor",
+   "city": "44 W 125th St 3rd Floor, New York, NY 10027",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Om City Yoga",
+   "site": "http://omcityyoga.com/",
+   "email": "info@omcityyoga.com",
+   "category": "Yoga studio",
+   "city": "1551 2nd Ave #3, New York, NY 10028",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Upper West Side Yoga and Wellness",
+   "site": "https://www.uwsyoga.com/",
+   "email": "info@uwsyoga.com",
+   "category": "Yoga studio, Meditation instructor",
+   "city": "75B W 85th St, New York, NY 10024",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Body & Brain Yoga Tai Chi",
+   "site": "https://www.bodynbrain.com/locations/new-york/manhattan",
+   "email": "manhattan@bodynbrain.com",
+   "category": "Yoga studio, Meditation center",
+   "city": "830 6th Ave Fl 3, New York, NY 10001",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Ray of Bliss Yoga + Wellness",
+   "site": "http://www.rayofbliss.org/",
+   "email": "info@rayofbliss.org",
+   "category": "Yoga studio, Coaching center",
+   "city": "42-01 Crescent St, Long Island City, NY 11101",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Leela Flow Studio",
+   "site": "https://www.leelaflowstudio.com/",
+   "email": "info@leelaflowstudio.com",
+   "category": "Yoga studio",
+   "city": "400 38th St #405, Union City, NJ 07087",
+   "purge_reason": "state=NJ not_shopify_woo"
+  },
+  {
+   "name": "NY Loves Yoga",
+   "site": "http://www.nylovesyoga.com/",
+   "email": "info@nylovesyoga.com",
+   "category": "Yoga studio",
+   "city": "Level, 140 W 83rd St, New York, NY 10024",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Sanctuary NYC Retreats",
+   "site": "http://sanctuarynycretreats.com/",
+   "email": "info@sanctuarynycretreats.com",
+   "category": "Retreat center",
+   "city": "196A Stanton St, New York, NY 10002",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "CompleteBody Financial District",
+   "site": "https://www.completebody.com/completebody-financial-district/",
+   "email": "info@completebody.com",
+   "category": "Fitness center, Gym",
+   "city": "10 Hanover Square, New York, NY 10005",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Active Studios NYC",
+   "site": "https://www.activestudiosnyc.com/",
+   "email": "bill@activestudiosnyc.com",
+   "category": "Yoga studio, Chess instructor",
+   "city": "1521 York Ave, New York, NY 10028",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Everyone Yoga",
+   "site": "https://everyoneyoga.nyc/",
+   "email": "hello@everyoneyoga.nyc",
+   "category": "Yoga studio",
+   "city": "9-22 Onderdonk Ave, Ridgewood, NY 11385",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "YUG Wellness",
+   "site": "http://yugwellness.com/",
+   "email": "angie@yugwellness.com",
+   "category": "Yoga studio, Meditation instructor",
+   "city": "38-01 23rd Ave #201, Astoria, NY 11105",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "YogaNorma",
+   "site": "http://yoganorma.com/",
+   "email": "norma@yoganorma.com",
+   "category": "Yoga studio, Yoga instructor",
+   "city": "Manhattan Ballet and Movement Center, 66 E 85th St, New York",
+   "purge_reason": "state=unknown not_shopify_woo"
+  },
+  {
+   "name": "AntiGravity\u00ae LAB",
+   "site": "http://www.antigravitylab.com/",
+   "email": "info@antigravitylab.com",
+   "category": "Yoga studio, Aerial sports center",
+   "city": "265 W 37th St 11th Floor, Suite 1100, New York, NY 10018",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "FlyFaceYogaNYC",
+   "site": "https://flyfaceyoganyc.com/",
+   "email": "info@flyfaceyoganyc.com",
+   "category": "Yoga studio, Yoga instructor",
+   "city": "1764 E 12th St, Brooklyn, NY 11229",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Yoga House New York",
+   "site": "https://www.yogahouse.org/",
+   "email": "yogahousenewyork@gmail.com",
+   "category": "Yoga studio, Fitness center",
+   "city": "Yoga House, 1504 Sheepshead Bay Rd #3rd-floor, Brooklyn, NY ",
+   "purge_reason": "state=unknown not_shopify_woo"
+  },
+  {
+   "name": "Yoga with Suzi",
+   "site": "http://www.yogawithsuzi.com/",
+   "email": "suzi@yogawithsuzi.com",
+   "category": "Yoga instructor, Physical fitness program",
+   "city": "350 E 77th St, New York, NY 10075",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Water and Rock Studio",
+   "site": "http://waterandrockstudio.com/",
+   "email": "waterandrock@waterandrockstudio.com",
+   "category": "Personal trainer, Martial arts school",
+   "city": "119 W 57th St Ste 212, New York, NY 10019",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "NYLO Fitness",
+   "site": "http://nylo.fitness/",
+   "email": "info@nylo.fitness",
+   "category": "Fitness center",
+   "city": "279 Church St, New York, NY 10013",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "The Yoga Room",
+   "site": "http://www.the-yoga-room.com/",
+   "email": "info@the-yoga-room.com",
+   "category": "Yoga studio, Physical fitness program",
+   "city": "38-01 35th Ave, Astoria, NY 11101",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Studio Pilates Chicago",
+   "site": "https://www.studiopilateschicago.com/",
+   "email": "hello@studiopilateschicago.com",
+   "category": "Pilates studio",
+   "city": "445 W Erie St #205, Chicago, IL 60654",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "Bronzeville Pilates",
+   "site": "https://bronzevillepilates.com/",
+   "email": "paulap@bronzevillepilates.com",
+   "category": "Pilates studio",
+   "city": "4657 S Drexel Blvd, Chicago, IL 60653",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "ReForm Pilates",
+   "site": "https://www.reformpilateschicago.com/",
+   "email": "info@reformpilateschicago.com",
+   "category": "Pilates studio",
+   "city": "2819 N Lincoln Ave, Chicago, IL 60657",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "Rephorm",
+   "site": "https://www.rephormpilates.com/",
+   "email": "memberships@rephormpilates.com",
+   "category": "Pilates studio",
+   "city": "9915 S Walden Pkwy, Chicago, IL 60643",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "Pilatesville Lincoln Park",
+   "site": "https://www.pilatesville.com/",
+   "email": "info@pilatesville.com",
+   "category": "Pilates studio",
+   "city": "1617 N Clybourn Ave, Chicago, IL 60614",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "Reform Studios",
+   "site": "https://reformstudiospilates.com/",
+   "email": "streeterville@reformstudios.co",
+   "category": "Pilates studio",
+   "city": "Next to Egg Harbor, 228 E Illinois St Upper Illinois, 228 E ",
+   "purge_reason": "state=unknown not_shopify_woo"
+  },
+  {
+   "name": "Lincoln Park Pilates & Events",
+   "site": "https://lincolnparkeastpilates.zoca.com/?utm_source=googlemaps&utm_medium=googlemaps&utm_campaign=googlemaps",
+   "email": "info@lincolnparkpilates.com",
+   "category": "Pilates studio, Spa",
+   "city": "2105 N Southport Ave #200, Chicago, IL 60614",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "STRONG Pilates Lakeview Chicago",
+   "site": "https://strongpilates.co/location/lakeview/",
+   "email": "lakeview@strongpilates.co",
+   "category": "Pilates studio, Fitness center",
+   "city": "3730 N Southport Ave, Chicago, IL 60613",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "Studio West Pilates",
+   "site": "https://www.studio-west-pilates.com/?utm_source=google&utm_medium=wix_google_business_profile&utm_campaign=2307993175974911281",
+   "email": "hello@studio-west-pilates.com",
+   "category": "Pilates studio",
+   "city": "2107 W Caton St, Chicago, IL 60647",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "Pilates Center of Chicago",
+   "site": "http://www.pilatescenterofchicago.com/",
+   "email": "info@indiantypefoundry.com",
+   "category": "Pilates studio",
+   "city": "4001 N Ravenswood Ave #404, Chicago, IL 60613",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "Performers Club West Town",
+   "site": "https://performerspilates.com/",
+   "email": "ap@performerspilates.com",
+   "category": "Pilates studio",
+   "city": "2210 W Chicago Ave #1w, Chicago, IL 60622",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "Le Movement",
+   "site": "https://www.lemovementstudio.com/",
+   "email": "hello@lemovementstudio.com",
+   "category": "Pilates studio, Fitness center",
+   "city": "937 W Randolph St #3e, Chicago, IL 60607",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "Vinyl Pilates",
+   "site": "https://vinylpilates.com/",
+   "email": "admin@vinylpilates.com",
+   "category": "Pilates studio",
+   "city": "2753 W Fullerton Ave, Chicago, IL 60647",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "BODYBAR Pilates - Fulton Market",
+   "site": "https://bodybarpilates.com/studios/fulton-market/",
+   "email": "fultonmarket@bodybarpilates.com",
+   "category": "Pilates studio",
+   "city": "1035 W Lake St #100A, Chicago, IL 60607",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "Reflections Yoga Online",
+   "site": "http://www.reflectionsyoga.com/",
+   "email": "info@paulatursi.com",
+   "category": "Yoga studio",
+   "city": "32 Union Sq E, New York, NY 10010",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Love Body Yoga",
+   "site": "https://lovebodyyoga.com/",
+   "email": "team@latofonts.com",
+   "category": "Yoga studio",
+   "city": "346 E 20th St, New York, NY 10003",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Leading Yoga - Virtual Yoga Studio",
+   "site": "http://www.leadingyoga.com/",
+   "email": "admin@leadingyoga.com",
+   "category": "Yoga studio",
+   "city": "24 5th Ave, New York, NY 10011",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Living Yoga",
+   "site": "https://mylivingyoga.com/",
+   "email": "info@mylivingyoga.com",
+   "category": "Yoga studio",
+   "city": "108-01 Queens Blvd Ste 201, Forest Hills, NY 11375",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "JETSET Pilates - Gold Coast",
+   "site": "https://jetsetpilates.com/il/gold-coast/",
+   "email": "goldcoast@jetsetpilates.com",
+   "category": "Pilates studio, Fitness center",
+   "city": "12 W Maple St 3rd Floor, Chicago, IL 60610",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "BODYBAR Pilates - Wicker Park",
+   "site": "https://bodybarpilates.com/studios/wickerpark/",
+   "email": "wickerpark@bodybarpilates.com",
+   "category": "Pilates studio",
+   "city": "1474 N Milwaukee Ave, Chicago, IL 60622",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "BODYROK West Loop",
+   "site": "https://bodyrok.com/studio/west_loop/",
+   "email": "info@bodyrok.com",
+   "category": "Pilates studio",
+   "city": "185 N Halsted St, Chicago, IL 60661",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "The Studio",
+   "site": "http://thestudioinbeverly.com/",
+   "email": "astigma@astigmatic.com",
+   "category": "Pilates studio",
+   "city": "9931 S Wood St, Chicago, IL 60643",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "ONYX RIVER NORTH",
+   "site": "https://www.onyxpilates.com/rivernorth",
+   "email": "hello@onyxpilates.com",
+   "category": "Pilates studio",
+   "city": "102 W Chicago Ave, Chicago, IL 60654",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "Amplified Pilates Center",
+   "site": "http://www.amplifiedpilates.com/",
+   "email": "info@amplifiedpilates.com",
+   "category": "Pilates studio",
+   "city": "314 W Institute Pl, Chicago, IL 60610",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "SURFSET New York City",
+   "site": "http://www.surfsetnyc.com/",
+   "email": "aaron@surfsetnyc.com",
+   "category": "Yoga studio, Fitness center",
+   "city": "64 E 4th St 4th floor, New York, NY 10003",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Life Time",
+   "site": "https://www.lifetime.life/locations/ny/noho.html?utm_source=google&utm_medium=local&utm_campaign=google-local-club",
+   "email": "noho@ltfinc.onmicrosoft.com",
+   "category": "Yoga studio, Athletic club",
+   "city": "62 Cooper Sq, New York, NY 10003",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Le Petit Studio NYC by Annie Venier",
+   "site": "http://lepetitstudionyc.com/",
+   "email": "lepetitstudioemail@gmail.com",
+   "category": "Pilates studio",
+   "city": "636 Broadway, New York, NY 10012",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "SCULPT NEW YORK",
+   "site": "https://sculptnewyork.com/",
+   "email": "hello@sculptnewyork.com",
+   "category": "Pilates studio",
+   "city": "410 W 24th St, New York, NY 10011",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Siddha Yoga Meditation Center",
+   "site": "https://www.siddhayoganyc.org/",
+   "email": "symcnyc@siddhayoganyc.org",
+   "category": "Yoga studio",
+   "city": "230 W 29th St, New York, NY 10001",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Inner Space Yoga",
+   "site": "https://innerspaceyogastudio.com/?utm_source=google&utm_medium=gbp",
+   "email": "hello@innerspaceyogastudio.com",
+   "category": "Yoga studio, Hypnotherapy service",
+   "city": "3264 Johnson Ave, Bronx, NY 10463",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "BellaVita: Fitness & Wellness",
+   "site": "http://bellavitaworld.com/",
+   "email": "info@bellavitaworld.com",
+   "category": "Yoga studio, After school program",
+   "city": "1216 Broadway, New York, NY 10001",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Kuva Yoga & Wellness | Private Yoga Instructor for Older Adults in NYC",
+   "site": "https://kuvayoganyc.com/",
+   "email": "rupali.kuva@gmail.com",
+   "category": "Yoga instructor, Service establishment",
+   "city": "",
+   "purge_reason": "state=unknown not_shopify_woo"
+  },
+  {
+   "name": "Studio in the Heights",
+   "site": "http://studiointheheights.com/",
+   "email": "info@studiointheheights.com",
+   "category": "Yoga studio, Nutritionist",
+   "city": "617 W 181st St, New York, NY 10033",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Full Circle Pilates",
+   "site": "http://www.fullcirclechicago.com/",
+   "email": "info@fullcirclechicago.com",
+   "category": "Pilates studio",
+   "city": "1937 N Damen Ave, Chicago, IL 60647",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "CorePower Yoga - Tribeca",
+   "site": "https://www.corepoweryoga.com/yoga-studios/ny/new-york-city/tribeca",
+   "email": "tori.trexler@corepoweryoga.com",
+   "category": "Yoga studio, Body shaping class",
+   "city": "25 Hudson St, New York, NY 10013",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Equinox Wall Street",
+   "site": "https://www.equinox.com/clubs/new-york/downtown/wallstreet?cid=gmb",
+   "email": "cierra.cortez@equinox.com",
+   "category": "Yoga studio, Fitness center",
+   "city": "14 Wall St, New York, NY 10005",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "CorePower Yoga - Flatiron",
+   "site": "https://www.corepoweryoga.com/yoga-studios/ny/new-york-city/flatiron",
+   "email": "gabriella.lopez@corepoweryoga.com",
+   "category": "Yoga studio, Body shaping class",
+   "city": "32 W 18th St, New York, NY 10011",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Equinox Dumbo",
+   "site": "https://www.equinox.com/clubs/new-york/brooklyn/dumbo?cid=gmb",
+   "email": "kelvin.acevedo@equinox.com",
+   "category": "Yoga studio, Fitness center",
+   "city": "117 Front St, Brooklyn, NY 11201",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "CorePower Yoga - UES 85th & Lex",
+   "site": "https://www.corepoweryoga.com/yoga-studios/ny/new-york-city/ues-85th-and-lex",
+   "email": "conner.meenan@corepoweryoga.com",
+   "category": "Yoga studio, Fitness center",
+   "city": "1253 Lexington Ave, New York, NY 10028",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "CorePower Yoga - The Village",
+   "site": "https://www.corepoweryoga.com/yoga-studios/ny/new-york-city/the-village",
+   "email": "serina.karkhanis@corepoweryoga.com",
+   "category": "Yoga studio, Body shaping class",
+   "city": "56 W 8th St, New York, NY 10011",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "CorePower Yoga - Bryant Park",
+   "site": "https://www.corepoweryoga.com/yoga-studios/ny/new-york-city/bryant-park",
+   "email": "emma.buchanan@corepoweryoga.com",
+   "category": "Yoga studio, Body shaping class",
+   "city": "24 West 40th Street Mezzanine Level, New York, NY 10018",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "CorePower Yoga - NoHo",
+   "site": "https://www.corepoweryoga.com/yoga-studios/ny/new-york-city/noho",
+   "email": "adrianne.morrow-jones@corepoweryoga.com",
+   "category": "Yoga studio, Body shaping class",
+   "city": "59 Bleecker St, New York, NY 10012",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Equinox Tribeca",
+   "site": "https://www.equinox.com/clubs/new-york/downtown/tribeca?cid=gmb",
+   "email": "manyah.seisay@equinox.com",
+   "category": "Yoga studio, Fitness center",
+   "city": "54 Murray St, New York, NY 10007",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Equinox SoHo",
+   "site": "https://www.equinox.com/clubs/new-york/downtown/soho?cid=gmb",
+   "email": "julie.fanning@equinox.com",
+   "category": "Yoga studio, Fitness center",
+   "city": "69 Prince St, New York, NY 10012",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "CorePower Yoga - NoMad",
+   "site": "https://www.corepoweryoga.com/yoga-studios/ny/new-york-city/nomad",
+   "email": "kelly.chan@corepoweryoga.com",
+   "category": "Yoga studio, Body shaping class",
+   "city": "29 W 30th St Suite B, New York, NY 10001",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "CorePower Yoga - Rockefeller Center",
+   "site": "https://www.corepoweryoga.com/yoga-studios/ny/new-york-city/rock-center",
+   "email": "lora.strum@corepoweryoga.com",
+   "category": "Yoga studio, Body shaping class",
+   "city": "12 W 48th St, New York, NY 10036",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Equinox Bond Street",
+   "site": "https://www.equinox.com/clubs/new-york/downtown/bondst?cid=gmb",
+   "email": "nikki.williams@equinox.com",
+   "category": "Yoga studio, Fitness center",
+   "city": "0 Bond St, New York, NY 10012",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Equinox Printing House",
+   "site": "https://www.equinox.com/clubs/new-york/downtown/printinghouse?cid=gmb",
+   "email": "sean.jones@equinox.com",
+   "category": "Yoga studio, Fitness center",
+   "city": "421 Hudson St, New York, NY 10014",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Resolve Pilates",
+   "site": "https://www.resolvepilates.com/",
+   "email": "hello@resolvepilates.com",
+   "category": "Pilates studio",
+   "city": "Lower Level, 826 W Armitage Ave, Chicago, IL 60614",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "Platform Pilates",
+   "site": "http://www.platformpilates.com/",
+   "email": "info@platformpilates.com",
+   "category": "Pilates studio",
+   "city": "445 W Erie St #106, Chicago, IL 60654",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "Ab&Flow Pilates Studio",
+   "site": "https://abandflow.com/chicago",
+   "email": "hello@abandflow.com",
+   "category": "Pilates studio",
+   "city": "1704 N Wells St, Chicago, IL 60614",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "Temazcal Studio",
+   "site": "https://www.temazcalpilatesstudio.com/",
+   "email": "temazcalstudio@gmail.com",
+   "category": "Pilates studio, Wellness center",
+   "city": "1522 W 18th St, Chicago, IL 60608",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "Logan Square Pilates + Core",
+   "site": "https://www.logansquarepilates.com/",
+   "email": "info@logansquarepilates.com",
+   "category": "Pilates studio, Yoga studio",
+   "city": "2774 N Milwaukee Ave, Chicago, IL 60647",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "The Sol Room",
+   "site": "http://thesolroom.com/",
+   "email": "help@thesolroom.com",
+   "category": "Pilates studio",
+   "city": "647 W Randolph St, Chicago, IL 60661",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "Pure Pilates Chicago",
+   "site": "http://purepilateschicago.com/",
+   "email": "purepilateschicago@gmail.com",
+   "category": "Pilates studio, Personal trainer",
+   "city": "833 W Chicago Ave #600, Chicago, IL 60642",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "LRO Fitness -Pilates & Posture Alignment",
+   "site": "http://www.lrofitness.com/",
+   "email": "info@lrofitness.com",
+   "category": "Pilates studio",
+   "city": "133 N Jefferson St Ste 608 & 610, Chicago, IL 60611",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "Motus Functional Fitness and Pilates",
+   "site": "http://motusffp.com/",
+   "email": "info@motusffp.com",
+   "category": "Pilates studio, Fitness center",
+   "city": "409 W Huron St #300, Chicago, IL 60654",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "FS8 Lakeview Chi",
+   "site": "https://fs8.com/studio/lakeviewchi/",
+   "email": "lakeviewchi@fs8studio.com",
+   "category": "Pilates studio",
+   "city": "3014 N Ashland Ave, Chicago, IL 60657",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "Resistance Lagree",
+   "site": "https://resistancelagree.com/studios/wicker-park?utm_source=google&utm_medium=organic&utm_campaign=gbp_wicker_park&utm_id=gbp_wicker_park&utm_content=website&ad_platform=other&ad_account_id=owned",
+   "email": "info@resistancechicago.com",
+   "category": "Pilates studio, Fitness center",
+   "city": "1271 N Milwaukee Ave, Chicago, IL 60622",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "The Studio Beverly",
+   "site": "http://www.thestudiobeverly.com/",
+   "email": "info@thestudiobeverly.com",
+   "category": "Yoga studio",
+   "city": "2501 W 103rd St Ste 207, Chicago, IL 60655",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "Metaphysical Pilates",
+   "site": "https://www.metaphysicalpilates.com/",
+   "email": "info@metaphysicalpilates.com",
+   "category": "Pilates studio",
+   "city": "1048 W Fulton Market, Chicago, IL 60607",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "Studio Fala Moves",
+   "site": "https://falamoves.lovable.app/",
+   "email": "falamoves@gmail.com",
+   "category": "Pilates studio",
+   "city": "730 N Franklin St Ste 201, Chicago, IL 60654",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "Frog Temple Pilates Studio",
+   "site": "http://www.frogtemple.com/",
+   "email": "frogtemplestudio@gmail.com",
+   "category": "Pilates studio, Fitness center",
+   "city": "1635 W Cortland St #2, Chicago, IL 60622",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "Pilates + Coffee",
+   "site": "http://www.pilatesandcoffee.com/",
+   "email": "hello@pilatesandcoffeechicago.com",
+   "category": "Pilates studio, Coffee shop",
+   "city": "2144 W Roscoe St Unit b, Chicago, IL 60618",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "Fire Pilates",
+   "site": "https://thefirepilates.com/",
+   "email": "firepilates@gmail.com",
+   "category": "Pilates studio",
+   "city": "Pulse Dance Studio, 6800 Cermak Rd, Berwyn, IL 60402",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "Tabpilates & Bodyworks Center Inc",
+   "site": "http://tabpilates.com/",
+   "email": "tab@tabpilates.com",
+   "category": "Pilates studio",
+   "city": "6200 S Drexel Ave, Chicago, IL 60637",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "JETSET Pilates - Lincoln Park",
+   "site": "https://jetsetpilates.com/il/lincoln-park/",
+   "email": "lincolnpark@jetsetpilates.com",
+   "category": "Pilates studio, Fitness studio",
+   "city": "1953 N Clybourn Ave, Chicago, IL 60614",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "Namastate of Mind",
+   "site": "https://www.namastateofmind.com/",
+   "email": "connect@namastateofmind.com",
+   "category": "Pilates studio, Meditation center",
+   "city": "1222 W Webster Ave, Chicago, IL 60614",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "Morning Bird Studio",
+   "site": "http://morningbirdchicago.com/",
+   "email": "morningbirdchicago@gmail.com",
+   "category": "Fitness center",
+   "city": "3738 N Lincoln Ave, Chicago, IL 60613",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "The Wrkt Chicago",
+   "site": "https://www.thewrkt.co/chicago",
+   "email": "help@thewrkt.com",
+   "category": "Pilates studio",
+   "city": "1019 W Lake St, Chicago, IL 60607",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "Reach Pilates Inc",
+   "site": "http://www.allwithinreachpilates.com/",
+   "email": "reachpilateschicago@gmail.com",
+   "category": "Pilates studio",
+   "city": "2024 W Roscoe St, Chicago, IL 60618",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "Be Studio Pilates",
+   "site": "http://www.bestudiopilates.com/",
+   "email": "tonray@bestudiopilates.com",
+   "category": "Pilates studio",
+   "city": "1802 W Berteau Ave #214, Chicago, IL 60613",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "Pilates Artistry Training & Education",
+   "site": "http://www.pilatesartistry.com/",
+   "email": "info@pilatesartistry.com",
+   "category": "Pilates studio",
+   "city": "4507 N Ravenswood Ave #108, Chicago, IL 60640",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "Centered on North",
+   "site": "http://centeredonnorth.com/",
+   "email": "centeredonnorth@gmail.com",
+   "category": "Pilates studio",
+   "city": "435 W North Ave, Chicago, IL 60610",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "Artisan Pilates",
+   "site": "http://www.artisanpilates.com/",
+   "email": "info@artisanpilates.com",
+   "category": "Physical fitness program",
+   "city": "740 N Franklin St #10, Chicago, IL 60654",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "Align Pilates & Movement",
+   "site": "http://www.alignpilatesmovement.com/",
+   "email": "alignpilatesmovement@gmail.com",
+   "category": "Pilates studio",
+   "city": "3201 W Addison St, Chicago, IL 60618",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "BODYBAR Pilates - Oak Park",
+   "site": "https://bodybarpilates.com/studios/illinois/oak-park/?utm_source=gbp_location_id=48916",
+   "email": "oakpark@bodybarpilates.com",
+   "category": "Pilates studio",
+   "city": "106 N Maple Ave, Oak Park, IL 60301",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "Pilates in Mind",
+   "site": "http://pilatesinmindchicago.com/",
+   "email": "pilatesinmindchicago@gmail.com",
+   "category": "Pilates studio",
+   "city": "4809 N Ravenswood Ave #119, Chicago, IL 60640",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "Village Pilates Studio",
+   "site": "http://www.villagepilatesstudio.com/",
+   "email": "info@villagepilatesstudio.com",
+   "category": "Pilates studio",
+   "city": "411 Marengo Ave, Forest Park, IL 60130",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "btone FITNESS Lakeview",
+   "site": "https://www.btonefitness.com/locations/lakeview",
+   "email": "lakeview@btonefitness.com",
+   "category": "Pilates studio",
+   "city": "556 W Diversey Pkwy, Chicago, IL 60614",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "River West Fitness",
+   "site": "http://riverwestfitness.com/",
+   "email": "riverwestfit@gmail.com",
+   "category": "Fitness center",
+   "city": "664 W Hubbard St #200, Chicago, IL 60654",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "Page One Pilates",
+   "site": "http://pageonepilates.com/",
+   "email": "hello@pageonepilates.com",
+   "category": "Pilates studio",
+   "city": "213 N Morgan St #1c, Chicago, IL 60607",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "Flow Studio",
+   "site": "http://flowchicago.com/",
+   "email": "info@flowchicago.com",
+   "category": "Pilates studio, Massage therapist",
+   "city": "2248 N Clark St, Chicago, IL 60614",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "105F Hot Yoga, Pilates & Wellness - South Loop",
+   "site": "http://www.105f.com/",
+   "email": "info@105f.com",
+   "category": "Yoga studio",
+   "city": "47 W Polk St, Chicago, IL 60605",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "BossFit Studios",
+   "site": "https://www.bossfitstudios.com/",
+   "email": "info@bossfitstudios.com",
+   "category": "Pilates studio",
+   "city": "848 W Eastman St Rear Entrance, Chicago, IL 60642",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "Half Moon Yoga & Pilates Studio",
+   "site": "https://www.halfmoonchicago.com/",
+   "email": "hello@halfmoonchicago.com",
+   "category": "Pilates studio, Yoga studio",
+   "city": "1133 S Wabash Ave Ste 101, Chicago, IL 60605",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "True Pilates Chicago",
+   "site": "https://www.truepilateschicago.com/",
+   "email": "truepilateschi@gmail.com",
+   "category": "Pilates studio",
+   "city": "770 N Halsted St Ste 100n, Chicago, IL 60642",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "M\u014dtiv Fitness",
+   "site": "https://motivfitness.com/austin-location/",
+   "email": "austin@motivfitness.com",
+   "category": "Physical fitness program, Event venue",
+   "city": "809 S Lamar Blvd Ste K, Austin, TX 78704",
+   "purge_reason": "state=TX not_shopify_woo"
+  },
+  {
+   "name": "Life Time",
+   "site": "https://www.lifetime.life/locations/ny/dumbo.html?utm_source=google&utm_medium=local&utm_campaign=google-local-club",
+   "email": "dumbo@ltfinc.onmicrosoft.com",
+   "category": "Gym, Basketball court",
+   "city": "168 Front St, Brooklyn, NY 11201",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "barre3",
+   "site": "http://barre3.com/studio-locations/austin-downtown",
+   "email": "onlinesupport@barre3.com",
+   "category": "Gym",
+   "city": "115 Sandra Muraida Way, Austin, TX 78703",
+   "purge_reason": "state=TX not_shopify_woo"
+  },
+  {
+   "name": "[solidcore] Downtown Austin",
+   "site": "https://solidcore.co/studios/downtown?utm_source=google&utm_medium=search&utm_campaign=gmb-listing&utm_content=local-listing",
+   "email": "downtownaustin@solidcore.co",
+   "category": "Pilates studio, Fitness center",
+   "city": "204 Colorado St, Austin, TX 78701",
+   "purge_reason": "state=TX not_shopify_woo"
+  },
+  {
+   "name": "HEAT Bootcamp",
+   "site": "http://www.heatbootcamp.com/",
+   "email": "info@heatbootcamp.com",
+   "category": "Fitness center, Boot camp",
+   "city": "2210 S 1st St #A, Austin, TX 78704",
+   "purge_reason": "state=TX not_shopify_woo"
+  },
+  {
+   "name": "Urban Lagree - East Austin",
+   "site": "http://www.urbanlagree.com/",
+   "email": "info@urbanlagree.com",
+   "category": "Fitness center",
+   "city": "1212 Chicon St #104, Austin, TX 78702",
+   "purge_reason": "state=TX not_shopify_woo"
+  },
+  {
+   "name": "TruFusion South Austin",
+   "site": "http://www.trufusionsouthaustin.com/",
+   "email": "studio109@trufusionstudio.com",
+   "category": "Yoga studio, Boxing gym",
+   "city": "4211 S Lamar Blvd Ste B-07, Austin, TX 78704",
+   "purge_reason": "state=TX not_shopify_woo"
+  },
+  {
+   "name": "YTX Yoga, Cycling, Pilates, & Strength Training",
+   "site": "https://www.ytxaustin.com/",
+   "email": "info@ytxaustin.com",
+   "category": "Yoga studio, Boot camp",
+   "city": "2609 Perseverance Dr, Austin, TX 78731",
+   "purge_reason": "state=TX not_shopify_woo"
+  },
+  {
+   "name": "Fitcidence",
+   "site": "https://fitcidence.com/",
+   "email": "studio@fitcidence.com",
+   "category": "Physical fitness program, Hip hop dance class",
+   "city": "2921 E 17th St Ste 100, Austin, TX 78702",
+   "purge_reason": "state=TX not_shopify_woo"
+  },
+  {
+   "name": "Athletic Outcomes",
+   "site": "https://athleticoutcomes.com/riverside",
+   "email": "staff@athleticoutcomes.com",
+   "category": "Gym, Fitness center",
+   "city": "2301-A E Riverside Dr #50, Austin, TX 78741",
+   "purge_reason": "state=TX not_shopify_woo"
+  },
+  {
+   "name": "Grit ATX",
+   "site": "https://www.grit-atx.com/",
+   "email": "hey@grit-atx.com",
+   "category": "Fitness center",
+   "city": "4704B E Cesar Chavez St, Austin, TX 78702",
+   "purge_reason": "state=TX not_shopify_woo"
+  },
+  {
+   "name": "BASE",
+   "site": "https://baseatx.com/",
+   "email": "team@baseatx.com",
+   "category": "Pilates studio, Fitness center",
+   "city": "1401 Art Dilly Dr., Austin, TX 78702",
+   "purge_reason": "state=TX not_shopify_woo"
+  },
+  {
+   "name": "Core Fitness & Physical Therapy",
+   "site": "https://corefitnesspt.com/",
+   "email": "dianefidler@corefitnesspt.com",
+   "category": "Pilates studio, Physical therapy clinic",
+   "city": "2940 W 95th St, Evergreen Park, IL 60805",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "Studio 1002 Pilates",
+   "site": "https://www.chicagoathleticclubs.com/pilates-studios#studio-1002",
+   "email": "info@vitalitystudios.com",
+   "category": "Pilates studio",
+   "city": "1002 W Diversey Pkwy, Chicago, IL 60614",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "LightSpace Pilates & Wellness",
+   "site": "http://lightspacechicago.com/",
+   "email": "info@lightspacechicago.com",
+   "category": "Pilates studio, Fitness center",
+   "city": "2732 N Clark St Fl 2, Chicago, IL 60614",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "Old Irving Park Yoga & Pilates",
+   "site": "http://oldirvingparkyoga.com/",
+   "email": "kathryn@oldirvingparkyoga.com",
+   "category": "Pilates studio, Yoga studio",
+   "city": "4316 W Irving Park Rd, Chicago, IL 60641",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "Pilates Practice Inc.",
+   "site": "http://pilatespracticechicago.com/",
+   "email": "julie@pilatespracticechicago.com",
+   "category": "Pilates studio, Physical fitness program",
+   "city": "1016 N Dearborn Pkwy, Chicago, IL 60610",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "Movement Med",
+   "site": "https://movementmedchicago.com/?utm_source=GMBmain&utm_medium=organic",
+   "email": "shane@movementmedchicago.com",
+   "category": "Pilates studio, Fitness center",
+   "city": "142 E Ontario St Ste 1750, Chicago, IL 60611",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "Studio Forma",
+   "site": "http://studioforma.com/",
+   "email": "contact@studioforma.com",
+   "category": "Pilates studio, Fitness center",
+   "city": "1446 W Barry Ave Floor 1, Chicago, IL 60657",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "[solidcore] River North",
+   "site": "https://solidcore.co/studios/river-north?utm_source=google&utm_medium=search&utm_campaign=gmb-listing&utm_content=local-listing",
+   "email": "rivernorth@solidcore.co",
+   "category": "Pilates studio, Fitness center",
+   "city": "463 W Chicago Ave, Chicago, IL 60654",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "Core Evolution",
+   "site": "http://core-evolution.com/",
+   "email": "info@core-evolution.com",
+   "category": "Pilates studio, Personal trainer",
+   "city": "650 N Dearborn St #250, Chicago, IL 60654",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "[solidcore] Wicker Park",
+   "site": "https://solidcore.co/studios/wicker-park?utm_source=google&utm_medium=search&utm_campaign=gmb-listing&utm_content=local-listing",
+   "email": "wickerpark@solidcore.co",
+   "category": "Pilates studio, Fitness center",
+   "city": "1642 W Division St, Chicago, IL 60622",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "[solidcore] Boystown",
+   "site": "https://solidcore.co/studios/boystown?utm_source=google&utm_medium=search&utm_campaign=gmb-listing&utm_content=local-listing",
+   "email": "boystown@solidcore.co",
+   "category": "Pilates studio, Fitness center",
+   "city": "3312 N Broadway, Chicago, IL 60657",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "BodySense - Holistic Wellness Center & Spa",
+   "site": "http://www.bodysenseusa.com/",
+   "email": "customerservice@bodysenseusa.com",
+   "category": "Massage therapist, Acupuncture clinic",
+   "city": "2212 SW 22nd Ave, Miami, FL 33145",
+   "purge_reason": "state=FL not_shopify_woo"
+  },
+  {
+   "name": "Mint Wellness Center FL",
+   "site": "http://mintwellness.center/",
+   "email": "info@mintwellness.center",
+   "category": "Spa, Beautician",
+   "city": "5631 Biscayne Blvd, Miami, FL 33137",
+   "purge_reason": "state=FL not_shopify_woo"
+  },
+  {
+   "name": "Spa 101",
+   "site": "https://www.spa101miami.com/?SEO_id=GMB-AMER--S-MIABMHF-1",
+   "email": "contact@spa101miami.com",
+   "category": "Massage spa, Spa",
+   "city": "101 Ocean Dr, Miami Beach, FL 33139",
+   "purge_reason": "state=FL not_shopify_woo"
+  },
+  {
+   "name": "Pause Brickell",
+   "site": "https://pausestudio.com/locations/brickell",
+   "email": "brickell@pausestudio.com",
+   "category": "Wellness center, Health spa",
+   "city": "25 SW 9th St, Miami, FL 33130",
+   "purge_reason": "state=FL not_shopify_woo"
+  },
+  {
+   "name": "K'Alma Spa",
+   "site": "https://kalmaspas.com/",
+   "email": "reservations@kalmaspas.com",
+   "category": "Massage spa, Day spa",
+   "city": "1144 Ocean Dr Lower Level, Miami Beach, FL 33139",
+   "purge_reason": "state=FL not_shopify_woo"
+  },
+  {
+   "name": "Privai Spa + Fitness at Kimpton EPIC Hotel Miami",
+   "site": "https://kimptonepic.privaispas.com/",
+   "email": "spaconcierge@privaispas.com",
+   "category": "Spa and health club, Day spa",
+   "city": "270 Biscayne Blvd Way, Miami, FL 33131",
+   "purge_reason": "state=FL not_shopify_woo"
+  },
+  {
+   "name": "Sunshine wellness spa",
+   "site": "http://sunshinespa.biz/",
+   "email": "huifying@gmail.com",
+   "category": "Massage spa",
+   "city": "1300 Collins Ave # A-1, Miami Beach, FL 33139",
+   "purge_reason": "state=FL not_shopify_woo"
+  },
+  {
+   "name": "Leaf Spa at Brickell Arch",
+   "site": "https://leafspas.com/",
+   "email": "reservations@leafspas.com",
+   "category": "Spa, Day spa",
+   "city": "1395 Brickell Ave, Miami, FL 33131",
+   "purge_reason": "state=FL not_shopify_woo"
+  },
+  {
+   "name": "Bamford Wellness Spa",
+   "site": "https://www.1hotels.com/south-beach/do/bamford-wellness-spa?utm_source=google-gbp&utm_medium=organic&utm_campaign=gbp",
+   "email": "bamfordhaybarnspa@1hotels.com",
+   "category": "Spa, Day spa",
+   "city": "2341 Collins Ave 2nd Floor, Miami Beach, FL 33139",
+   "purge_reason": "state=FL not_shopify_woo"
+  },
+  {
+   "name": "Inner Sol Studio",
+   "site": "https://innersolstudiochi.janeapp.com/",
+   "email": "alyssa@innersolstudiochi.com",
+   "category": "Pilates studio, Acupuncturist",
+   "city": "2158 W Grand Ave Unit 101, Chicago, IL 60612",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "Forth Studio Chicago - Yoga, Strength Training, Pilates, Breathwork, Meditation, Deep Stretch + Soundbath",
+   "site": "http://forthstudiochicago.com/",
+   "email": "hello@forthstudiochicago.com",
+   "category": "Yoga studio",
+   "city": "2871 N Milwaukee Ave, Chicago, IL 60618",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "[solidcore] West Loop",
+   "site": "https://solidcore.co/studios/west-loop?utm_source=google&utm_medium=search&utm_campaign=gmb-listing&utm_content=local-listing",
+   "email": "westloop@solidcore.co",
+   "category": "Pilates studio, Fitness center",
+   "city": "7 S Halsted St, Chicago, IL 60661",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "Pilatesinc",
+   "site": "http://pilatesinc.net/",
+   "email": "pilatesincchicago@gmail.com",
+   "category": "Pilates studio",
+   "city": "1113 W Armitage Ave, Chicago, IL 60614",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "Pilates Advantage",
+   "site": "https://www.thepilatesadvantage.com/",
+   "email": "info@thepilatesadvantage.com",
+   "category": "Pilates studio",
+   "city": "4027 N Broadway, Chicago, IL 60613",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "Flex Wellness - Activation & Pilates",
+   "site": "https://www.flexwellnesschicago.com/",
+   "email": "mauragatesatc@gmail.com",
+   "category": "Pilates studio",
+   "city": "Concourse Level, 195 Harbor Dr, Chicago, IL 60601",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "Classic Pilates",
+   "site": "http://www.classicpilatesoakpark.com/",
+   "email": "classicpilatesinfo@gmail.com",
+   "category": "Pilates studio",
+   "city": "1116 Chicago Ave, Oak Park, IL 60302",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "Haus of Drip, Spa & Wellness",
+   "site": "http://www.hausofdripspawellness.com/",
+   "email": "info@hausofdripspawellness.com",
+   "category": "Medical spa",
+   "city": "1891 Billingsgate Cir # D, Henrico, VA 23238",
+   "purge_reason": "state=VA not_shopify_woo"
+  },
+  {
+   "name": "Temple of Wellness",
+   "site": "http://www.templeofwellness.com/",
+   "email": "templeofwellness@gmail.com",
+   "category": "Wellness center, Alternative medicine practitioner",
+   "city": "1728 E 19th St #1a, Brooklyn, NY 11229",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Aqua Vida Aesthetics and Wellness",
+   "site": "https://www.aquavidamedspa.com/",
+   "email": "info@aquavidamedspa.com",
+   "category": "Medical spa",
+   "city": "467 Franklin St, Havre De Grace, MD 21078",
+   "purge_reason": "state=MD not_shopify_woo"
+  },
+  {
+   "name": "Spa West",
+   "site": "https://www.spawest.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp",
+   "email": "info@spawest.com",
+   "category": "Day spa, Beauty salon",
+   "city": "29109 Center Ridge Rd, Westlake, OH 44145",
+   "purge_reason": "state=OH not_shopify_woo"
+  },
+  {
+   "name": "ValaRiea WellSpa",
+   "site": "http://www.valariea.com/",
+   "email": "valarieawc@gmail.com",
+   "category": "Spa, Laser hair removal service",
+   "city": "2022 S Stewart Ave, Springfield, MO 65804",
+   "purge_reason": "state=MO not_shopify_woo"
+  },
+  {
+   "name": "Red Light Wellness",
+   "site": "https://www.redlight-wellness.com/",
+   "email": "info@redlight-wellness.com",
+   "category": "Manufacturer",
+   "city": "4515 Miami St, St. Louis, MO 63116",
+   "purge_reason": "state=MO not_shopify_woo"
+  },
+  {
+   "name": "Caras Clinic Aesthetics and Wellness",
+   "site": "https://www.injectablesbymina.com/",
+   "email": "info@injectablesbymina.com",
+   "category": "Medical spa, Beauty salon",
+   "city": "927 The Queensway #3, Etobicoke, ON M8Z 5Z7, Canada",
+   "purge_reason": "state=unknown not_shopify_woo"
+  },
+  {
+   "name": "Drip Medi Spa",
+   "site": "http://dripmedispa.com/",
+   "email": "hi@dripmedispa.com",
+   "category": "Medical spa, Skin care clinic",
+   "city": "15 S Dean St, Englewood, NJ 07631",
+   "purge_reason": "state=NJ not_shopify_woo"
+  },
+  {
+   "name": "Pilates Connection",
+   "site": "https://www.pilatesconnectionchicago.com/",
+   "email": "info@pilatesconnectionchicago.com",
+   "category": "Pilates studio",
+   "city": "1609 Oak Ave, Evanston, IL 60201",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "Continuum Fitness Studio",
+   "site": "https://www.thepracticeclub.com/continuum",
+   "email": "hello@thepracticeclub.com",
+   "category": "Fitness center",
+   "city": "311 N Aberdeen St, Chicago, IL 60607",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "Connect 3 Pilates",
+   "site": "http://www.connect3pilates.com/",
+   "email": "kelly.nyhan@gmail.com",
+   "category": "Pilates studio, Fitness center",
+   "city": "415 W Huron St #2E, Chicago, IL 60654",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "[solidcore] Streeterville",
+   "site": "https://solidcore.co/studios/streeterville?utm_source=google&utm_medium=search&utm_campaign=gmb-listing&utm_content=local-listing",
+   "email": "streeterville@solidcore.co",
+   "category": "Pilates studio, Fitness center",
+   "city": "325 E Illinois St Ste R001B, Chicago, IL 60611",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "The Bar Method Chicago - South Loop",
+   "site": "https://barmethod.com/locations/chicago-southloop/?utm_source=google&utm_medium=organic-businesslisting&utm_campaign=gbp-listing&utm_content=tbm62",
+   "email": "chicago-southloop@barmethod.com",
+   "category": "Pilates studio, Fitness center",
+   "city": "2112 S Michigan Ave, Chicago, IL 60616",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "Engage Pilates",
+   "site": "http://www.engagepilatesstudio.com/",
+   "email": "hello@engagepilatesstudio.com",
+   "category": "Pilates studio, Fitness center",
+   "city": "3950 Church St, Evanston, IL 60203",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "Taylored Movements, Inc.",
+   "site": "https://www.tayloredmovements.com/",
+   "email": "tayloredmovements@gmail.com",
+   "category": "Pilates studio",
+   "city": "N Cleaver St, Chicago, IL 60642",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "CHI50 Megaformer Chicago",
+   "site": "https://www.chi50.com/",
+   "email": "info@chi50.com",
+   "category": "Gym",
+   "city": "3220 N Lincoln Ave, Chicago, IL 60657",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "Lympha Spa & Massage",
+   "site": "https://lymphaspaandmassage.com/",
+   "email": "fiona@lymphaspaandmassage.com",
+   "category": "Massage therapist, Day spa",
+   "city": "13137 University Ave #100, Clive, IA 50325",
+   "purge_reason": "state=IA not_shopify_woo"
+  },
+  {
+   "name": "Speakeasy Wellness",
+   "site": "https://speakeasywellness.ca/",
+   "email": "hello@speakeasywellness.ca",
+   "category": "Medical spa",
+   "city": "370 Wilson St E, Ancaster, ON L9G 4S4, Canada",
+   "purge_reason": "state=unknown not_shopify_woo"
+  },
+  {
+   "name": "Class Skin Wellness Center & Spa Skin Body Care",
+   "site": "http://classskinwellnesscenter.com/",
+   "email": "the.classskincare@gmail.com",
+   "category": "Lymph drainage therapist, Facial spa",
+   "city": "3133 Central Ave #103, Union City, NJ 07087",
+   "purge_reason": "state=NJ not_shopify_woo"
+  },
+  {
+   "name": "Respire Salt Spa",
+   "site": "https://www.respiresaltspa.com/",
+   "email": "breathefreely@respiresaltspa.com",
+   "category": "Spa",
+   "city": "14 S Short St, Troy, OH 45373",
+   "purge_reason": "state=OH not_shopify_woo"
+  },
+  {
+   "name": "The Wellness Center at Antioch College",
+   "site": "https://antiochcollege.edu/wellness-center/",
+   "email": "wellnessfrontdesk@antiochcollege.edu",
+   "category": "Wellness center",
+   "city": "240 E South College St, Yellow Springs, OH 45387",
+   "purge_reason": "state=OH not_shopify_woo"
+  },
+  {
+   "name": "Barre Fusion",
+   "site": "https://barrefusionatl.com/",
+   "email": "barrefusionatl@gmail.com",
+   "category": "Fitness center",
+   "city": "2951 N Druid Hills Rd, Atlanta, GA 30329",
+   "purge_reason": "state=GA not_shopify_woo"
+  },
+  {
+   "name": "Pink Barre",
+   "site": "http://www.pink-barre.com/",
+   "email": "kamila@pink-barre.com",
+   "category": "Physical fitness program, Ballet school",
+   "city": "inside Luma Dance, 4920 Roswell Rd, Sandy Springs, GA 30342",
+   "purge_reason": "state=GA not_shopify_woo"
+  },
+  {
+   "name": "Tri Barre",
+   "site": "https://www.tribarreatl.com/",
+   "email": "tribarreatl@gmail.com",
+   "category": "Fitness center",
+   "city": "365 Peachtree Hills Ave NE Unit 204, Atlanta, GA 30305",
+   "purge_reason": "state=GA not_shopify_woo"
+  },
+  {
+   "name": "Raising Your Barre",
+   "site": "http://www.raisingyourbarre.com/",
+   "email": "info@raisingyourbarre.com",
+   "category": "Pilates studio",
+   "city": "1390 Memorial Dr SE Ste B, Atlanta, GA 30317",
+   "purge_reason": "state=GA not_shopify_woo"
+  },
+  {
+   "name": "The Sky Barre Downtown Beltline",
+   "site": "http://www.theskybarre.com/",
+   "email": "info@theskybarre.com",
+   "category": "Fitness center, Amusement center",
+   "city": "210 Bill Kennedy Wy SE #902, Atlanta, GA 30316",
+   "purge_reason": "state=GA not_shopify_woo"
+  },
+  {
+   "name": "Avant Garde Total Wellness Centers",
+   "site": "http://avantgardetotalwellness.zoca.com/",
+   "email": "info@agtwc.com",
+   "category": "Spa, Lymph drainage therapist",
+   "city": "66 Newark Pompton Turnpike, Riverdale, NJ 07457",
+   "purge_reason": "state=NJ not_shopify_woo"
+  },
+  {
+   "name": "A to Zen Bodyworks Healing Spa",
+   "site": "http://atozenbodyworks.com/",
+   "email": "massage@atozenbodyworks.com",
+   "category": "Massage spa, Day spa",
+   "city": "520 Stokes Rd # C2, Medford, NJ 08055",
+   "purge_reason": "state=NJ not_shopify_woo"
+  },
+  {
+   "name": "EOS Medical Spa",
+   "site": "https://www.eosmedspa.com/",
+   "email": "careteam@eos-stl.com",
+   "category": "Medical spa",
+   "city": "3860 S Lindbergh Blvd Ste 108, St. Louis, MO 63127",
+   "purge_reason": "state=MO not_shopify_woo"
+  },
+  {
+   "name": "Newest Beginnings Wellness Center",
+   "site": "https://www.newestbeginnings.com/",
+   "email": "info@newestbeginnings.com",
+   "category": "Medical spa, Facial spa",
+   "city": "357 US-9 Unit A7, Manalapan Township, NJ 07726",
+   "purge_reason": "state=NJ not_shopify_woo"
+  },
+  {
+   "name": "East Bank Club",
+   "site": "http://www.eastbankclub.com/",
+   "email": "memberservices@eastbankclub.com",
+   "category": "Spa, Coffee shop",
+   "city": "500 N Kingsbury St, Chicago, IL 60654",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "Elivate Med Spa and Wellness",
+   "site": "http://www.elivatemedspa.com/",
+   "email": "info@elivatemedspa.com",
+   "category": "Medical spa, Facial spa",
+   "city": "1455 E Putnam Ave, Old Greenwich, CT 06870",
+   "purge_reason": "state=CT not_shopify_woo"
+  },
+  {
+   "name": "Dante Salon & Wellness Spa",
+   "site": "http://www.dantesalonandspa.com/?y_source=1_MjAzOTM2MDgtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D",
+   "email": "contact@dantesalonandspa.com",
+   "category": "Beauty salon, Eyelash salon",
+   "city": "3943 Blenheim Blvd, Fairfax, VA 22030",
+   "purge_reason": "state=VA not_shopify_woo"
+  },
+  {
+   "name": "New Earth Wellness Centre LTD",
+   "site": "https://newearthwellness.ca/",
+   "email": "info@newearthwellness.ca",
+   "category": "Wellness center",
+   "city": "152 Lesperance Rd Unit 2, Tecumseh, ON N8N 1W1, Canada",
+   "purge_reason": "state=unknown not_shopify_woo"
+  },
+  {
+   "name": "Pvolve Chicago - West Loop",
+   "site": "https://studios.pvolve.com/chicago-west-loop?utm_source=google&utm_medium=organic&utm_campaign=google_business_profile&utm_content=chicago-west-loop",
+   "email": "chistudio@pvolve.com",
+   "category": "Pilates studio, Body shaping class",
+   "city": "730 W Randolph St, Chicago, IL 60661",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "Ritual Hot Yoga - River North",
+   "site": "https://ritualhotyoga.com/",
+   "email": "chicagoconcierge@ritualhotyoga.com",
+   "category": "Yoga studio",
+   "city": "750 N Franklin St, Chicago, IL 60654",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "Chi-Town Bodywork and Movement",
+   "site": "https://chibodyworkmovement.com/",
+   "email": "dbpogoff@gmail.com",
+   "category": "Wellness center",
+   "city": "142 E Ontario St Ste 1750, Chicago, IL 60611",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "Life Time",
+   "site": "https://www.lifetime.life/locations/il/river-north-one-chicago?utm_source=google&utm_medium=local&utm_campaign=google-local-club",
+   "email": "rivernorthchicago@ltfinc.onmicrosoft.com",
+   "category": "Pilates studio, Athletic club",
+   "city": "15 W Chicago Ave, Chicago, IL 60654",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "Equinox The Loop",
+   "site": "https://www.equinox.com/clubs/chicago/loop?cid=gmb",
+   "email": "alexis.normandia@equinox.com",
+   "category": "Pilates studio, Fitness center",
+   "city": "200 W Monroe St, Chicago, IL 60606",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "Step It Up With Steph Weight Loss for Women",
+   "site": "http://www.stepitupwithsteph.com/",
+   "email": "info@stepitupwithsteph.com",
+   "category": "Pilates studio, Gym",
+   "city": "980 N Michigan Ave Suite 1400, Chicago, IL 60611",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "Lateral Fitness",
+   "site": "http://trainlateral.com/",
+   "email": "info@trainlateral.com",
+   "category": "Pilates studio, Golf instructor",
+   "city": "314 W Superior St, Chicago, IL 60654",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "Equinox Fulton Market",
+   "site": "https://www.equinox.com/clubs/chicago/fulton-market?cid=gmb",
+   "email": "austin.musgrove@equinox.com",
+   "category": "Pilates studio, Fitness center",
+   "city": "201 N Sangamon St, Chicago, IL 60607",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "TREVI Longevity & Aesthetics Institute",
+   "site": "https://trevihealth.co/request-consultation?utm_source=google&utm_medium=gmb&utm_campaign=gmb&utm_term=north_shore",
+   "email": "connect@trevihealth.co",
+   "category": "Medical spa, Wellness center",
+   "city": "595 Elm Pl Ste 208, Highland Park, IL 60035",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "Laser Skin & Wellness Center",
+   "site": "https://laserskinwellnessdesplaines.zoca.com/?utm_source=googlemaps&utm_medium=googlemaps&utm_campaign=googlemaps",
+   "email": "laserskinwellness99@gmail.com",
+   "category": "Laser hair removal service, Facial spa",
+   "city": "2454 E Dempster St #305, Des Plaines, IL 60016",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "SkyBalance MedSpa",
+   "site": "https://www.skybalancemedspa.com/?utm_source=google&utm_medium=organic&utm_campaign=gmb",
+   "email": "skybalancemedspa@gmail.com",
+   "category": "Medical spa, Doctor",
+   "city": "1140 S Roselle Rd, Schaumburg, IL 60193",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "The DRIPBaR Crown Point",
+   "site": "https://thedripbarcrownpoint.zoca.com/",
+   "email": "crownpoint185@thedripbar.com",
+   "category": "Wellness center, Weight loss service",
+   "city": "10480 Broadway, Crown Point, IN 46307",
+   "purge_reason": "state=IN not_shopify_woo"
+  },
+  {
+   "name": "VIO Med Spa | Upper Arlington",
+   "site": "https://viomedspa.com/upper-arlington/?utm_source=google&utm_medium=organic&utm_campaign=gbp-listing&utm_content=upper-arlington",
+   "email": "upperarlington@viomedspa.com",
+   "category": "Medical spa, Facial spa",
+   "city": "1659 W Lane Ave, Upper Arlington, OH 43221",
+   "purge_reason": "state=OH not_shopify_woo"
+  },
+  {
+   "name": "Beauty Culture MedSpa",
+   "site": "https://culturecollectivebrands.com/",
+   "email": "info@culturecollectivebrands.com",
+   "category": "Medical spa",
+   "city": "2525 S Telegraph Rd Suite 202, Bloomfield Hills, MI 48302",
+   "purge_reason": "state=MI not_shopify_woo"
+  },
+  {
+   "name": "VIO Med Spa | Strongsville",
+   "site": "https://viomedspa.com/strongsville/?utm_source=google&utm_medium=organic&utm_campaign=gbp-listing&utm_content=strongsville",
+   "email": "strongsville@viomedspa.com",
+   "category": "Medical spa, Facial spa",
+   "city": "13461 Pearl Rd, Strongsville, OH 44136",
+   "purge_reason": "state=OH not_shopify_woo"
+  },
+  {
+   "name": "Soho House Chicago",
+   "site": "https://www.sohohouse.com/houses/soho-house-chicago?utm_source=google&utm_medium=organic&utm_campaign=googlemybusiness",
+   "email": "membersupport@sohohouse.com",
+   "category": "Spa, Bar",
+   "city": "113-125 N Green St, Chicago, IL 60607",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "Slimming Solutions Med Spa",
+   "site": "https://slimmingsolutionsspa.com/",
+   "email": "joi@slimmingsolutionsspa.com",
+   "category": "Medical spa, Facial spa",
+   "city": "501 SE Douglas St, Lee's Summit, MO 64063",
+   "purge_reason": "state=MO not_shopify_woo"
+  },
+  {
+   "name": "ICT Wellness and Aesthetics",
+   "site": "https://www.ictwellness.com/",
+   "email": "some@gmail.com",
+   "category": "Medical spa, Nutritionist",
+   "city": "2121 N Tyler Rd Ste 117, Wichita, KS 67212",
+   "purge_reason": "state=KS not_shopify_woo"
+  },
+  {
+   "name": "Bella Luna Aesthetics and Wellness",
+   "site": "http://www.bellalunamedispa.com/",
+   "email": "info@bellalunamedispa.com",
+   "category": "Medical spa, Facial spa",
+   "city": "1500 Main St Ste 109, Springfield, MA 01115",
+   "purge_reason": "state=MA not_shopify_woo"
+  },
+  {
+   "name": "Naturally You Med Spa | Wellness",
+   "site": "https://www.naturallyyoumichigan.com/?utm_source=GMB&utm_medium=local&utm_campaign=st-joseph-mi",
+   "email": "contact@naturallyyoumichigan.com",
+   "category": "Medical spa, Facial spa",
+   "city": "2795 Kimmel St, Stevensville, MI 49127",
+   "purge_reason": "state=MI not_shopify_woo"
+  },
+  {
+   "name": "Audience 1 Medical",
+   "site": "https://audience1medical.com/",
+   "email": "care@audience1medical.com",
+   "category": "Medical spa, IV therapy service",
+   "city": "6725 Miami Ave Ste 201, Madeira, OH 45243",
+   "purge_reason": "state=OH not_shopify_woo"
+  },
+  {
+   "name": "Elements Massage and Wellness of Tiffin LLC",
+   "site": "https://www.vagaro.com/elementsmassageandwellness",
+   "email": "elementsmw4u@gmail.com",
+   "category": "Massage therapist",
+   "city": "674 Miami St A, Tiffin, OH 44883",
+   "purge_reason": "state=OH not_shopify_woo"
+  },
+  {
+   "name": "Equinox Williamsburg",
+   "site": "https://www.equinox.com/clubs/new-york/brooklyn/williamsburg?cid=gmb",
+   "email": "seam.khan@equinox.com",
+   "category": "Gym, Fitness center",
+   "city": "246 Bedford Ave, Brooklyn, NY 11211",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "CrossFit Virtuosity",
+   "site": "http://www.crossfitvirtuosity.com/",
+   "email": "contact@crossfitvirtuosity.com",
+   "category": "Gym, Personal trainer",
+   "city": "98 Bayard St, Brooklyn, NY 11222",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "CrossFit Bridge & Tunnel",
+   "site": "https://www.crossfitcfbt.com/",
+   "email": "anthony@crossfitbridgeandtunnel.com",
+   "category": "Gym, Personal trainer",
+   "city": "16-11 George St, Ridgewood, NY 11385",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "UNLEASHED NYC",
+   "site": "http://www.crossfitunleashed.com/",
+   "email": "info@crossfitunleashed.com",
+   "category": "Gym, Personal trainer",
+   "city": "36-42 37th St, Astoria, NY 11101",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "CrossFit Gantry",
+   "site": "http://www.crossfitgantry.com/",
+   "email": "jay@crossfitgantry.com",
+   "category": "Fitness center",
+   "city": "10-19 46th Rd, Long Island City, NY 11101",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "CrossFit Middle Village",
+   "site": "http://www.crossfitmiddlevillageandthecirchiit.com/",
+   "email": "julia@chromeintent.com",
+   "category": "Gym, Fitness center",
+   "city": "69-12 Metropolitan Ave, Middle Village, NY 11379",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "South Brooklyn Weightlifting Club",
+   "site": "http://www.southbrooklynwc.com/",
+   "email": "getstrong@southbrooklynwc.com",
+   "category": "Personal trainer, Fitness center",
+   "city": "267 Douglass St #1, Brooklyn, NY 11217",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Equinox Brookfield Place",
+   "site": "https://www.equinox.com/clubs/new-york/downtown/brookfieldplace?cid=gmb",
+   "email": "ben.schofield@equinox.com",
+   "category": "Gym, Fitness center",
+   "city": "225 Liberty St, New York, NY 10281",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "CrossFit Queens",
+   "site": "http://www.crossfitqueensny.com/",
+   "email": "info@crossfitqueens.com",
+   "category": "Gym, Consultant",
+   "city": "25-50 31st St, Astoria, NY 11102",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Equinox Orchard Street",
+   "site": "https://www.equinox.com/clubs/new-york/downtown/orchardst?cid=gmb",
+   "email": "natalie.gargiulo@equinox.com",
+   "category": "Gym, Fitness center",
+   "city": "200 Orchard St, New York, NY 10002",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "CrossFit Dynamix",
+   "site": "http://www.crossfitdynamix.com/",
+   "email": "crossfitdynamix@gmail.com",
+   "category": "Gym",
+   "city": "36-05 20th Ave, Astoria, NY 11105",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "The Borough: CrossFit East Harlem",
+   "site": "http://www.theboroughnyc.com/",
+   "email": "info@theboroughnyc.com",
+   "category": "Gym",
+   "city": "156 E 100th St, New York, NY 10029",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Hudson River Athletics",
+   "site": "https://www.hudsonriverathletics.com/",
+   "email": "info@hudsonriverathletics.com",
+   "category": "Gym, Fitness center",
+   "city": "333 Newark St., Hoboken, NJ 07030",
+   "purge_reason": "state=NJ not_shopify_woo"
+  },
+  {
+   "name": "CrossFit Nine7",
+   "site": "http://www.crossfitnine7.com/",
+   "email": "mail@crossfitnine7.com",
+   "category": "Physical fitness program",
+   "city": "97 E Shore Rd, Manhasset, NY 11030",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Equinox Gold Coast",
+   "site": "https://www.equinox.com/clubs/chicago/goldcoast?cid=gmb",
+   "email": "dan.hagen@equinox.com",
+   "category": "Pilates studio, Fitness center",
+   "city": "900 N Michigan Ave, Chicago, IL 60611",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "VIO Med Spa | Chesterfield",
+   "site": "https://viomedspa.com/chesterfield/?utm_source=google&utm_medium=organic&utm_campaign=gbp-listing&utm_content=chesterfield",
+   "email": "chesterfield@viomedspa.com",
+   "category": "Medical spa, Facial spa",
+   "city": "15872 Fountain Plaza Dr, Chesterfield, MO 63017",
+   "purge_reason": "state=MO not_shopify_woo"
+  },
+  {
+   "name": "Longevity Spa",
+   "site": "https://www.lipodoc.com/longevity-spa-menu/",
+   "email": "info@lipodoc.com",
+   "category": "Medical spa, Plastic surgeon",
+   "city": "1700 Central Rd, Arlington Heights, IL 60005",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "Miami Glow Tanning",
+   "site": "http://miamiglowtanning.ca/",
+   "email": "miamiglowtanning1@gmail.com",
+   "category": "Tanning salon",
+   "city": "105 Colborne St W, Brantford, ON N3T 1K8, Canada",
+   "purge_reason": "state=unknown not_shopify_woo"
+  },
+  {
+   "name": "Aesthetic Beauty Lounge, Inc",
+   "site": "https://aestheticbeautylounge.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp&utm_content=HighlandPark",
+   "email": "jack@greensock.com",
+   "category": "Medical spa, Beauty salon",
+   "city": "1899 2nd St, Highland Park, IL 60035",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "Destination Nursing Aesthetics",
+   "site": "https://dnamedspa.janeapp.com/locations/destination-nursing-aesthetics",
+   "email": "payroll@janeapp.com",
+   "category": "Medical spa, Lymph drainage therapist",
+   "city": "5918 W North Ave, Milwaukee, WI 53208",
+   "purge_reason": "state=WI not_shopify_woo"
+  },
+  {
+   "name": "Nelipot's Mind & Body Rejuvenation",
+   "site": "http://mysite.vagaro.com/nelipotsmindandbodyrejuvenation",
+   "email": "nelipotswellness@gmail.com",
+   "category": "Massage therapist, Hypnotherapy service",
+   "city": "4629 N Port Washington Rd, Glendale, WI 53212",
+   "purge_reason": "state=WI not_shopify_woo"
+  },
+  {
+   "name": "VIO Med Spa | Toledo",
+   "site": "https://viomedspa.com/toledo/?utm_source=google&utm_medium=organic&utm_campaign=gbp-listing&utm_content=toledo",
+   "email": "toledo@viomedspa.com",
+   "category": "Medical spa, Facial spa",
+   "city": "4038 Talmadge Rd Suite 103, Toledo, OH 43623",
+   "purge_reason": "state=OH not_shopify_woo"
+  },
+  {
+   "name": "VIO Med Spa | Carmel",
+   "site": "https://viomedspa.com/carmel/?utm_source=google&utm_medium=organic&utm_campaign=gbp-listing&utm_content=carmel",
+   "email": "carmel@viomedspa.com",
+   "category": "Medical spa, Facial spa",
+   "city": "2454 E 146th St, Carmel, IN 46033",
+   "purge_reason": "state=IN not_shopify_woo"
+  },
+  {
+   "name": "VIO Med Spa | West Bloomfield",
+   "site": "https://viomedspa.com/west-bloomfield/?utm_source=google&utm_medium=organic&utm_campaign=gbp-listing&utm_content=west-bloomfield",
+   "email": "wb@viomedspa.com",
+   "category": "Medical spa, Facial spa",
+   "city": "6629 Orchard Lake Rd, West Bloomfield Township, MI 48322",
+   "purge_reason": "state=MI not_shopify_woo"
+  },
+  {
+   "name": "Equinox Park Avenue",
+   "site": "https://www.equinox.com/clubs/new-york/midtown/park?cid=gmb",
+   "email": "concierge@equinox.com",
+   "category": "Gym, Fitness center",
+   "city": "1 Park Ave, New York, NY 10016",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "5 Towns CrossFit",
+   "site": "http://www.5townscrossfit.com/",
+   "email": "info@5townscrossfit.com",
+   "category": "Gym, Fitness center",
+   "city": "430 Doughty Blvd C, Inwood, NY 11096",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "NorthEast Health Performance",
+   "site": "https://northeasthealthperformance.com/",
+   "email": "manny@northeasthealthperformance.com",
+   "category": "Personal trainer, Fitness center",
+   "city": "271 Main St, Eastchester, NY 10709",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "CrossFit Result",
+   "site": "https://www.altafit.us/welcometoaltafit",
+   "email": "info@altafit.us",
+   "category": "Gym",
+   "city": "5 Plain Ave, New Rochelle, NY 10801",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Laugh Live Love Wellness LLC",
+   "site": "http://laughlivelovewellnessllc.booksy.com/",
+   "email": "help.us@booksy.com",
+   "category": "Health and beauty shop",
+   "city": "17515 W Nine Mile Rd Ste 160, Southfield, MI 48075",
+   "purge_reason": "state=MI not_shopify_woo"
+  },
+  {
+   "name": "MOTIVNY Physical Therapy and Coaching",
+   "site": "http://www.motivny.com/",
+   "email": "connect@motivny.com",
+   "category": "Physical therapist, Fitness center",
+   "city": "Front A, 199 Mott St FRNT A, New York, NY 10012",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Balance on Buffalo",
+   "site": "https://balanceonbuffalo.com/",
+   "email": "infobalanceonbuffalo@gmail.com",
+   "category": "Wellness center, Meditation instructor",
+   "city": "924 Buffalo St, Manitowoc, WI 54220",
+   "purge_reason": "state=WI not_shopify_woo"
+  },
+  {
+   "name": "Ephrata Strength and Conditioning East",
+   "site": "http://www.ephratastrengthandconditioning.net/",
+   "email": "brandtz24@hotmail.com",
+   "category": "Fitness center, Personal trainer",
+   "city": "531 N 4th St, Denver, PA 17517",
+   "purge_reason": "state=PA not_shopify_woo"
+  },
+  {
+   "name": "Crossfit The Rock",
+   "site": "http://crossfittherock.com/",
+   "email": "janice@crossfittherock.com",
+   "category": "Gym, Physical fitness program",
+   "city": "40 Maple Ave, Rockville Centre, NY 11570",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Aura Beauty",
+   "site": "http://www.aurabeautykenosha.squarespace.com/",
+   "email": "aurapmu@gmail.com",
+   "category": "Facial spa, Beauty salon",
+   "city": "1000 60th St, Kenosha, WI 53140",
+   "purge_reason": "state=WI not_shopify_woo"
+  },
+  {
+   "name": "Sanctuary Fitness",
+   "site": "http://sanctuaryfitnessli.com/",
+   "email": "sanctuary2200@gmail.com",
+   "category": "Gym",
+   "city": "2200 Marcus Ave, New Hyde Park, NY 11042",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Island Park Fitness",
+   "site": "http://islandparkfitness.com/",
+   "email": "info@islandparkfitness.com",
+   "category": "Fitness center",
+   "city": "4454 Austin Blvd, Island Park, NY 11558",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Lyfe Fitness",
+   "site": "http://www.trainlyfe.com/",
+   "email": "daniel@trainlyfe.com",
+   "category": "Gym, Fitness center",
+   "city": "445 Merrick Rd, Oceanside, NY 11572",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Pinnacle Strength and Fitness",
+   "site": "https://pinnaclestrengthandfitness.com/",
+   "email": "pinnaclestrengthandfitness@gmail.com",
+   "category": "Weightlifting area, Fitness center",
+   "city": "2887 N Reading Rd, Denver, PA 17517",
+   "purge_reason": "state=PA not_shopify_woo"
+  },
+  {
+   "name": "CrossFit 516",
+   "site": "http://www.crossfit516.com/",
+   "email": "crossfit516@gmail.com",
+   "category": "Fitness center, Personal trainer",
+   "city": "7 Roselle St, Mineola, NY 11501",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Push Fitness Club of Fresh Meadows",
+   "site": "https://www.pushfitnessclub.com/fresh-meadows/?utm_source=gbp&utm_medium=organic&utm_campaign=fm_profile",
+   "email": "davenels@pushfitnessclub.com",
+   "category": "Gym, Fitness center",
+   "city": "188-10 Union Tpke, Fresh Meadows, NY 11366",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Crossfit Exceed",
+   "site": "http://www.crossfitexceed.com/",
+   "email": "info@crossfitexceed.com",
+   "category": "Personal trainer, Gym",
+   "city": "200 Pemberwick Rd, Greenwich, CT 06831",
+   "purge_reason": "state=CT not_shopify_woo"
+  },
+  {
+   "name": "Palm Beach Tan",
+   "site": "https://palmbeachtan.com/locations/OH/Lima-Cable-Road/?utm_source=google_my_business&utm_medium=organic&utm_campaign=seo&utm_content=COL201",
+   "email": "franchise@palmbeachtan.com",
+   "category": "Tanning salon, Beauty product supplier",
+   "city": "927 N Cable Rd, Lima, OH 45805",
+   "purge_reason": "state=OH not_shopify_woo"
+  },
+  {
+   "name": "Dazzle Nails & Spas",
+   "site": "https://dazzlenails.favesalon.com/",
+   "email": "dazzlenails@favesalon.com",
+   "category": "Nail salon",
+   "city": "117 N Wabash Ave, Chicago, IL 60602",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "Odyssey Barbell Club",
+   "site": "https://www.odysseybarbell.com/",
+   "email": "management@odysseybarbell.com",
+   "category": "Gym, Fitness center",
+   "city": "154 Main St Unit D, Salem, NH 03079",
+   "purge_reason": "state=NH not_shopify_woo"
+  },
+  {
+   "name": "The Fit House",
+   "site": "https://fithouselb.com/",
+   "email": "thefithouselb@gmail.com",
+   "category": "Gym, Fitness center",
+   "city": "262 E Park Ave, Long Beach, NY 11561",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Rammos Plastic Surgery & MedSpa",
+   "site": "http://rammosplasticsurgery.com/",
+   "email": "info@rammosplasticsurgery.com",
+   "category": "Plastic surgeon, Cosmetic surgeon",
+   "city": "4911 N Executive Dr Ste 100, Peoria, IL 61614",
+   "purge_reason": "state=IL not_shopify_woo"
+  },
+  {
+   "name": "CrossFit Strong Island",
+   "site": "http://www.crossfitstrongisland.com/",
+   "email": "info@crossfitstrongisland.com",
+   "category": "Gym, Fitness center",
+   "city": "26 Benson Ln, Merrick, NY 11566",
+   "purge_reason": "state=NY not_shopify_woo"
+  },
+  {
+   "name": "Orangetheory Fitness",
+   "site": "https://www.orangetheory.com/en-us/locations/scarsdale-new-york-0696?utm_medium=seo&utm_source=gg&utm_term=corporate&utm_campaign=soci",
+   "email": "studiomanager0696@orangetheoryfitness.com",
+   "category": "Gym, Fitness center",
+   "city": "1019 Central Park Ave, Scarsdale, NY 10583",
+   "purge_reason": "state=NY not_shopify_woo"
+  }
+ ]
+}

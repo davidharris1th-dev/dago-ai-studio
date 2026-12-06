@@ -1,0 +1,42 @@
+name: Lead Harvest Bot
+on:
+  workflow_dispatch:
+    inputs:
+      categories:
+        description: "Optional: comma-separated eachspy category paths (leave empty = curated niches, auto-rotated)"
+        required: false
+        default: ""
+      state_focus:
+        description: "Optional: force one focus state (CA WA OR CO NC TN NV). Empty = auto: zero-sends-today state"
+        required: false
+        default: ""
+      max_sites:
+        description: "How many sites to probe (default 60)"
+        required: false
+        default: "60"
+
+permissions:
+  contents: write
+
+jobs:
+  harvest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Harvest US fresh-state Shopify/Woo leads ($0, eachspy directories)
+        env:
+          HARVEST_CATEGORIES: ${{ github.event.inputs.categories }}
+          STATE_FOCUS: ${{ github.event.inputs.state_focus }}
+          HARVEST_MAX_SITES: ${{ github.event.inputs.max_sites }}
+        run: python tools/lead_harvest_bot.py
+      - name: Commit queue + report
+        run: |
+          git config user.name "lead-harvest-bot"
+          git config user.email "actions@noreply.github.com"
+          git add tools/apify_leads.json tools/harvest_report.json
+          git diff --cached --quiet || git commit -m "Lead harvest $(date -u +%F): +$(python3 -c "import json;print(len(json.load(open('tools/harvest_report.json'))['new_leads']))") leads"
+          git pull --rebase origin main || true
+          git push origin HEAD || { sleep 5 && git pull --rebase origin main && git push origin HEAD; }

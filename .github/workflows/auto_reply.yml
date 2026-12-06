@@ -1,0 +1,36 @@
+name: Auto Reply Agent
+on:
+  schedule:
+    - cron: "0 * * * *"  # hourly; script filters leads by recipient-local 9:00-11:30 AM weekday window
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  think-and-reply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Sweep, think, reply
+        env:
+          MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+          GMAIL_CREDENTIALS: "gmail_cred11788539,irebamiwaree,shopify"
+          REPLY_CAP: "12"
+        run: python tools/auto_reply_agent.py
+      - name: Commit reply log
+        run: |
+          git config user.name "auto-reply-bot"
+          git config user.email "actions@noreply.github.com"
+          git add tools/auto_reply_log.csv tools/auto_reply_report.json tools/suppression_list.json
+          git diff --cached --quiet || git commit -m "Auto reply agent update $(date -u +%F-%H%M)"
+          git pull --rebase origin main || true
+          git push origin HEAD || { sleep 5 && git pull --rebase origin main && git push origin HEAD; }
+      - name: Upload report
+        uses: actions/upload-artifact@v4
+        with:
+          name: auto_reply_report
+          path: tools/auto_reply_report.json

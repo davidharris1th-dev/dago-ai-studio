@@ -1,0 +1,48 @@
+{
+ "run_utc": "2026-11-30T19:17:03.350830+00:00",
+ "focus": "NV",
+ "added": [
+  {
+   "name": "SLMD Skincare by Sandra Lee, M.D. - Dr. \u2026",
+   "site": "https://slmdskincare.com/",
+   "email": "service@slmdskincare.com",
+   "category": "shopify store",
+   "city": "CA"
+  },
+  {
+   "name": "OLIVE ATELIERS | Timeless Furniture, Antiques & Home \u2026",
+   "site": "https://oliveateliers.com/",
+   "email": "orders@oliveateliers.com",
+   "category": "shopify store",
+   "city": "CA"
+  },
+  {
+   "name": "Mike Wolfe | American Pickers | Antique Archaeology \u2026",
+   "site": "https://antiquearchaeology.com/",
+   "email": "orders@antiquearchaeology.com",
+   "category": "shopify store",
+   "city": "CA"
+  },
+  {
+   "name": "BLACKMAN CRUZ | Exceptional Antiques, Furniture & Art \u2026",
+   "site": "https://blackmancruz.com/",
+   "email": "info@blackmancruz.com",
+   "category": "shopify store",
+   "city": "CA"
+  },
+  {
+   "name": "Antiques And Teacups",
+   "site": "https://antiquesandteacups.com/",
+   "email": "antiquesandteacups@gmail.com",
+   "category": "shopify store",
+   "city": "WA"
+  }
+ ],
+ "states_seen_in_batch": {
+  "CA": 8
+ },
+ "index_stores": 8387,
+ "probed_total": 240,
+ "unprobed_left": 8147,
+ "queue_total": 6
+}

@@ -1,0 +1,1962 @@
+{
+ "processed_utc": "2026-11-30T12:58:07.928800+00:00",
+ "pool_rows": 1500,
+ "kept": [
+  {
+   "name": "101 Mobility",
+   "site": "https://101mobility.com/",
+   "email": "lkisner@101mobility.com",
+   "category": "woocommerce store",
+   "city": "NC"
+  },
+  {
+   "name": "1St Atlantic Insurance Group",
+   "site": "https://1statlanticsurety.com/",
+   "email": "info@1statlanticsurety.com",
+   "category": "woocommerce store",
+   "city": "NC"
+  },
+  {
+   "name": "303 Companies",
+   "site": "https://303companies.com/",
+   "email": "info@303companies.com",
+   "category": "woocommerce store",
+   "city": "CO"
+  },
+  {
+   "name": "3 mile lane Co",
+   "site": "https://3milelaneco.com/",
+   "email": "info@3milelaneco.com",
+   "category": "woocommerce store",
+   "city": "OR"
+  },
+  {
+   "name": "Insurance Agency Inc",
+   "site": "https://57insuranceagency.com/",
+   "email": "mdiaz@57insuranceagency.com",
+   "category": "woocommerce store",
+   "city": "NC"
+  },
+  {
+   "name": "88 Spirits Corporation",
+   "site": "https://88spirits.com/",
+   "email": "info@88spirits.com",
+   "category": "woocommerce store",
+   "city": "CA"
+  },
+  {
+   "name": "Realty Inc",
+   "site": "https://5280homes.com/",
+   "email": "listings@5280homes.com",
+   "category": "woocommerce store",
+   "city": "CO"
+  },
+  {
+   "name": "Abiding Hope Church",
+   "site": "https://abidinghope.org/",
+   "email": "pastordoug@abidinghope.org",
+   "category": "woocommerce store",
+   "city": "CO"
+  },
+  {
+   "name": "Ace DuraFlo Systems, LLC",
+   "site": "https://aceduraflo.com/",
+   "email": "info@aceduraflo.com",
+   "category": "woocommerce store",
+   "city": "CA"
+  },
+  {
+   "name": "advancedroofingnw.com -",
+   "site": "https://advancedroofingnw.com/",
+   "email": "berke@advancedroofingnw.com",
+   "category": "woocommerce store",
+   "city": "WA"
+  },
+  {
+   "name": "Advanced Government Services Inc",
+   "site": "https://advancedgovernmentservices.com/",
+   "email": "sales@advancedgovernmentservices.com",
+   "category": "woocommerce store",
+   "city": "WA"
+  },
+  {
+   "name": "Automated Equipment Company",
+   "site": "https://aegates.com/",
+   "email": "repair@aegates.com",
+   "category": "woocommerce store",
+   "city": "WA"
+  },
+  {
+   "name": "All American Air Compressors",
+   "site": "https://allamericancompressors.com/",
+   "email": "info@allamericancompressors.com",
+   "category": "woocommerce store",
+   "city": "CA"
+  },
+  {
+   "name": "Alpha Global Packaging",
+   "site": "https://alphaglobalpackaging.com/",
+   "email": "sales@alphaglobalpackaging.com",
+   "category": "woocommerce store",
+   "city": "WA"
+  },
+  {
+   "name": "American General Media",
+   "site": "https://americangeneralmedia.com/",
+   "email": "management@americangeneralmedia.com",
+   "category": "woocommerce store",
+   "city": "CA"
+  },
+  {
+   "name": "Young Men's Christian Association of Ana",
+   "site": "https://anaheimymca.org/",
+   "email": "info@anaheimymca.org",
+   "category": "woocommerce store",
+   "city": "CA"
+  },
+  {
+   "name": "AngelEye Health",
+   "site": "https://angeleyehealth.com/",
+   "email": "support@angeleyehealth.com",
+   "category": "woocommerce store",
+   "city": "TN"
+  },
+  {
+   "name": "Anything Glass & Restoration",
+   "site": "https://anythingglass.co/",
+   "email": "office@anythingglass.co",
+   "category": "woocommerce store",
+   "city": "CO"
+  },
+  {
+   "name": "API International, Inc",
+   "site": "https://apiint.com/",
+   "email": "info@apiint.com",
+   "category": "woocommerce store",
+   "city": "OR"
+  },
+  {
+   "name": "Aqua-Chem Inc",
+   "site": "https://aqua-chem.com/",
+   "email": "parts@aqua-chem.com",
+   "category": "woocommerce store",
+   "city": "TN"
+  },
+  {
+   "name": "Julie Aragon Lending Team",
+   "site": "https://aragonlending.com/",
+   "email": "info@aragonlending.com",
+   "category": "woocommerce store",
+   "city": "CA"
+  },
+  {
+   "name": "AquaVolo Co",
+   "site": "https://aquavolo.com/",
+   "email": "info@aquavolo.com",
+   "category": "woocommerce store",
+   "city": "CA"
+  },
+  {
+   "name": "ArborPro",
+   "site": "https://arborprousa.com/",
+   "email": "info@arborprousa.com",
+   "category": "woocommerce store",
+   "city": "CA"
+  },
+  {
+   "name": "Argonaut Hotel",
+   "site": "https://argonauthotel.com/",
+   "email": "reservations@argonauthotel.com",
+   "category": "woocommerce store",
+   "city": "CA"
+  },
+  {
+   "name": "ARIID Group",
+   "site": "https://ariid.com/",
+   "email": "info@ariid.com",
+   "category": "woocommerce store",
+   "city": "WA"
+  },
+  {
+   "name": "Arise2read Inc",
+   "site": "https://arise2read.org/",
+   "email": "a2radmin@arise2read.org",
+   "category": "woocommerce store",
+   "city": "TN"
+  },
+  {
+   "name": "Armani Fine Woodworking",
+   "site": "https://armanifinewoodworking.com/",
+   "email": "joseph_armani@hotmail.com",
+   "category": "woocommerce store",
+   "city": "CO"
+  },
+  {
+   "name": "Arsfidei",
+   "site": "https://arsfidei.org/",
+   "email": "inquiry@arsfidei.org",
+   "category": "woocommerce store",
+   "city": "CA"
+  },
+  {
+   "name": "Art2Life",
+   "site": "https://art2life.com/",
+   "email": "info@art2life.com",
+   "category": "woocommerce store",
+   "city": "CA"
+  },
+  {
+   "name": "Asphalt Patch Systems",
+   "site": "https://asphaltpatchsystems.com/",
+   "email": "sales@asphaltpatchsystems.com",
+   "category": "woocommerce store",
+   "city": "WA"
+  },
+  {
+   "name": "Aspira Continuing Education",
+   "site": "https://aspirace.com/",
+   "email": "support@aspirace.com",
+   "category": "woocommerce store",
+   "city": "CA"
+  },
+  {
+   "name": "AT&I Systems",
+   "site": "https://atisecuritysystems.com/",
+   "email": "info@atisecuritysystems.com",
+   "category": "woocommerce store",
+   "city": "CA"
+  },
+  {
+   "name": "Autorabit",
+   "site": "https://autorabit.com/",
+   "email": "info@autorabit.com",
+   "category": "woocommerce store",
+   "city": "CA"
+  },
+  {
+   "name": "American Verification Processing Solutions",
+   "site": "https://avpsolutions.com/",
+   "email": "affiliates@avpsolutions.com",
+   "category": "woocommerce store",
+   "city": "CA"
+  },
+  {
+   "name": "The Bail Project Inc",
+   "site": "https://bailproject.org/",
+   "email": "hello@bailproject.org",
+   "category": "woocommerce store",
+   "city": "CA"
+  },
+  {
+   "name": "BackFlow Theft Protection",
+   "site": "https://backflowtheft.com/",
+   "email": "sales@backflowtheft.com",
+   "category": "woocommerce store",
+   "city": "CA"
+  },
+  {
+   "name": "Barker Industries",
+   "site": "https://barkerind.com/",
+   "email": "sales@barkerind.com",
+   "category": "woocommerce store",
+   "city": "NC"
+  },
+  {
+   "name": "Boys & Girls Clubs of The Ocoee Region",
+   "site": "https://bgcocoee.org/",
+   "email": "admin@bgcocoee.org",
+   "category": "woocommerce store",
+   "city": "TN"
+  },
+  {
+   "name": "Boys And Girls Club of The Redwoods",
+   "site": "https://bgcredwoods.org/",
+   "email": "office@bgcredwoods.org",
+   "category": "woocommerce store",
+   "city": "CA"
+  },
+  {
+   "name": "Biomed Support Services",
+   "site": "https://biomedsupportservices.com/",
+   "email": "dale@biomedsupportservices.com",
+   "category": "woocommerce store",
+   "city": "CO"
+  },
+  {
+   "name": "Bainbridge Island Parks & Trails Foundation",
+   "site": "https://biparksfoundation.org/",
+   "email": "info@biparksfoundation.org",
+   "category": "woocommerce store",
+   "city": "WA"
+  },
+  {
+   "name": "Bit Dealership Software Inc",
+   "site": "https://bitdms.com/",
+   "email": "sales@bitdms.com",
+   "category": "woocommerce store",
+   "city": "TN"
+  },
+  {
+   "name": "United Construction Products Inc",
+   "site": "https://bisonip.com/",
+   "email": "info@bisonip.com",
+   "category": "woocommerce store",
+   "city": "CO"
+  },
+  {
+   "name": "Bitgive Foundation",
+   "site": "https://bitgivefoundation.org/",
+   "email": "info@bitgivefoundation.org",
+   "category": "woocommerce store",
+   "city": "CA"
+  },
+  {
+   "name": "BizCom Global",
+   "site": "https://bizcomglobal.com/",
+   "email": "info@bizcomglobal.com",
+   "category": "woocommerce store",
+   "city": "NC"
+  },
+  {
+   "name": "Bladen Journal",
+   "site": "https://bladenjournal.com/",
+   "email": "news@bladenjournal.com",
+   "category": "woocommerce store",
+   "city": "NC"
+  },
+  {
+   "name": "Bristlecone Family Resources",
+   "site": "https://bristleconereno.com/",
+   "email": "crivera@bristleconereno.com",
+   "category": "woocommerce store",
+   "city": "NV"
+  },
+  {
+   "name": "Brimhall Foods Co Inc",
+   "site": "https://brimsnacks.com/",
+   "email": "ps139@brimsnacks.com",
+   "category": "woocommerce store",
+   "city": "TN"
+  },
+  {
+   "name": "Bug Out",
+   "site": "https://bugoutservice.com/",
+   "email": "info@bugoutservice.com",
+   "category": "woocommerce store",
+   "city": "NC"
+  }
+ ],
+ "platforms": {
+  "woocommerce store": 49
+ },
+ "dropped_count": 412,
+ "drop_reasons": {
+  "dupe/suppressed domain": 1,
+  "state": 403,
+  "no clean email": 4,
+  "not shopify/woo": 4
+ },
+ "dropped_detail": [
+  [
+   "barmethod.com",
+   "dupe/suppressed domain"
+  ],
+  [
+   "1microscopio.com",
+   "state unknown"
+  ],
+  [
+   "107thmechcavsqd.com",
+   "state unknown"
+  ],
+  [
+   "1stallegiant.com",
+   "state unknown"
+  ],
+  [
+   "01guru.com",
+   "no clean email"
+  ],
+  [
+   "10pearls.com",
+   "state unknown"
+  ],
+  [
+   "10xem.com",
+   "state unknown"
+  ],
+  [
+   "24-7marketing.net",
+   "state unknown"
+  ],
+  [
+   "1800runaway.org",
+   "state unknown"
+  ],
+  [
+   "1stoprecruiting.com",
+   "state unknown"
+  ],
+  [
+   "2c8.com",
+   "state unknown"
+  ],
+  [
+   "12bookhotels.com",
+   "state unknown"
+  ],
+  [
+   "23rdveteran.org",
+   "state unknown"
+  ],
+  [
+   "24hrenglish.com",
+   "state unknown"
+  ],
+  [
+   "2fellasnetwork.com",
+   "state unknown"
+  ],
+  [
+   "3aspensmedia.com",
+   "state unknown"
+  ],
+  [
+   "305obgyn.com",
+   "state unknown"
+  ],
+  [
+   "24klima.pl",
+   "state unknown"
+  ],
+  [
+   "502law.com",
+   "state unknown"
+  ],
+  [
+   "7mindsets.com",
+   "state unknown"
+  ],
+  [
+   "52amantes.com",
+   "state unknown"
+  ],
+  [
+   "701studios.com",
+   "state unknown"
+  ],
+  [
+   "981555.de",
+   "state unknown"
+  ],
+  [
+   "a2oak.com",
+   "state unknown"
+  ],
+  [
+   "aaatransportsolutions.com",
+   "state unknown"
+  ],
+  [
+   "a-solutionsinc.com",
+   "state unknown"
+  ],
+  [
+   "a314.com",
+   "state unknown"
+  ],
+  [
+   "502hemp.com",
+   "state unknown"
+  ],
+  [
+   "aardeplan.ch",
+   "state unknown"
+  ],
+  [
+   "abarcahealth.com",
+   "state unknown"
+  ],
+  [
+   "a4hconstruction.com",
+   "state unknown"
+  ],
+  [
+   "aballi.com",
+   "state unknown"
+  ],
+  [
+   "abausa.com",
+   "state unknown"
+  ],
+  [
+   "abeclinics.com",
+   "state unknown"
+  ],
+  [
+   "abcmoldremoval.com",
+   "state unknown"
+  ],
+  [
+   "abcaudiovideo.com",
+   "state unknown"
+  ],
+  [
+   "aastaggaa.com",
+   "state unknown"
+  ],
+  [
+   "ablogtowatch.com",
+   "state unknown"
+  ],
+  [
+   "abita.com",
+   "state unknown"
+  ],
+  [
+   "a1realtorgroup.com",
+   "state unknown"
+  ],
+  [
+   "acauseforthefuture.com",
+   "state unknown"
+  ],
+  [
+   "ablabs.com",
+   "state unknown"
+  ],
+  [
+   "99robots.com",
+   "state unknown"
+  ],
+  [
+   "abebrown.org",
+   "state unknown"
+  ],
+  [
+   "acadomia.com",
+   "state unknown"
+  ],
+  [
+   "acadianmonitoringservices.com",
+   "state unknown"
+  ],
+  [
+   "accent-dental.com",
+   "state unknown"
+  ],
+  [
+   "accuratepools.com",
+   "state unknown"
+  ],
+  [
+   "acedisposal.com",
+   "state unknown"
+  ],
+  [
+   "academygroup.co.nz",
+   "state unknown"
+  ],
+  [
+   "accuvein.com",
+   "state unknown"
+  ],
+  [
+   "acdluminotecnia.org",
+   "state unknown"
+  ],
+  [
+   "acepartyrental.com",
+   "state unknown"
+  ],
+  [
+   "acmanet.org",
+   "state unknown"
+  ],
+  [
+   "act-on.com",
+   "state unknown"
+  ],
+  [
+   "acpabogadosbilbao.com",
+   "state unknown"
+  ],
+  [
+   "accutechsecurity.com",
+   "state unknown"
+  ],
+  [
+   "acmeprints.com",
+   "state unknown"
+  ],
+  [
+   "acuitypro.com",
+   "state unknown"
+  ],
+  [
+   "acuren.com",
+   "state unknown"
+  ],
+  [
+   "adart.ch",
+   "state unknown"
+  ],
+  [
+   "adesa.com",
+   "state unknown"
+  ],
+  [
+   "adornmedspa.com",
+   "state unknown"
+  ],
+  [
+   "advance-ohio.com",
+   "state unknown"
+  ],
+  [
+   "adsmith.biz",
+   "state unknown"
+  ],
+  [
+   "advanced-innovators.com",
+   "state unknown"
+  ],
+  [
+   "advancedisplays.com",
+   "state unknown"
+  ],
+  [
+   "adamsremco.com",
+   "state unknown"
+  ],
+  [
+   "advanceddermclinic.com",
+   "state unknown"
+  ],
+  [
+   "adjud.com.br",
+   "state unknown"
+  ],
+  [
+   "advancedbuildingproducts.com",
+   "state unknown"
+  ],
+  [
+   "aeredockingsolutions.com",
+   "state unknown"
+  ],
+  [
+   "aerofarms.com",
+   "state unknown"
+  ],
+  [
+   "adwllp.com",
+   "state unknown"
+  ],
+  [
+   "afdo.org",
+   "state unknown"
+  ],
+  [
+   "afromaxx.com",
+   "state unknown"
+  ],
+  [
+   "afftech.biz",
+   "state unknown"
+  ],
+  [
+   "afghanliteracy.org",
+   "state unknown"
+  ],
+  [
+   "agewellatl.org",
+   "state unknown"
+  ],
+  [
+   "agiltron.com",
+   "state unknown"
+  ],
+  [
+   "agileittech.com",
+   "state unknown"
+  ],
+  [
+   "aggman.com",
+   "state unknown"
+  ],
+  [
+   "affri.com",
+   "state unknown"
+  ],
+  [
+   "agri-plastics.net",
+   "state unknown"
+  ],
+  [
+   "agmi.com",
+   "state unknown"
+  ],
+  [
+   "agspromaillots.com",
+   "state unknown"
+  ],
+  [
+   "agstate.org",
+   "state unknown"
+  ],
+  [
+   "ahrf.com",
+   "state unknown"
+  ],
+  [
+   "afterburner.group",
+   "state unknown"
+  ],
+  [
+   "agsquared.com",
+   "no clean email"
+  ],
+  [
+   "agvsport.com",
+   "state unknown"
+  ],
+  [
+   "ahealthysmile.com",
+   "state unknown"
+  ],
+  [
+   "aiail.org",
+   "state unknown"
+  ],
+  [
+   "aimmedia.com",
+   "no clean email"
+  ],
+  [
+   "airdesigns.us",
+   "state unknown"
+  ],
+  [
+   "airdock.com",
+   "state unknown"
+  ],
+  [
+   "aim-e.biz",
+   "state unknown"
+  ],
+  [
+   "airpot.com",
+   "state unknown"
+  ],
+  [
+   "aikenscproperties.com",
+   "state unknown"
+  ],
+  [
+   "ajrs.com",
+   "state unknown"
+  ],
+  [
+   "airportlimoservicenj.com",
+   "state unknown"
+  ],
+  [
+   "alcanceuniversitario.com",
+   "state unknown"
+  ],
+  [
+   "agriconchillan.cl",
+   "state unknown"
+  ],
+  [
+   "alconox.com",
+   "state unknown"
+  ],
+  [
+   "alchemybldg.com",
+   "state unknown"
+  ],
+  [
+   "alekstra.com",
+   "state unknown"
+  ],
+  [
+   "alexautogmbh.ch",
+   "state unknown"
+  ],
+  [
+   "allcous.com",
+   "state unknown"
+  ],
+  [
+   "allenhurstfire.org",
+   "state unknown"
+  ],
+  [
+   "allianceforestproducts.com",
+   "state unknown"
+  ],
+  [
+   "allfoils.com",
+   "state unknown"
+  ],
+  [
+   "allinlearning.com",
+   "state unknown"
+  ],
+  [
+   "alloracollective.com",
+   "state unknown"
+  ],
+  [
+   "allianceent.com",
+   "state unknown"
+  ],
+  [
+   "akronporcelain.com",
+   "state unknown"
+  ],
+  [
+   "almavin.com",
+   "state unknown"
+  ],
+  [
+   "alpha7trading.com",
+   "state unknown"
+  ],
+  [
+   "allithost.com",
+   "state unknown"
+  ],
+  [
+   "allstateclinic.com",
+   "state unknown"
+  ],
+  [
+   "alpinerestorationinc.com",
+   "state unknown"
+  ],
+  [
+   "allshelterusa.com",
+   "state unknown"
+  ],
+  [
+   "alquranrecite.com",
+   "state unknown"
+  ],
+  [
+   "altotenis.cl",
+   "state unknown"
+  ],
+  [
+   "altayinc.com",
+   "state unknown"
+  ],
+  [
+   "altax.pl",
+   "state unknown"
+  ],
+  [
+   "amazingbotanicals.net",
+   "state unknown"
+  ],
+  [
+   "alstedefarms.com",
+   "state unknown"
+  ],
+  [
+   "altusdexter.com",
+   "state unknown"
+  ],
+  [
+   "alwaysbeautiful.net",
+   "state unknown"
+  ],
+  [
+   "ambiance-athome.com",
+   "state unknown"
+  ],
+  [
+   "amandamicheleart.com",
+   "state unknown"
+  ],
+  [
+   "amareturismonautico.com",
+   "state unknown"
+  ],
+  [
+   "amdaluminum.com",
+   "state unknown"
+  ],
+  [
+   "americanbreezeair.com",
+   "state unknown"
+  ],
+  [
+   "americachip.com",
+   "state unknown"
+  ],
+  [
+   "americanaturalproducts.com",
+   "state unknown"
+  ],
+  [
+   "americanbalneomedicine.org",
+   "state unknown"
+  ],
+  [
+   "alux.com",
+   "state unknown"
+  ],
+  [
+   "americanwritersmuseum.org",
+   "state unknown"
+  ],
+  [
+   "americanlockandkey.com",
+   "state unknown"
+  ],
+  [
+   "amphil.com",
+   "state unknown"
+  ],
+  [
+   "amebal.com",
+   "state unknown"
+  ],
+  [
+   "amfund.org",
+   "state unknown"
+  ],
+  [
+   "ampurity.com",
+   "state unknown"
+  ],
+  [
+   "amoressa.com",
+   "state unknown"
+  ],
+  [
+   "amplifyfw.org",
+   "state unknown"
+  ],
+  [
+   "amtiowa.com",
+   "state unknown"
+  ],
+  [
+   "amplius.ro",
+   "state unknown"
+  ],
+  [
+   "ameristarhomes.com",
+   "state unknown"
+  ],
+  [
+   "amrottclub.org",
+   "state unknown"
+  ],
+  [
+   "amihungry.com",
+   "state unknown"
+  ],
+  [
+   "andiamogo.com",
+   "state unknown"
+  ],
+  [
+   "amperand.com",
+   "state unknown"
+  ],
+  [
+   "an1.biz",
+   "state unknown"
+  ],
+  [
+   "anesthesiapartners.com",
+   "state unknown"
+  ],
+  [
+   "ana1983.org",
+   "state unknown"
+  ],
+  [
+   "angelsanchezusa.com",
+   "state unknown"
+  ],
+  [
+   "ancora.net",
+   "state unknown"
+  ],
+  [
+   "andrews-dillingham.com",
+   "state unknown"
+  ],
+  [
+   "anyology.com",
+   "state unknown"
+  ],
+  [
+   "anviklodge.com",
+   "state unknown"
+  ],
+  [
+   "antea.tech",
+   "state unknown"
+  ],
+  [
+   "antibus.com",
+   "state unknown"
+  ],
+  [
+   "antennas.com",
+   "state unknown"
+  ],
+  [
+   "antoniolite.com",
+   "state unknown"
+  ],
+  [
+   "anyfocus.org",
+   "state unknown"
+  ],
+  [
+   "angryape.com",
+   "state unknown"
+  ],
+  [
+   "ao1foundation.org",
+   "state unknown"
+  ],
+  [
+   "apiaudio.com",
+   "state unknown"
+  ],
+  [
+   "apexcontrol.com",
+   "state unknown"
+  ],
+  [
+   "applauseyourpaws.com",
+   "state unknown"
+  ],
+  [
+   "aplusreportingservice.com",
+   "state unknown"
+  ],
+  [
+   "appalachiancastiron.com",
+   "state unknown"
+  ],
+  [
+   "animesleepwear.com",
+   "state unknown"
+  ],
+  [
+   "aquadepotinc.com",
+   "state unknown"
+  ],
+  [
+   "arbor.tech",
+   "state unknown"
+  ],
+  [
+   "archsystems.com",
+   "state unknown"
+  ],
+  [
+   "archwaycoatings.com",
+   "state unknown"
+  ],
+  [
+   "araconstruction.com",
+   "state unknown"
+  ],
+  [
+   "archware.net",
+   "state unknown"
+  ],
+  [
+   "appliedacademiclabs.com",
+   "state unknown"
+  ],
+  [
+   "archon-meridian.de",
+   "state unknown"
+  ],
+  [
+   "areaprops.com",
+   "state unknown"
+  ],
+  [
+   "argoind.com",
+   "state unknown"
+  ],
+  [
+   "archmotorcycle.com",
+   "state unknown"
+  ],
+  [
+   "arcviewgroup.com",
+   "state unknown"
+  ],
+  [
+   "arcadiaaerospace.com",
+   "state unknown"
+  ],
+  [
+   "argylesg.com",
+   "state unknown"
+  ],
+  [
+   "areascouts.com",
+   "state unknown"
+  ],
+  [
+   "armoredroofing.com",
+   "state unknown"
+  ],
+  [
+   "armatel.com",
+   "state unknown"
+  ],
+  [
+   "aromadesigners.com",
+   "state unknown"
+  ],
+  [
+   "arrowengineering.com",
+   "state unknown"
+  ],
+  [
+   "armorymassage.com",
+   "state unknown"
+  ],
+  [
+   "arrowpowder.com",
+   "state unknown"
+  ],
+  [
+   "arkaybeverages.com",
+   "state unknown"
+  ],
+  [
+   "artisticvisionslighting.com",
+   "state unknown"
+  ],
+  [
+   "artistsofsarasota.com",
+   "state unknown"
+  ],
+  [
+   "arizonamediation.com",
+   "state unknown"
+  ],
+  [
+   "artcoreservices.com",
+   "state unknown"
+  ],
+  [
+   "artorthodontics.com",
+   "state unknown"
+  ],
+  [
+   "artcortex.co",
+   "state unknown"
+  ],
+  [
+   "armorvci.com",
+   "state unknown"
+  ],
+  [
+   "arwp.com",
+   "state unknown"
+  ],
+  [
+   "ascprivatesecurity.com",
+   "state unknown"
+  ],
+  [
+   "ascendsp.com",
+   "state unknown"
+  ],
+  [
+   "asmr.com",
+   "state unknown"
+  ],
+  [
+   "aromashop.com.au",
+   "state unknown"
+  ],
+  [
+   "aspirion.com",
+   "state unknown"
+  ],
+  [
+   "asociaconsultora.com",
+   "state unknown"
+  ],
+  [
+   "atavist.com",
+   "state unknown"
+  ],
+  [
+   "assemblyspecialty.com",
+   "state unknown"
+  ],
+  [
+   "atentocomercializadora.com",
+   "state unknown"
+  ],
+  [
+   "atlantajcc.org",
+   "state unknown"
+  ],
+  [
+   "atomiklabz.com",
+   "state unknown"
+  ],
+  [
+   "atcgroupllc.com",
+   "state unknown"
+  ],
+  [
+   "atmospherepress.com",
+   "state unknown"
+  ],
+  [
+   "attractionsuite.com",
+   "state unknown"
+  ],
+  [
+   "asrmaterials.com",
+   "state unknown"
+  ],
+  [
+   "atelier-ralfbauer.de",
+   "state unknown"
+  ],
+  [
+   "aucenter.edu",
+   "state unknown"
+  ],
+  [
+   "aufladecodes.de",
+   "state unknown"
+  ],
+  [
+   "auch-baufachmarkt.de",
+   "state unknown"
+  ],
+  [
+   "audaxglobalenergy.com",
+   "state unknown"
+  ],
+  [
+   "austinhindutemple.org",
+   "state unknown"
+  ],
+  [
+   "austrian-property.at",
+   "state unknown"
+  ],
+  [
+   "austinjewishacademy.org",
+   "state unknown"
+  ],
+  [
+   "austravisamigration.com.au",
+   "state unknown"
+  ],
+  [
+   "autoappraisal.com",
+   "state unknown"
+  ],
+  [
+   "autoinsurerquote.com",
+   "state unknown"
+  ],
+  [
+   "avtecsa.com",
+   "state unknown"
+  ],
+  [
+   "avrexpos.com",
+   "state unknown"
+  ],
+  [
+   "awironmetal.com",
+   "state unknown"
+  ],
+  [
+   "avienaturals.com",
+   "state unknown"
+  ],
+  [
+   "awmdigital.com",
+   "state unknown"
+  ],
+  [
+   "avidtechnw.com",
+   "state unknown"
+  ],
+  [
+   "ayayouth.org",
+   "state unknown"
+  ],
+  [
+   "azpipedoctor.com",
+   "state unknown"
+  ],
+  [
+   "azheritage.org",
+   "state unknown"
+  ],
+  [
+   "azzor.co",
+   "state unknown"
+  ],
+  [
+   "backpocketmedia.com",
+   "state unknown"
+  ],
+  [
+   "babcock-wanson.com",
+   "state unknown"
+  ],
+  [
+   "baitulmaal.org",
+   "state unknown"
+  ],
+  [
+   "bactronix.com",
+   "state unknown"
+  ],
+  [
+   "azdba.org",
+   "state unknown"
+  ],
+  [
+   "bagclosers.net",
+   "state unknown"
+  ],
+  [
+   "bankchampaign.com",
+   "state unknown"
+  ],
+  [
+   "barakah.ch",
+   "state unknown"
+  ],
+  [
+   "ballcomfg.com",
+   "state unknown"
+  ],
+  [
+   "baroni.com.br",
+   "state unknown"
+  ],
+  [
+   "barz-bedachungen.de",
+   "state unknown"
+  ],
+  [
+   "bartendercompany.com",
+   "state unknown"
+  ],
+  [
+   "basinharbor.com",
+   "state unknown"
+  ],
+  [
+   "battlealleycoffee.com",
+   "state unknown"
+  ],
+  [
+   "battleassociates.com",
+   "state unknown"
+  ],
+  [
+   "barebonesworkwear.com",
+   "state unknown"
+  ],
+  [
+   "bcbclaw.com",
+   "state unknown"
+  ],
+  [
+   "beardandbates.com",
+   "state unknown"
+  ],
+  [
+   "bdcast.com",
+   "state unknown"
+  ],
+  [
+   "beacon-advisor.com",
+   "state unknown"
+  ],
+  [
+   "bcohq.co",
+   "state unknown"
+  ],
+  [
+   "batterymaster.com",
+   "state unknown"
+  ],
+  [
+   "beefer.com",
+   "state unknown"
+  ],
+  [
+   "beadholiday.com",
+   "state unknown"
+  ],
+  [
+   "beestenboeltje.nl",
+   "state unknown"
+  ],
+  [
+   "behavioralwellness.co",
+   "state unknown"
+  ],
+  [
+   "belfor.com",
+   "state unknown"
+  ],
+  [
+   "bcgww.com",
+   "state unknown"
+  ],
+  [
+   "beckiswan.com",
+   "state unknown"
+  ],
+  [
+   "bearstarins.com",
+   "state unknown"
+  ],
+  [
+   "beatkidneydisease.com",
+   "state unknown"
+  ],
+  [
+   "becomingyourbest.com",
+   "state unknown"
+  ],
+  [
+   "bellamys.com",
+   "state unknown"
+  ],
+  [
+   "bellacasakitchenandbath.com",
+   "state unknown"
+  ],
+  [
+   "beliefworks.com",
+   "state unknown"
+  ],
+  [
+   "benbuysindyhouses.com",
+   "state unknown"
+  ],
+  [
+   "bensonstone.com",
+   "state unknown"
+  ],
+  [
+   "bello.bio",
+   "state unknown"
+  ],
+  [
+   "bergerstoimpress.com",
+   "state unknown"
+  ],
+  [
+   "berkea.es",
+   "state unknown"
+  ],
+  [
+   "benningtonmuseum.org",
+   "state unknown"
+  ],
+  [
+   "bestquoteinc.com",
+   "state unknown"
+  ],
+  [
+   "bernth.at",
+   "state unknown"
+  ],
+  [
+   "beyondthebasicshealthacademy.com",
+   "state unknown"
+  ],
+  [
+   "beringstraits.com",
+   "state unknown"
+  ],
+  [
+   "bethanyschool.org",
+   "state unknown"
+  ],
+  [
+   "besttread.com",
+   "state unknown"
+  ],
+  [
+   "bidtellect.com",
+   "state unknown"
+  ],
+  [
+   "bfjoy.com",
+   "state unknown"
+  ],
+  [
+   "bienal.com",
+   "state unknown"
+  ],
+  [
+   "biari.org",
+   "state unknown"
+  ],
+  [
+   "bigbro.com",
+   "state unknown"
+  ],
+  [
+   "bigfrog.com",
+   "state unknown"
+  ],
+  [
+   "bikepoint.de",
+   "state unknown"
+  ],
+  [
+   "bikepittsburgh.com",
+   "state unknown"
+  ],
+  [
+   "bigskyfitness.com",
+   "state unknown"
+  ],
+  [
+   "biifit.com",
+   "state unknown"
+  ],
+  [
+   "billysmithministries.com",
+   "state unknown"
+  ],
+  [
+   "bigheartedbreeders.com",
+   "state unknown"
+  ],
+  [
+   "biomedsa.org",
+   "state unknown"
+  ],
+  [
+   "biocentury.us",
+   "state unknown"
+  ],
+  [
+   "biomats.com",
+   "state unknown"
+  ],
+  [
+   "biodiesel.com",
+   "state unknown"
+  ],
+  [
+   "birchpress.com",
+   "state unknown"
+  ],
+  [
+   "birddogdist.com",
+   "state unknown"
+  ],
+  [
+   "bitec.com",
+   "state unknown"
+  ],
+  [
+   "bjephoenix.org",
+   "state unknown"
+  ],
+  [
+   "bemarketingcomm.com",
+   "state unknown"
+  ],
+  [
+   "biofiltro.cl",
+   "state unknown"
+  ],
+  [
+   "bjpawn.net",
+   "state unknown"
+  ],
+  [
+   "blackcarpremium.com",
+   "state unknown"
+  ],
+  [
+   "blackdiamondtinting.com",
+   "state unknown"
+  ],
+  [
+   "blackhawksoccer.org",
+   "state unknown"
+  ],
+  [
+   "binglevet.com",
+   "state unknown"
+  ],
+  [
+   "blackfootchallenge.org",
+   "state unknown"
+  ],
+  [
+   "biotest.com.co",
+   "state unknown"
+  ],
+  [
+   "blackhawksedans.com",
+   "state unknown"
+  ],
+  [
+   "blackswanmedia.co",
+   "state unknown"
+  ],
+  [
+   "blackstarrfrost.com",
+   "state unknown"
+  ],
+  [
+   "blockfi.com",
+   "state unknown"
+  ],
+  [
+   "blandas.de",
+   "state unknown"
+  ],
+  [
+   "blacklightattractions.com",
+   "state unknown"
+  ],
+  [
+   "bloxventures.com",
+   "state unknown"
+  ],
+  [
+   "blockchain-training.com",
+   "state unknown"
+  ],
+  [
+   "blisssmag.com",
+   "state unknown"
+  ],
+  [
+   "bluehighwaycapital.com",
+   "state unknown"
+  ],
+  [
+   "bluelinxco.com",
+   "state unknown"
+  ],
+  [
+   "blikkenslager.no",
+   "state unknown"
+  ],
+  [
+   "bluesguitarunleashed.com",
+   "state unknown"
+  ],
+  [
+   "blueprofit.com",
+   "state unknown"
+  ],
+  [
+   "blumenailbar.com",
+   "state unknown"
+  ],
+  [
+   "bluwatertech.com",
+   "state unknown"
+  ],
+  [
+   "bmaier.ch",
+   "state unknown"
+  ],
+  [
+   "bmimd.com",
+   "state unknown"
+  ],
+  [
+   "boardmember.com",
+   "state unknown"
+  ],
+  [
+   "boblarson.org",
+   "state unknown"
+  ],
+  [
+   "boeck-technology.de",
+   "state unknown"
+  ],
+  [
+   "bobbbiehl.com",
+   "state unknown"
+  ],
+  [
+   "bnrtechnology.com",
+   "state unknown"
+  ],
+  [
+   "bonjourdefrance.com",
+   "state unknown"
+  ],
+  [
+   "bomaterials.com",
+   "state unknown"
+  ],
+  [
+   "bossierpress.com",
+   "state unknown"
+  ],
+  [
+   "bossofficeworks.com",
+   "state unknown"
+  ],
+  [
+   "bouquetsound.com",
+   "state unknown"
+  ],
+  [
+   "bodyworks-pt.com",
+   "state unknown"
+  ],
+  [
+   "boydlighting.com",
+   "state unknown"
+  ],
+  [
+   "boschmixers.com",
+   "state unknown"
+  ],
+  [
+   "bradenonline.com",
+   "state unknown"
+  ],
+  [
+   "brainbrewwhiskey.com",
+   "state unknown"
+  ],
+  [
+   "brain-project.de",
+   "state unknown"
+  ],
+  [
+   "brakes-4-less.com",
+   "state unknown"
+  ],
+  [
+   "botelhowoodworking.com",
+   "state unknown"
+  ],
+  [
+   "bowlorbitnc.org",
+   "state unknown"
+  ],
+  [
+   "brauner-elektrotechnik.de",
+   "state unknown"
+  ],
+  [
+   "brandworldcreative.com",
+   "state unknown"
+  ],
+  [
+   "breathefreelybhs.com",
+   "state unknown"
+  ],
+  [
+   "brentanofabrics.com",
+   "state unknown"
+  ],
+  [
+   "brandoncalvillomerch.com",
+   "state unknown"
+  ],
+  [
+   "brickyardvfx.com",
+   "state unknown"
+  ],
+  [
+   "bridgeconf.org",
+   "state unknown"
+  ],
+  [
+   "brasileirosemparis.com",
+   "state unknown"
+  ],
+  [
+   "bridgeviewmarketing.com",
+   "state unknown"
+  ],
+  [
+   "bradkrussell.com.au",
+   "state unknown"
+  ],
+  [
+   "breezway.com",
+   "state unknown"
+  ],
+  [
+   "brianbuckinc.com",
+   "state unknown"
+  ],
+  [
+   "bridgeportart.com",
+   "state unknown"
+  ],
+  [
+   "brightstarheating.com",
+   "state unknown"
+  ],
+  [
+   "brightoncoc.org",
+   "state unknown"
+  ],
+  [
+   "brislin.de",
+   "state unknown"
+  ],
+  [
+   "brinston.co",
+   "state unknown"
+  ],
+  [
+   "brixholdings.com",
+   "state unknown"
+  ],
+  [
+   "bridgrid.com",
+   "state unknown"
+  ],
+  [
+   "brendan.com",
+   "state unknown"
+  ],
+  [
+   "brookfield.farm",
+   "state unknown"
+  ],
+  [
+   "brisbanemoss.co.uk",
+   "state unknown"
+  ],
+  [
+   "brooklyntabernacle.org",
+   "state unknown"
+  ],
+  [
+   "brotherscleaners.com",
+   "state unknown"
+  ],
+  [
+   "brothersbackflow.com",
+   "state unknown"
+  ],
+  [
+   "brunozimmer.de",
+   "state unknown"
+  ],
+  [
+   "browardcountyblackchamberofcommerce.com",
+   "state unknown"
+  ],
+  [
+   "brutparty.com",
+   "state unknown"
+  ],
+  [
+   "brownstoneinsuranceservices.com",
+   "state unknown"
+  ],
+  [
+   "brummerstreeservice.com",
+   "state unknown"
+  ],
+  [
+   "bubonortho.com",
+   "state unknown"
+  ],
+  [
+   "buenasideas.de",
+   "state unknown"
+  ],
+  [
+   "buckheadhomeloans.com",
+   "state unknown"
+  ],
+  [
+   "brumaba.com",
+   "state unknown"
+  ],
+  [
+   "bulletproof.com",
+   "state unknown"
+  ],
+  [
+   "buildingpeacefulbridges.org",
+   "state unknown"
+  ],
+  [
+   "buenavidanutricion.com",
+   "state unknown"
+  ],
+  [
+   "burnettitleil.com",
+   "state unknown"
+  ],
+  [
+   "buildingspecshawaii.com",
+   "state unknown"
+  ],
+  [
+   "businesscontent.com",
+   "state unknown"
+  ],
+  [
+   "burlingtoncountyna.org",
+   "state unknown"
+  ],
+  [
+   "burnettmediagroup.com",
+   "state unknown"
+  ],
+  [
+   "businesspowertools.com",
+   "state unknown"
+  ],
+  [
+   "businessofapps.com",
+   "state unknown"
+  ],
+  [
+   "burnsidegroup.com",
+   "state unknown"
+  ],
+  [
+   "buildandtune.com",
+   "state unknown"
+  ],
+  [
+   "businessmiracles.com",
+   "state unknown"
+  ]
+ ],
+ "queue_total": 49
+}

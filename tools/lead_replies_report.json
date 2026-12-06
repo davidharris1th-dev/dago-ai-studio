@@ -1,0 +1,170 @@
+{
+ "run": "2026-11-29 17:12 UTC",
+ "bounces": {
+  "PERMANENT": [
+   {
+    "addr": "?",
+    "kind": "PERMANENT",
+    "detail": "Message blocked Your message to symcnyc@siddhayoganyc.org has been blocked. See technical details below for more informa"
+   },
+   {
+    "addr": "hello@onyxpilates.com",
+    "kind": "PERMANENT",
+    "detail": "550 5.1.1 address not found"
+   },
+   {
+    "addr": "memberships@rephormpilates.com",
+    "kind": "PERMANENT",
+    "detail": "550 5.1.1 address not found"
+   },
+   {
+    "addr": "contact@yogasix.com",
+    "kind": "PERMANENT",
+    "detail": "550 5.1.1 address not found"
+   },
+   {
+    "addr": "samuel@byforgo.com",
+    "kind": "PERMANENT",
+    "detail": "550 5.1.1 address not found"
+   },
+   {
+    "addr": "support@trynatics.com",
+    "kind": "PERMANENT",
+    "detail": "Message not delivered There was a problem delivering your message to support@trynatics.com. See the technical details be"
+   }
+  ],
+  "TEMP": [
+   {
+    "addr": "support@trynatics.com",
+    "kind": "TEMP",
+    "detail": "retrying, 47h left"
+   },
+   {
+    "addr": "info@niagarassage.com",
+    "kind": "TEMP",
+    "detail": "retrying, 47h left"
+   },
+   {
+    "addr": "Service@aminnah.com",
+    "kind": "TEMP",
+    "detail": "retrying, 44h left"
+   },
+   {
+    "addr": "info@centralnailbeauty.com",
+    "kind": "TEMP",
+    "detail": "retrying, 46h left"
+   },
+   {
+    "addr": "contact@aquajetrazor.com",
+    "kind": "TEMP",
+    "detail": "retrying, 45h left"
+   },
+   {
+    "addr": "orders@labelm-usa.com",
+    "kind": "TEMP",
+    "detail": "retrying, 47h left"
+   }
+  ]
+ },
+ "replies": [
+  {
+   "thread": "1a22848a3ba47e20",
+   "msg": "1a22848a3ba47e20",
+   "from": "Tori.Trexler@corepoweryoga.com",
+   "tag": "HUMAN",
+   "subject": "Automatic reply: A video idea for CorePower Yoga - Tribeca",
+   "date": "2026-11-29T17:09:36+00:00",
+   "snippet": "Thank you for your message! I am no longer with CorePower Yoga and have transitioned out of my role. For any studio-related questions or assistance, please reac"
+  },
+  {
+   "thread": "1a2283d4c7757ef4",
+   "msg": "1a2283d7226023a2",
+   "from": "support@aloyoga.com",
+   "tag": "HUMAN",
+   "subject": "Re: A video idea for ALO",
+   "date": "2026-11-29T16:57:25+00:00",
+   "snippet": "Hi there, Thanks for emailing ALO! We&#39;ve received your message and look forward to answering your questions. Your inquiry is important to us and we will get"
+  },
+  {
+   "thread": "1a2283b6e095cd4f",
+   "msg": "1a2283bdae1bc962",
+   "from": "support@blackbird.xyz",
+   "tag": "HUMAN",
+   "subject": "Re: A video idea for Fyra Yoga",
+   "date": "2026-11-29T16:55:40+00:00",
+   "snippet": "Thanks for reaching out to Blackbird Support! We&#39;ve received your request. We&#39;re seeing higher volume right now, so replies may take a little longer, bu"
+  },
+  {
+   "thread": "1a2256beb194b742",
+   "msg": "1a2256bf0d707bc6",
+   "from": "info@goodnowfarms.com",
+   "tag": "AUTO-REPLY",
+   "subject": "Re: A video for Goodnow's single origin story",
+   "date": "2026-11-28T22:49:20-05:00",
+   "snippet": "Hi and thanks for reaching out to us! This is an automated response. Since we&#39;re very small and most of our time is spent making chocolate, so it may take u"
+  },
+  {
+   "thread": "1a1f60b063506d10",
+   "msg": "1a20849db6c0b1f7",
+   "from": "info@suephillips.com",
+   "tag": "HUMAN",
+   "subject": "Re: A Christmas video for Sue Phillips' bespoke scent story",
+   "date": "2026-11-23T12:03:03+00:00",
+   "snippet": "OK, let&#39;s see. Thank you. Sent from my iPhone On Nov 19, 2026, at 6:01 PM, Irebami Wareez &lt;nicostudioglobal.ai@gmail.com&gt; wrote: \ufeff Hi Sue Phillips tea"
+  },
+  {
+   "thread": "1a1f60b063506d10",
+   "msg": "1a21dfeddabc0472",
+   "from": "info@suephillips.com",
+   "tag": "HUMAN",
+   "subject": "RE: A Christmas video for Sue Phillips' bespoke scent story",
+   "date": "2026-11-27T17:12:45+00:00",
+   "snippet": "Hi There Would be interested to see what you have in mind Thank you! Scentfully, Sue Mobile: (917) 449-1134 E-mail: sue@suephillips.com Website: www.suephillips"
+  },
+  {
+   "thread": "1a1f60b063506d10",
+   "msg": "1a222c5aac72e776",
+   "from": "sue@suephillips.com",
+   "tag": "HUMAN",
+   "subject": "RE: A Christmas video for Sue Phillips' bespoke scent story",
+   "date": "2026-11-28T15:28:23+00:00",
+   "snippet": "Hello Irebami Its very nice \u2013 is there music? Scentfully, Sue Mobile: (917) 449-1134 E-mail: sue@suephillips.com Website: www.suephillips.com A blue square with"
+  },
+  {
+   "thread": "1a1f60b063506d10",
+   "msg": "1a222fe78a9cf0ef",
+   "from": "sue@suephillips.com",
+   "tag": "HUMAN",
+   "subject": "RE: A Christmas video for Sue Phillips' bespoke scent story",
+   "date": "2026-11-28T16:30:25+00:00",
+   "snippet": "Hi there Like to see both \u2013 thankyou Scentfully, Sue Mobile: (917) 449-1134 E-mail: sue@suephillips.com Website: www.suephillips.com A blue square with a letter"
+  },
+  {
+   "thread": "1a1f60b063506d10",
+   "msg": "1a2230636ee7a9e6",
+   "from": "info@suephillips.com",
+   "tag": "HUMAN",
+   "subject": "RE: A Christmas video for Sue Phillips' bespoke scent story",
+   "date": "2026-11-28T16:38:53+00:00",
+   "snippet": "Ok thank you How did you find me? Scentfully, Sue From: Irebami Wareez &lt;nicostudioglobal.ai@gmail.com&gt; Sent: Saturday, November 28, 2026 11:37 AM To: sue "
+  },
+  {
+   "thread": "1a1f60b063506d10",
+   "msg": "1a2230b8eb6db37c",
+   "from": "sue@suephillips.com",
+   "tag": "HUMAN",
+   "subject": "RE: A Christmas video for Sue Phillips' bespoke scent story",
+   "date": "2026-11-28T16:44:43+00:00",
+   "snippet": "That&#39;s fine Thankyou! Look forward to seeing them Please explain who you are and what you do THanks Scentfully, Sue From: Irebami Wareez &lt;nicostudiogloba"
+  },
+  {
+   "thread": "1a217d567fedc6ee",
+   "msg": "1a22282c89502251",
+   "from": "support@avlaboratories.com",
+   "tag": "HUMAN",
+   "subject": "Re: A Christmas video for AV Laboratories' 28-day promise",
+   "date": "2026-11-28T14:15:23+00:00",
+   "snippet": "Hi Irebami, Thank you for reaching out and sharing your creative concept with us. However, when it comes to before-and-after content, we prefer to showcase real"
+  }
+ ]
+}
