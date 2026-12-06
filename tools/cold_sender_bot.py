@@ -103,7 +103,11 @@ def gw_send(key, credential, to, subject, html):
                 return json.loads(r.read())
         except urllib.error.HTTPError as e:
             if e.code == 401:
-                sys.exit("FATAL: 401 Unauthorized, key problem.")
+                try:
+                    detail = e.read().decode("utf-8", "ignore")[:500]
+                except Exception:
+                    detail = "(no body)"
+                sys.exit(f"FATAL: 401 Unauthorized. API said: {detail}")
             last = e
             time.sleep(20 * (attempt + 1))
         except Exception as e:
