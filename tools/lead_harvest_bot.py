@@ -119,12 +119,10 @@ def mx_ok(email):
             continue
     return False
 
-CURATED = ["candles", "soap", "jewelry", "earrings", "bracelets", "rings", "coffee",
-           "tea", "dog-products", "pet-treats", "pet-supplies", "hats", "socks",
-           "hoodies", "sweatshirts", "sunglasses", "posters", "wall-art", "blankets",
-           "pillows", "stickers", "greeting-cards", "yoga-mats", "yoga-wear",
-           "hiking-boots", "backpacks", "tote-bags", "wallets", "bottles", "snacks",
-           "holiday-decor", "string-lights", "plants", "puzzles"]
+# User-selected niche: candles and home. All slugs verified live on eachspy;
+# candles stays first so every rotation leads with the primary niche.
+CURATED = ["candles", "home-decor", "pillows", "blankets", "wall-art",
+           "posters", "string-lights", "holiday-decor", "plants"]
 
 
 def pick_categories():
