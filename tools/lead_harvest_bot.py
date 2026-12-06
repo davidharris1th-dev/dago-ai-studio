@@ -184,6 +184,20 @@ def validate_sources(sources):
     json.dump(cache, open(DIR_CACHE_F, "w"), indent=1)
     return live
 
+def clean_brand(desc, domain):
+    """Brand name for greeting/subject. Prefer the directory's first name
+    segment when short and clean, else fall back to the domain titlecased.
+    Never let marketing descriptions leak into 'Hey {name} team,'."""
+    base = domain.split("//")[-1].split("/")[0].split(".")[0]
+    if base.lower() in ("shop", "store", "www", "buy", "online", "go"):
+        labels = domain.split("//")[-1].split("/")[0].split(".")
+        base = labels[1] if len(labels) > 2 else base
+    dom_name = base.replace("-", " ").strip().title()
+    first = re.split(r"\s+[-|\u2013]\s+", (desc or "").strip())[0].strip()
+    if not first or len(first) > 30 or re.search(r"\b(largest|official|shop|store|buy|online|best)\b", first, re.I):
+        return dom_name
+    return first
+
 def rows_from(page):
     """Extract (domain, description, country) triples from a directory page."""
     out = []
@@ -289,7 +303,7 @@ def main():
             dropped.append((c["domain"], why))
             continue
         seen.add(email.lower())
-        new_leads.append({"name": (c["desc"][:60] or c["domain"].split(".")[0].replace("-", " ").title()),
+        new_leads.append({"name": clean_brand(c["desc"], c["domain"]),
                           "site": f"https://{c['domain']}/", "email": email,
                           "category": f"{c['platform']} store", "city": c["state"] or ""})
     unsent_queue = [l for l in queue if l.get("email", "").lower() not in sent]
