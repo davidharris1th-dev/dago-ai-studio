@@ -178,7 +178,7 @@ def build_msg(name, story, category="", opener=None):
             "after. The plan: you pick one product, we build a 15 second video where your customer "
             "wins and the product is the reason. Reply with the word STORY and yours is free.")
     body = (f"Hey {name} team,<br><br>{para}<br><br>"
-            f"Happy to send the link if you're curious.<br><br>Best regards,<br>Irebami Wareez")
+            f"Happy to send the link if you're curious.<br><br>Best regards,<br>David Harris")
     for ch in ("\u2014", "\u2013", "$"):
         assert ch not in para and ch not in name, ch
     return ('<div style="font-family:Tahoma,Verdana,sans-serif;font-size:14px;line-height:22px;'
@@ -199,8 +199,31 @@ def load_log():
                         mb_today[row[5]] += 1
     return sent, n_today, mb_today
 
+def test_send(key):
+    """One-off dispatch test: send exactly one template email to TEST_SEND_TO,
+    bypassing the lead queue and the timezone window (own address, not a lead).
+    Logged with status TEST_SEND so counters and dedupe stay honest."""
+    to = os.environ.get("TEST_SEND_TO", "").strip()
+    if not to:
+        return False
+    html, subject = build_msg("Sand + Fog", "investment in relaxation, home fragrance and candles", "shopify store")
+    try:
+        res = gw_send(key, MAILBOXES[0], to, subject, html)
+    except Exception as e:
+        res = None
+        print(f"  test send error: {e}")
+    status = "SENT" if res else "SEND_FAILED"
+    with open(LOG_F, "a", newline="") as f:
+        w = csv.writer(f)
+        w.writerow([datetime.now(timezone.utc).isoformat(), to, "TEST SEND", status,
+                    (res["content"][0]["text"][:50] if res else ""), MAILBOXES[0], "TEST"])
+    print(f"TEST SEND -> {to}: {status}")
+    return True
+
 def main():
     key = get_key()
+    if test_send(key):
+        return
     sent, n_today, mb_today = load_log()
     cap = daily_cap()
     quota = cap - n_today

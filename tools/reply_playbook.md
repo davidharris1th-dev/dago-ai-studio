@@ -30,7 +30,7 @@ these with generative video tools, fast turnaround, no filming required.
 
 1. No em dashes, no en dashes, no dollar signs in any copy.
 2. No signature card. Every email closes with a plain text sign-off only:
-   Best regards, Irebami Wareez. The agent writes only the body above it.
+   Best regards, David Harris. The agent writes only the body above it.
 3. Every reply is wrapped in the standard font wrapper div used by the
    cold sender.
 4. Removal or unsubscribe requests: suppress the address immediately,

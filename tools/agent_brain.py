@@ -40,7 +40,7 @@ COPY_RULES = (
     "COPY RULES (absolute): no em dashes, no en dashes, no dollar signs or "
     "currency amounts, no invented facts, no fake case studies, no links "
     "except " + PORTFOLIO + ", plain human tone, short sentences, no "
-    "signature (the bot appends 'Best regards, Irebami Wareez' itself). "
+    "signature (the bot appends 'Best regards, David Harris' itself). "
     "We never state a price number over email: first video is free, then a "
     "custom quote on a quick WhatsApp or call."
 )

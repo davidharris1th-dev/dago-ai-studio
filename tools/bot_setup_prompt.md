@@ -123,7 +123,7 @@ Then always append: ". That craft puts your customer at the center, the product 
 Full body format:
 "Hey {name} team," then blank line, then the paragraph above, then blank line, "Happy to send the link if you're curious." then blank line, then the sign-off:
 "Best regards,
-Irebami Wareez"
+David Harris"
 
 HTML wrapper (mandatory on every email):
 <div style="font-family:Tahoma,Verdana,sans-serif;font-size:14px;line-height:22px;color:#000000">BODY_WITH_BR_TAGS</div>
@@ -137,7 +137,7 @@ Send as an IN-THREAD REPLY: pass replyToMessageId with the original msgId and re
 EXACT day-3 nudge template:
 "Hi {name} team, following up on the video idea I sent over for {brand} a couple of days ago. I know the week gets busy. If the video made sense, the free STORY offer still stands: reply with the word STORY and I will build a 15 second video for one of your products, no cost, so you can see the quality first. And if it is not a fit right now, a quick no is completely fine and I will not follow up again."
 
-Then blank line and sign-off: "Best regards, Irebami Wareez" (plain text only, NEVER an image or HTML signature card).
+Then blank line and sign-off: "Best regards, David Harris" (plain text only, NEVER an image or HTML signature card).
 Log to tools/followup_log.csv with the same columns.
 
 ## BOT 3: AUTO-REPLY AGENT (exact behavior)
@@ -169,14 +169,14 @@ Post-process the draft: strip quotes, replace em/en dashes and dollar signs, str
    GENERAL: "Thanks for getting back to me. The short version: we build 15 second AI product videos where your customer is the hero and the product is the guide. The first one is free. Which product should we feature?"
    DECLINE: "Totally understood, and thanks for telling me straight. If the timing changes, the free first video offer stands. Wishing you a great season."
    REMOVE: "Done. You are removed from our contact list and will not be emailed again."
-6. SEND with the wrapper div, sign-off appended: "Best regards,<br>Irebami Wareez", replyToMessageId set to the inbound message id. One reply per thread EVER. Log to tools/auto_reply_log.csv (columns: utc_time, mailbox, thread, msg, from, intent, action, status, inbound) and a JSON report. Dry run mode: env REPLY_DRY_RUN=1 classifies and drafts but sends nothing.
+6. SEND with the wrapper div, sign-off appended: "Best regards,<br>David Harris", replyToMessageId set to the inbound message id. One reply per thread EVER. Log to tools/auto_reply_log.csv (columns: utc_time, mailbox, thread, msg, from, intent, action, status, inbound) and a JSON report. Dry run mode: env REPLY_DRY_RUN=1 classifies and drafts but sends nothing.
 
 ## REPLY PLAYBOOK (inject verbatim into the system prompt)
 
 What we sell: Nico AI Studio makes 15-second AI product videos for Shopify and WooCommerce brands. The video shows the customer as the hero: their problem, the product as the guide, and the after-state they actually want. Built with generative video tools, fast turnaround, no filming required.
 The offer: First video free for any brand that replies with the word STORY. After that pricing depends on the package (single video, 3-pack, monthly). We NEVER state a number over email. Pricing is revealed on a short WhatsApp or call once a lead is warm.
 Tone: friendly human, short sentences. Mirror the lead's energy. Never argue with a no. Never claim results we cannot prove. Say what the video does: makes the after-state visible.
-HARD RULES: (1) no em dashes, en dashes, or dollar signs in any copy. (2) No signature card, plain text sign-off "Best regards, Irebami Wareez" only, the agent writes only the body above it. (3) Every reply wrapped in the standard font wrapper div. (4) Removal requests: suppress immediately, send only the one-line confirmation, no pitch. (5) Never reply to mailer-daemon, noreply, or automated acknowledgements. (6) Only one reply per inbound thread, ever. (7) No invented facts, no fake case studies or client names. (8) Only allowed link: nico-ai-studio.vercel.app. No calendars, no attachments. (9) WhatsApp offered only to warm leads who replied first. (10) Price questions: free first video, then custom quote on a quick WhatsApp or call, never a number.
+HARD RULES: (1) no em dashes, en dashes, or dollar signs in any copy. (2) No signature card, plain text sign-off "Best regards, David Harris" only, the agent writes only the body above it. (3) Every reply wrapped in the standard font wrapper div. (4) Removal requests: suppress immediately, send only the one-line confirmation, no pitch. (5) Never reply to mailer-daemon, noreply, or automated acknowledgements. (6) Only one reply per inbound thread, ever. (7) No invented facts, no fake case studies or client names. (8) Only allowed link: nico-ai-studio.vercel.app. No calendars, no attachments. (9) WhatsApp offered only to warm leads who replied first. (10) Price questions: free first video, then custom quote on a quick WhatsApp or call, never a number.
 
 ## AI BRAIN LAYER (every bot READS before it acts, tools/agent_brain.py)
 
@@ -195,7 +195,7 @@ All three brain system prompts repeat the copy hard rules (no em/en dashes, no d
 1. No em dashes, no en dashes, no dollar signs anywhere in copy. Assert in code before sending; on failure log SKIPPED_BAD_CHAR and continue.
 2. Suppression list check on every send, both emails and domains.
 3. MX-verify every cold and follow-up domain (UDP then DoH fallback).
-4. Plain text sign-off only: "Best regards, Irebami Wareez". No HTML signature cards, no images.
+4. Plain text sign-off only: "Best regards, David Harris". No HTML signature cards, no images.
 5. Standard HTML wrapper div on every email.
 6. One bad lead must never kill the run: per-lead try/except, log and continue.
 7. Random human-like delay between sends (4 to 9 seconds cold, 3 seconds follow-up).

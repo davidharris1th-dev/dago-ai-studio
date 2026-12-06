@@ -172,7 +172,7 @@ def build_msg(name, brand):
             "completely fine and I will not follow up again.")
     for ch in ("\u2014", "\u2013", "$"):
         assert ch not in para and ch not in name and ch not in brand, ch
-    body = para + "<br><br>Best regards,<br>Irebami Wareez"
+    body = para + "<br><br>Best regards,<br>David Harris"
     return ('<div style="font-family:Tahoma,Verdana,sans-serif;font-size:14px;line-height:22px;'
             'color:#000000">' + body + "</div>")
 

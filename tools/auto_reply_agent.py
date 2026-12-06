@@ -336,7 +336,7 @@ def main():
                     draft = None
             body_text = draft or TEMPLATES.get(intent, TEMPLATES["GENERAL"])
             action = "REMOVE_CONFIRM" if intent == "REMOVE" else "REPLY"
-            html = WRAP_OPEN + body_text.replace("\n", "<br>") + "<br><br>Best regards,<br>Irebami Wareez</div>"
+            html = WRAP_OPEN + body_text.replace("\n", "<br>") + "<br><br>Best regards,<br>David Harris</div>"
 
             status = "DRY_RUN"
             if not DRY_RUN:

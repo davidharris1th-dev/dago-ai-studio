@@ -3,6 +3,11 @@ on:
   schedule:
     - cron: "0 * * * *"  # hourly; script filters leads by recipient-local 9:00-11:30 AM weekday window
   workflow_dispatch:
+    inputs:
+      test_send_to:
+        description: "Optional: send ONE test email to this address and skip the queue"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -19,6 +24,7 @@ jobs:
         env:
           MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
           GMAIL_CREDENTIAL: gmail_cred11788539
+          TEST_SEND_TO: ${{ github.event.inputs.test_send_to }}
         run: python tools/cold_sender_bot.py
       - name: Commit send log
         run: |
