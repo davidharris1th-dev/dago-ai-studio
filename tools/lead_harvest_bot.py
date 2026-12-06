@@ -134,6 +134,53 @@ def pick_categories():
     rot = CURATED[doy % len(CURATED):] + CURATED[:doy % len(CURATED)]
     return [f"/shopify/{s}-stores/" for s in rot]
 
+DIR_CACHE_F = os.path.join(TOOLS, "directory_cache.json")
+REVALIDATE_DAYS = 7
+
+def load_dir_cache():
+    try:
+        c = json.load(open(DIR_CACHE_F))
+        if isinstance(c, dict) and "dead" in c:
+            return c
+    except Exception:
+        pass
+    return {"dead": {}}
+
+def validate_sources(sources):
+    """DIRECTORY-FIRST: probe every directory page BEFORE scraping it.
+    Only sources that actually yield US store rows right now get scraped,
+    so the queue is fed from proven-live directories. Dead or empty
+    directories are remembered in tools/directory_cache.json and skipped
+    for REVALIDATE_DAYS before being retested."""
+    cache = load_dir_cache()
+    dead = dict(cache.get("dead") or {})
+    today = datetime.now(timezone.utc).date().isoformat()
+    live = []
+    for url, platform in sources:
+        memo = dead.get(url)
+        if memo:
+            try:
+                if (datetime.strptime(memo[:10], "%Y-%m-%d").date() - datetime.strptime(today, "%Y-%m-%d").date()).days > -REVALIDATE_DAYS:
+                    continue
+            except Exception:
+                pass
+        try:
+            rows = rows_from(get(url, timeout=15))
+        except Exception:
+            dead[url] = today
+            continue
+        us = [r for r in rows if r[2] == "US"]
+        if us:
+            live.append({"url": url, "platform": platform, "us_rows": len(us), "rows": us})
+            print(f"  LIVE {len(us):3d} US rows  {url}")
+        else:
+            dead[url] = today
+            print(f"  DEAD (0 US rows)  {url}")
+        time.sleep(0.4)
+    cache["dead"], cache["checked"] = dead, today
+    json.dump(cache, open(DIR_CACHE_F, "w"), indent=1)
+    return live
+
 def rows_from(page):
     """Extract (domain, description, country) triples from a directory page."""
     out = []
@@ -193,13 +240,11 @@ def main():
         sources.append((f"https://www.eachspy.com{c}", "shopify"))
     focus = state_focus()
     print(f"weekly state focus: {focus}")
+    live = validate_sources(sources)
+    print(f"directory check: {len(live)}/{len(sources)} sources yield US rows")
     candidates, seen_dom = [], set()
-    for url, platform in sources:
-        try:
-            rows = rows_from(get(url))
-        except Exception:
-            continue
-        for dom, desc, country in rows:
+    for src in live:
+        for dom, desc, country in src["rows"]:
             if country != "US" or not dom or dom in seen_dom:
                 continue
             seen_dom.add(dom)
@@ -208,8 +253,7 @@ def main():
             base = dom.split("//")[-1].split("/")[0]
             if base in sent or any(e == f"?@{base}" for e in []) or base in q_doms:
                 continue
-            candidates.append({"domain": base, "desc": desc, "platform": platform})
-        time.sleep(0.4)
+            candidates.append({"domain": base, "desc": desc, "platform": src["platform"]})
     print(f"directory US candidates: {len(candidates)}")
 
     probed, dropped = [], []
@@ -250,6 +294,7 @@ def main():
     if new_leads or len(unsent_queue) != len(queue):
         json.dump(new_leads + unsent_queue, open(QUEUE_F, "w"), indent=1)
     json.dump({"harvested_utc": datetime.now(timezone.utc).isoformat(),
+               "sources": [{"url": s["url"], "platform": s["platform"], "us_rows": s["us_rows"]} for s in live],
                "new_leads": new_leads, "dropped": [(d, w) for d, w in dropped],
                "queue_total": len(new_leads) + len(unsent_queue)},
               open(REPORT_F, "w"), indent=1)
