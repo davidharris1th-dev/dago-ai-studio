@@ -85,10 +85,10 @@ def state_focus():
 STATE_NAMES = {"CA": ["california", "ca"], "WA": ["washington", "wa"], "OR": ["oregon", "or"],
                "CO": ["colorado", "co"], "NC": ["north carolina", "n.c.", "nc"],
                "TN": ["tennessee", "tn"], "NV": ["nevada", "nv"]}
-STATE_RE = re.compile(r",\s*(CA|WA|OR|CO|NC|TN|NV)\s+\d{5}\b")
+STATE_RE = re.compile(r"[,\n\r]\s*(CA|WA|OR|CO|NC|TN|NV)[\s,]+\d{5}(?:-\d{4})?\b", re.I)
 BAD = ["sentry", "wixpress", "example.com", "godaddy", "shopify.com", "squarespace",
        "cloudflare", "klaviyo", "zendesk", "freshdesk", "intercom", ".jpg", ".png",
-       ".webp", ".css", ".js", "mystore.com",
+       ".webp", ".gif", ".css", ".js", "mystore.com",
        "booksy.com", "janeapp.com", "wix.com", "eachspy.com", "bootleads.com",
        "privacy@", "abuse@", "dpo@", "legal@", "careers@", "hr@", "jobs@", "press@",
        "media@", "dmca@", "webmaster@", "hostmaster@", "noreply", "no-reply"]
@@ -197,9 +197,10 @@ def rows_from(page):
 def site_probe(domain):
     """Fetch site + contact page; return (emails, state_code_or_None)."""
     urls = [f"https://{domain}/", f"https://{domain}/pages/contact",
-            f"https://{domain}/contact", f"https://{domain}/pages/contact-us"]
+            f"https://{domain}/contact", f"https://{domain}/pages/contact-us",
+            f"https://{domain}/pages/about-us", f"https://{domain}/policies/shipping-policy"]
     text, emails = "", []
-    for u in urls[:3]:
+    for u in urls[:5]:
         try:
             text += get(u, timeout=12)
         except Exception:
@@ -271,11 +272,9 @@ def main():
     for c in probed:
         email = c["emails"][0] if c["emails"] else ""
         why = ""
-        if not c["state"]:
-            why = "state unknown"
-        elif c["state"] not in FRESH_STATES:
+        if c["state"] and c["state"] not in FRESH_STATES:
             why = f"state {c['state']} not fresh"
-        elif c["state"] != focus:
+        elif c["state"] and c["state"] != focus:
             why = f"state {c['state']} not this week's focus ({focus})"
         elif not email:
             why = "no email found"
@@ -289,7 +288,7 @@ def main():
         seen.add(email.lower())
         new_leads.append({"name": (c["desc"][:60] or c["domain"].split(".")[0].replace("-", " ").title()),
                           "site": f"https://{c['domain']}/", "email": email,
-                          "category": f"{c['platform']} store", "city": c["state"]})
+                          "category": f"{c['platform']} store", "city": c["state"] or ""})
     unsent_queue = [l for l in queue if l.get("email", "").lower() not in sent]
     if new_leads or len(unsent_queue) != len(queue):
         json.dump(new_leads + unsent_queue, open(QUEUE_F, "w"), indent=1)

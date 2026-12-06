@@ -60,7 +60,7 @@ UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.3
 CTX = ssl.create_default_context(); CTX.check_hostname = False; CTX.verify_mode = ssl.CERT_NONE
 EMAIL_RE = re.compile(r"[A-Za-z0-9._%+\-]+@[A-Za-z0-9.\-]+\.[A-Za-z]{2,}")
 BAD = ["sentry", "wixpress", "example.com", "godaddy", "shopify.com", "squarespace",
-       "cloudflare", "klaviyo", ".jpg", ".png", ".webp", ".css", ".js", "mystore.com"]
+       "cloudflare", "klaviyo", ".jpg", ".png", ".webp", ".gif", ".css", ".js", "mystore.com"]
 
 def get_key():
     key = (os.environ.get("MISTRAL_API_KEY") or "").strip().strip('"').strip("'")
