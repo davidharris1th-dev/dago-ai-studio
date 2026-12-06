@@ -1,65 +1,145 @@
 {
- "harvested_utc": "2026-11-30T16:21:21.349740+00:00",
- "new_leads": [],
+ "harvested_utc": "2026-12-06T19:52:55.979146+00:00",
+ "sources": [
+  {
+   "url": "https://www.eachspy.com/woocommerce/stores/",
+   "platform": "woocommerce",
+   "us_rows": 2
+  },
+  {
+   "url": "https://www.eachspy.com/shopify/holiday-decor-stores/",
+   "platform": "shopify",
+   "us_rows": 5
+  },
+  {
+   "url": "https://www.eachspy.com/shopify/plants-stores/",
+   "platform": "shopify",
+   "us_rows": 12
+  },
+  {
+   "url": "https://www.eachspy.com/shopify/candles-stores/",
+   "platform": "shopify",
+   "us_rows": 8
+  },
+  {
+   "url": "https://www.eachspy.com/shopify/home-decor-stores/",
+   "platform": "shopify",
+   "us_rows": 7
+  },
+  {
+   "url": "https://www.eachspy.com/shopify/pillows-stores/",
+   "platform": "shopify",
+   "us_rows": 5
+  },
+  {
+   "url": "https://www.eachspy.com/shopify/blankets-stores/",
+   "platform": "shopify",
+   "us_rows": 5
+  },
+  {
+   "url": "https://www.eachspy.com/shopify/wall-art-stores/",
+   "platform": "shopify",
+   "us_rows": 2
+  },
+  {
+   "url": "https://www.eachspy.com/shopify/posters-stores/",
+   "platform": "shopify",
+   "us_rows": 7
+  },
+  {
+   "url": "https://www.eachspy.com/shopify/string-lights-stores/",
+   "platform": "shopify",
+   "us_rows": 6
+  }
+ ],
+ "new_leads": [
+  {
+   "name": "Sand + Fog - Investment in Relaxation",
+   "site": "https://sandandfoghome.com/",
+   "email": "customerservice@sandandfog.com",
+   "category": "shopify store",
+   "city": "CA"
+  }
+ ],
  "dropped": [
+  [
+   "atmosfx.com",
+   "state unknown"
+  ],
+  [
+   "shop.cosm.org",
+   "state unknown"
+  ],
+  [
+   "funcarnival.com",
+   "state unknown"
+  ],
+  [
+   "heirloomroses.com",
+   "state unknown"
+  ],
+  [
+   "department56.com",
+   "state unknown"
+  ],
+  [
+   "christmasplace.com",
+   "state unknown"
+  ],
+  [
+   "liveaquaria.com",
+   "state unknown"
+  ],
+  [
+   "ajdesignllc.com",
+   "state unknown"
+  ],
+  [
+   "logees.com",
+   "state unknown"
+  ],
+  [
+   "houseplantharmony.shop",
+   "state unknown"
+  ],
+  [
+   "trilogeneseed.com",
+   "state unknown"
+  ],
+  [
+   "trilogenelab.com",
+   "state unknown"
+  ],
+  [
+   "trilogenseeds.com",
+   "state unknown"
+  ],
+  [
+   "sdmarketplace.us",
+   "state unknown"
+  ],
+  [
+   "trilodnaseeds.com",
+   "state unknown"
+  ],
+  [
+   "dawnsouthart.com",
+   "state unknown"
+  ],
   [
    "minecraftshop.com",
    "state unknown"
   ],
   [
-   "sandandfoghome.com",
-   "state CA not this week's focus (NV)"
-  ],
-  [
-   "shop.dollyparton.com",
+   "triloseeds.com",
    "state unknown"
   ],
   [
-   "lkloset.com",
-   "state unknown"
-  ],
-  [
-   "goosecreek.com",
+   "triloseed.com",
    "state unknown"
   ],
   [
    "scentsplit.com",
-   "state unknown"
-  ],
-  [
-   "saltandstone.com",
-   "state unknown"
-  ],
-  [
-   "nbcstore.com",
-   "state unknown"
-  ],
-  [
-   "fotoncandle.com",
-   "state unknown"
-  ],
-  [
-   "melodysusie.com",
-   "state unknown"
-  ],
-  [
-   "4patriots.com",
-   "state unknown"
-  ],
-  [
-   "us.honeybirdette.com",
-   "state unknown"
-  ],
-  [
-   "shop.fieldandstream.com",
-   "state unknown"
-  ],
-  [
-   "asever.com",
-   "state unknown"
-  ],
-  [
-   "uncommonjames.com",
    "state unknown"
   ],
   [
@@ -71,167 +151,27 @@
    "state unknown"
   ],
   [
-   "hilarioushumanitarian.com",
+   "payneforward.com",
    "state unknown"
   ],
   [
-   "creedboutique.com",
+   "amazeumstore.org",
    "state unknown"
   ],
   [
-   "hairenergyofficial.com",
+   "maisonmariemargaux.com",
    "state unknown"
   ],
   [
-   "thealkalinegoddess.com",
+   "litfarms.com",
    "state unknown"
   ],
   [
-   "theearthlingco.com",
+   "soapyfluff.com",
    "state unknown"
   ],
   [
-   "primallypure.com",
-   "state unknown"
-  ],
-  [
-   "dukecannon.com",
-   "state unknown"
-  ],
-  [
-   "urbansophistication.com",
-   "state unknown"
-  ],
-  [
-   "simplehuman.com",
-   "state unknown"
-  ],
-  [
-   "fultonandroark.com",
-   "state unknown"
-  ],
-  [
-   "buffcitysoap.com",
-   "state unknown"
-  ],
-  [
-   "biancoandfigli.com",
-   "state unknown"
-  ],
-  [
-   "shop.simon.com",
-   "state unknown"
-  ],
-  [
-   "gld.com",
-   "state unknown"
-  ],
-  [
-   "ashleystewart.com",
-   "state unknown"
-  ],
-  [
-   "fashionphile.com",
-   "state unknown"
-  ],
-  [
-   "invictastores.com",
-   "state unknown"
-  ],
-  [
-   "tnuck.com",
-   "state unknown"
-  ],
-  [
-   "store.oliviarodrigo.com",
-   "state unknown"
-  ],
-  [
-   "aldoshoes.com",
-   "state unknown"
-  ],
-  [
-   "betseyjohnson.com",
-   "state unknown"
-  ],
-  [
-   "shop.dc.com",
-   "state unknown"
-  ],
-  [
-   "jluxlabel.com",
-   "state unknown"
-  ],
-  [
-   "avalore-jewelry.com",
-   "state unknown"
-  ],
-  [
-   "marleylilly.com",
-   "state unknown"
-  ],
-  [
-   "dorado.com",
-   "state unknown"
-  ],
-  [
-   "us.brandymelville.com",
-   "state unknown"
-  ],
-  [
-   "enroutejewelry.com",
-   "state unknown"
-  ],
-  [
-   "vitalityextracts.com",
-   "state unknown"
-  ],
-  [
-   "arhaus.com",
-   "state unknown"
-  ],
-  [
-   "edikted.com",
-   "state unknown"
-  ],
-  [
-   "bloomchic.com",
-   "state unknown"
-  ],
-  [
-   "verabradleyoutlet.com",
-   "state unknown"
-  ],
-  [
-   "evereve.com",
-   "state unknown"
-  ],
-  [
-   "baublebar.com",
-   "state unknown"
-  ],
-  [
-   "disturbia.us",
-   "state unknown"
-  ],
-  [
-   "myfahlo.com",
-   "state unknown"
-  ],
-  [
-   "rickyandthebossman.com",
-   "state unknown"
-  ],
-  [
-   "shop.starbucks.com",
-   "state unknown"
-  ],
-  [
-   "shop.dutchbros.com",
-   "state unknown"
-  ],
-  [
-   "us.princesspolly.com",
+   "lkloset.com",
    "state unknown"
   ],
   [
@@ -239,169 +179,101 @@
    "state unknown"
   ],
   [
-   "alexandani.com",
+   "casafebuspuertorico.com",
    "state unknown"
   ],
   [
-   "news.dupontregistry.com",
+   "redhen.org",
    "state unknown"
   ],
   [
-   "ryzesuperfoods.com",
+   "dailyusedly.com",
    "state unknown"
   ],
   [
-   "expandfurniture.com",
+   "southparkshop.com",
    "state unknown"
   ],
   [
-   "oatsovernight.com",
+   "oakandlace.com",
    "state unknown"
   ],
   [
-   "blackriflecoffee.com",
+   "shop.hbomax.com",
    "state unknown"
   ],
   [
-   "battlbox.com",
+   "shop.cinemark.com",
    "state unknown"
   ],
   [
-   "deathwishcoffee.com",
+   "merchandise.ford.com",
    "state unknown"
   ],
   [
-   "transformertable.com",
+   "a7xworld.com",
    "state unknown"
   ],
   [
-   "bonescoffee.com",
+   "mypetchicken.com",
    "state unknown"
   ],
   [
-   "liquiddeath.com",
+   "fangamer.com",
    "state unknown"
   ],
   [
-   "peets.com",
+   "shop-us.kurzgesagt.org",
    "state unknown"
   ],
   [
-   "coffeebean.com",
+   "mondoshop.com",
    "state unknown"
   ],
   [
-   "seattlecoffeegear.com",
-   "state WA not this week's focus (NV)"
-  ],
-  [
-   "corkcicle.com",
+   "shopkissonline.com",
    "state unknown"
   ],
   [
-   "drinkarizona.com",
+   "guttergarbs.com",
    "state unknown"
   ],
   [
-   "ediblearrangements.com",
+   "arehouse-lighting.com",
    "state unknown"
   ],
   [
-   "jessesteahouse.com",
+   "outdoorsolaroutlet.com",
    "state unknown"
   ],
   [
-   "grove.co",
+   "infinityx1.com",
    "state unknown"
   ],
   [
-   "totallifechanges.com",
+   "pabstblueribbon.com",
    "state unknown"
   ],
   [
-   "harney.com",
+   "mycupofhue.studio",
    "state unknown"
   ],
   [
-   "teacollection.com",
-   "state CA not this week's focus (NV)"
-  ],
-  [
-   "communitycoffee.com",
+   "infinityliquidations.com",
    "state unknown"
   ],
   [
-   "republicoftea.com",
-   "state CA not this week's focus (NV)"
-  ],
-  [
-   "fellowproducts.com",
+   "alexawarner.com",
    "state unknown"
   ],
   [
-   "100percentpure.com",
+   "duttonbrown.live",
    "state unknown"
   ],
   [
-   "pawsionate.com",
-   "state unknown"
-  ],
-  [
-   "pelsbarn.org",
-   "state unknown"
-  ],
-  [
-   "gunner.com",
-   "state TN not this week's focus (NV)"
-  ],
-  [
-   "mightypaw.com",
-   "state unknown"
-  ],
-  [
-   "redbarn.com",
-   "state unknown"
-  ],
-  [
-   "puplabs.com",
-   "state unknown"
-  ],
-  [
-   "estpaw.com",
-   "state unknown"
-  ],
-  [
-   "furb.com",
-   "state unknown"
-  ],
-  [
-   "dogfriendlyco.com",
-   "state unknown"
-  ],
-  [
-   "shop.welovedoodles.com",
-   "state unknown"
-  ],
-  [
-   "beardedbutchers.com",
-   "state unknown"
-  ],
-  [
-   "pawsionate.co.uk",
-   "state unknown"
-  ],
-  [
-   "paw.com",
-   "state unknown"
-  ],
-  [
-   "feederspetsupply.com",
-   "state unknown"
-  ],
-  [
-   "mywoof.com",
+   "trilogenseeds.co",
    "state unknown"
   ]
  ],
- "queue_total": 0
+ "queue_total": 1
 }
