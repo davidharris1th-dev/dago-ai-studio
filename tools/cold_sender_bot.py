@@ -31,7 +31,7 @@ HARD_CEILING = 500
 DAILY_OVERRIDES = {}
 PER_MAILBOX_OVERRIDES = {}
 RAMP_START = 40
-RAMP_STEP = 60
+RAMP_STEP = 90  # 500/day target: 40, 130, 220, 310, 400, 490, then ceiling
 RAMP_START_DATE = "2026-12-07"  # first active sending day (Mon); ramp restarts at 40
 
 # Recipient-local send window: weekdays 9:00-11:30 AM in the LEAD's state.

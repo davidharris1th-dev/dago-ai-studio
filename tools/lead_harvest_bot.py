@@ -32,7 +32,7 @@ LOG_F = os.path.join(TOOLS, "cold_sent_log.csv")
 SUPP_F = os.path.join(TOOLS, "suppression_list.json")
 MASTER_F = os.path.join(STATE, "all_leads_master.csv")
 REPORT_F = os.path.join(TOOLS, "harvest_report.json")
-MAX_SITES = int(os.environ.get("HARVEST_MAX_SITES", "60"))
+MAX_SITES = int(os.environ.get("HARVEST_MAX_SITES", "150"))
 
 FRESH_STATES = {"CA", "WA", "OR", "CO", "NC", "TN", "NV"}
 STATE_ROTATION = ["CA", "WA", "OR", "CO", "NC", "TN", "NV"]
@@ -119,10 +119,13 @@ def mx_ok(email):
             continue
     return False
 
-# User-selected niche: candles and home. All slugs verified live on eachspy;
-# candles stays first so every rotation leads with the primary niche.
+# User-selected core niche: candles and home, first in every rotation.
+# Expanded with verified-live product niches to feed the 500/day send
+# target. All slugs validated against eachspy (410s removed).
 CURATED = ["candles", "home-decor", "pillows", "blankets", "wall-art",
-           "posters", "string-lights", "holiday-decor", "plants"]
+           "posters", "string-lights", "holiday-decor", "plants",
+           "soap", "stickers", "greeting-cards", "bedding", "essential-oils",
+           "perfume", "jewelry", "hats", "shoes", "baby", "pet-supplies"]
 
 
 def pick_categories():
