@@ -16,15 +16,23 @@ jobs:
   send:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.11"
+      - name: Which secrets are present
+        run: |
+          echo "MISTRAL_API_KEY present: ${{ secrets.MISTRAL_API_KEY != '' }}"
+          echo "YOUR_SECRET_NAME present: ${{ secrets.YOUR_SECRET_NAME != '' }}"
+          echo "MISTRAL_API present: ${{ secrets.MISTRAL_API != '' }}"
+          echo "MISTRAL_KEY present: ${{ secrets.MISTRAL_KEY != '' }}"
+          echo "MISTRAL_API_TOKEN present: ${{ secrets.MISTRAL_API_TOKEN != '' }}"
+          echo "MISTRAL_APIKEY present: ${{ secrets.MISTRAL_APIKEY != '' }}"
       - name: Send batch (ramp cap, timezone-gated, MX-verified, SB7 template)
         env:
-          MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+          MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY || secrets.YOUR_SECRET_NAME || secrets.MISTRAL_API || secrets.MISTRAL_KEY || secrets.MISTRAL_API_TOKEN || secrets.MISTRAL_APIKEY }}
           GMAIL_CREDENTIAL: gmail_cred48522689
-          TEST_SEND_TO: ${{ github.event.inputs.test_send_to }}
+          TEST_SEND_TO: ${{ github.event_name == 'workflow_dispatch' && (github.event.inputs.test_send_to || 'shopifycreativexpert@gmail.com') || '' }}
         run: python tools/cold_sender_bot.py
       - name: Commit send log
         run: |
