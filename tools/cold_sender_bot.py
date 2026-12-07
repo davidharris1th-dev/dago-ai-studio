@@ -217,7 +217,7 @@ def test_send(key):
     to = os.environ.get("TEST_SEND_TO", "").strip()
     if not to:
         return False
-    html, subject = build_msg("Sand + Fog", "investment in relaxation, home fragrance and candles", "shopify store")
+    html, subject = build_msg("Sand + Fog", "turns home fragrance into an everyday luxury with candles made for every room", "shopify store")
     try:
         res = gw_send(key, MAILBOXES[0], to, subject, html)
     except Exception as e:
