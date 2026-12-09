@@ -1,114 +1,30 @@
 [
  {
-  "name": "A7X World : The Black Market",
-  "site": "https://a7xworld.com/",
-  "email": "support@a7xworld.com",
-  "category": "shopify store",
-  "city": "CA"
- },
- {
-  "name": "Minecraftshop",
-  "site": "https://minecraftshop.com/",
-  "email": "gpsr@sindenventures.com",
+  "name": "Fangamer",
+  "site": "https://fangamer.com/",
+  "email": "orders@fangamer.com",
   "category": "shopify store",
   "city": ""
  },
  {
-  "name": "My Cup of Hue",
-  "site": "https://mycupofhue.studio/",
-  "email": "info@mycupofhue.studio",
+  "name": "Guttergarbs",
+  "site": "https://guttergarbs.com/",
+  "email": "michael@guttergarbs.com",
   "category": "shopify store",
   "city": ""
  },
  {
-  "name": "My Pet Chicken",
-  "site": "https://mypetchicken.com/",
-  "email": "flockcare@mypetchicken.com",
+  "name": "Taverns-To-Go",
+  "site": "https://taverns-to-go.com/",
+  "email": "sales@taverns-to-go.com",
   "category": "shopify store",
   "city": ""
  },
  {
-  "name": "Shop Us",
-  "site": "https://shop-us.kurzgesagt.org/",
-  "email": "kurzgesagt@dftba.com",
+  "name": "LED Solar Lights",
+  "site": "https://outdoorsolaroutlet.com/",
+  "email": "support@outdoorsolaroutlet.com",
   "category": "shopify store",
   "city": ""
- },
- {
-  "name": "NATF Clothing",
-  "site": "https://natfclothing.com/",
-  "email": "natf.clothing@gmail.com",
-  "category": "shopify store",
-  "city": ""
- },
- {
-  "name": "Animapeptides",
-  "site": "https://animapeptides.com/",
-  "email": "hello@animapeptides.com",
-  "category": "woocommerce store",
-  "city": "CA"
- },
- {
-  "name": "Avalore Jewelry",
-  "site": "https://avalore-jewelry.com/",
-  "email": "support@avalore-jewelry.com",
-  "category": "shopify store",
-  "city": ""
- },
- {
-  "name": "Icanpublishing",
-  "site": "https://icanpublishing.com/",
-  "email": "admin@icanpublishing.com",
-  "category": "woocommerce store",
-  "city": ""
- },
- {
-  "name": "Cosm",
-  "site": "https://shop.cosm.org/",
-  "email": "support@cosm.org",
-  "category": "shopify store",
-  "city": ""
- },
- {
-  "name": "American Carnival Mart",
-  "site": "https://funcarnival.com/",
-  "email": "info@funcarnival.com",
-  "category": "shopify store",
-  "city": ""
- },
- {
-  "name": "Christmasplace",
-  "site": "https://christmasplace.com/",
-  "email": "santa@christmasplace.com",
-  "category": "shopify store",
-  "city": ""
- },
- {
-  "name": "LiveAquaria",
-  "site": "https://liveaquaria.com/",
-  "email": "customerservice@liveaquariastore.com",
-  "category": "shopify store",
-  "city": ""
- },
- {
-  "name": "Logees",
-  "site": "https://logees.com/",
-  "email": "info@logees.com",
-  "category": "shopify store",
-  "city": ""
- },
- {
-  "name": "Houseplantharmony",
-  "site": "https://houseplantharmony.shop/",
-  "email": "hello@houseplantharmony.shop",
-  "category": "shopify store",
-  "city": ""
- },
- {
-  "name": "Sand + Fog",
-  "site": "https://sandandfoghome.com/",
-  "email": "customerservice@sandandfog.com",
-  "category": "shopify store",
-  "city": "CA"
  }
 ]

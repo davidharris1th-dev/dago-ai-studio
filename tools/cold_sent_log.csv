@@ -449,3 +449,7 @@ utc_time,email,brand,status,gateway_ref,mailbox,state
 2026-12-09T12:07:16.310510+00:00,info@logees.com,Logees,SENT,1a25ab316f973084,gmail_cred48522689,
 2026-12-09T12:07:16.310513+00:00,hello@houseplantharmony.shop,Houseplantharmony,SENT,1a25ab32524f1e90,gmail_cred48522689,
 2026-12-09T12:07:16.310515+00:00,customerservice@sandandfog.com,Sand + Fog,SENT,1a25ab334395ad9d,gmail_cred48522689,CA
+2026-12-09T12:46:01.062072+00:00,orders@fangamer.com,Fangamer,SENT,1a25ad693b65db2a,gmail_cred48522689,
+2026-12-09T12:46:01.062093+00:00,michael@guttergarbs.com,Guttergarbs,SENT,1a25ad6a3ee64973,gmail_cred48522689,
+2026-12-09T12:46:01.062096+00:00,sales@taverns-to-go.com,Taverns-To-Go,SENT,1a25ad6b0c531906,gmail_cred48522689,
+2026-12-09T12:46:01.062099+00:00,support@outdoorsolaroutlet.com,LED Solar Lights,SENT,1a25ad6c007bc55a,gmail_cred48522689,

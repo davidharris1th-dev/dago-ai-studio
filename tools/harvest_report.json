@@ -1,5 +1,5 @@
 {
- "harvested_utc": "2026-12-09T11:46:04.191981+00:00",
+ "harvested_utc": "2026-12-09T12:45:23.772749+00:00",
  "sources": [
   {
    "url": "https://www.eachspy.com/woocommerce/stores/",
@@ -104,70 +104,43 @@
  ],
  "new_leads": [
   {
-   "name": "A7X World : The Black Market",
-   "site": "https://a7xworld.com/",
-   "email": "support@a7xworld.com",
-   "category": "shopify store",
-   "city": "CA"
-  },
-  {
-   "name": "Minecraftshop",
-   "site": "https://minecraftshop.com/",
-   "email": "gpsr@sindenventures.com",
+   "name": "Fangamer",
+   "site": "https://fangamer.com/",
+   "email": "orders@fangamer.com",
    "category": "shopify store",
    "city": ""
   },
   {
-   "name": "My Cup of Hue",
-   "site": "https://mycupofhue.studio/",
-   "email": "info@mycupofhue.studio",
+   "name": "Guttergarbs",
+   "site": "https://guttergarbs.com/",
+   "email": "michael@guttergarbs.com",
    "category": "shopify store",
    "city": ""
   },
   {
-   "name": "My Pet Chicken",
-   "site": "https://mypetchicken.com/",
-   "email": "flockcare@mypetchicken.com",
+   "name": "Taverns-To-Go",
+   "site": "https://taverns-to-go.com/",
+   "email": "sales@taverns-to-go.com",
    "category": "shopify store",
    "city": ""
   },
   {
-   "name": "Shop Us",
-   "site": "https://shop-us.kurzgesagt.org/",
-   "email": "kurzgesagt@dftba.com",
+   "name": "LED Solar Lights",
+   "site": "https://outdoorsolaroutlet.com/",
+   "email": "support@outdoorsolaroutlet.com",
    "category": "shopify store",
-   "city": ""
-  },
-  {
-   "name": "NATF Clothing",
-   "site": "https://natfclothing.com/",
-   "email": "natf.clothing@gmail.com",
-   "category": "shopify store",
-   "city": ""
-  },
-  {
-   "name": "Animapeptides",
-   "site": "https://animapeptides.com/",
-   "email": "hello@animapeptides.com",
-   "category": "woocommerce store",
-   "city": "CA"
-  },
-  {
-   "name": "Avalore Jewelry",
-   "site": "https://avalore-jewelry.com/",
-   "email": "support@avalore-jewelry.com",
-   "category": "shopify store",
-   "city": ""
-  },
-  {
-   "name": "Icanpublishing",
-   "site": "https://icanpublishing.com/",
-   "email": "admin@icanpublishing.com",
-   "category": "woocommerce store",
    "city": ""
   }
  ],
  "dropped": [
+  [
+   "mondoshop.com",
+   "no email found"
+  ],
+  [
+   "vivacarpetsandhome.com",
+   "no email found"
+  ],
   [
    "shop.cinemark.com",
    "no email found"
@@ -177,43 +150,19 @@
    "no email found"
   ],
   [
-   "vivacarpetsandhome.com",
-   "no email found"
-  ],
-  [
    "merchandise.ford.com",
    "no email found"
   ],
   [
-   "fangamer.com",
-   "no email found"
-  ],
-  [
-   "shopkissonline.com",
-   "no email found"
-  ],
-  [
-   "mondoshop.com",
-   "no email found"
-  ],
-  [
-   "guttergarbs.com",
-   "no email found"
-  ],
-  [
-   "outdoorsolaroutlet.com",
-   "no email found"
+   "infinityx1.com",
+   "state CA not this week's focus (WA)"
   ],
   [
    "pabstblueribbon.com",
    "no email found"
   ],
   [
-   "infinityx1.com",
-   "no email found"
-  ],
-  [
-   "taverns-to-go.com",
+   "shopkissonline.com",
    "no email found"
   ],
   [
@@ -245,10 +194,6 @@
    "no email found"
   ],
   [
-   "thealkalinegoddess.com",
-   "no email found"
-  ],
-  [
    "cypressapothecary.com",
    "no email found"
   ],
@@ -257,7 +202,7 @@
    "no email found"
   ],
   [
-   "plantationnaturals.shop",
+   "thealkalinegoddess.com",
    "no email found"
   ],
   [
@@ -265,23 +210,11 @@
    "no email found"
   ],
   [
+   "plantationnaturals.shop",
+   "no email found"
+  ],
+  [
    "kaidohouse.com",
-   "no email found"
-  ],
-  [
-   "trilogenseeds.com",
-   "no email found"
-  ],
-  [
-   "trilogeneseed.com",
-   "no email found"
-  ],
-  [
-   "trilodnaseeds.com",
-   "no email found"
-  ],
-  [
-   "stickiiclub.com",
    "no email found"
   ],
   [
@@ -289,11 +222,19 @@
    "no email found"
   ],
   [
-   "simplygilded.com",
+   "stickiiclub.com",
    "no email found"
   ],
   [
    "lblyxir.com",
+   "no email found"
+  ],
+  [
+   "littlecraftplace.com",
+   "no email found"
+  ],
+  [
+   "simplygilded.com",
    "no email found"
   ],
   [
@@ -309,15 +250,19 @@
    "no email found"
   ],
   [
-   "littlecraftplace.com",
-   "no email found"
-  ],
-  [
    "thepapermouse.com",
    "no email found"
   ],
   [
+   "trilodnaseeds.com",
+   "no email found"
+  ],
+  [
    "leanintree.com",
+   "no email found"
+  ],
+  [
+   "trilogenseeds.com",
    "no email found"
   ],
   [
@@ -329,11 +274,15 @@
    "no email found"
   ],
   [
-   "gracemercantile.com",
+   "laurelmercantile.com",
    "no email found"
   ],
   [
-   "laurelmercantile.com",
+   "trilogeneseed.com",
+   "no email found"
+  ],
+  [
+   "gracemercantile.com",
    "no email found"
   ],
   [
@@ -341,11 +290,7 @@
    "no email found"
   ],
   [
-   "department56.com",
-   "no email found"
-  ],
-  [
-   "elefair.io",
+   "willowandwatch.com",
    "no email found"
   ],
   [
@@ -353,15 +298,7 @@
    "no email found"
   ],
   [
-   "facebeautylabs.com",
-   "no email found"
-  ],
-  [
-   "wellingtonfragrance.com",
-   "no email found"
-  ],
-  [
-   "willowandwatch.com",
+   "elefair.io",
    "no email found"
   ],
   [
@@ -369,11 +306,15 @@
    "no email found"
   ],
   [
-   "shop.simon.com",
+   "wellingtonfragrance.com",
    "no email found"
   ],
   [
-   "aromory.com",
+   "facebeautylabs.com",
+   "no email found"
+  ],
+  [
+   "shop.simon.com",
    "no email found"
   ],
   [
@@ -381,7 +322,7 @@
    "no email found"
   ],
   [
-   "betseyjohnson.com",
+   "aromory.com",
    "no email found"
   ],
   [
@@ -390,6 +331,10 @@
   ],
   [
    "maisonraksha.com",
+   "no email found"
+  ],
+  [
+   "betseyjohnson.com",
    "no email found"
   ],
   [
@@ -405,11 +350,11 @@
    "no email found"
   ],
   [
-   "bristolbarberbeauty.com",
+   "department56.com",
    "no email found"
   ],
   [
-   "shop.thewhyfiles.com",
+   "bristolbarberbeauty.com",
    "no email found"
   ],
   [
@@ -417,19 +362,19 @@
    "no email found"
   ],
   [
-   "trophybucksofiowa.com",
-   "no email found"
-  ],
-  [
    "anodyneshoes.com",
    "no email found"
   ],
   [
-   "harrys-shoes.com",
+   "trophybucksofiowa.com",
    "no email found"
   ],
   [
-   "us.ocun.com",
+   "shop.thewhyfiles.com",
+   "no email found"
+  ],
+  [
+   "jefferspet.com",
    "no email found"
   ],
   [
@@ -437,7 +382,7 @@
    "no email found"
   ],
   [
-   "jefferspet.com",
+   "us.ocun.com",
    "no email found"
   ],
   [
@@ -461,15 +406,7 @@
    "no email found"
   ],
   [
-   "fleursona.com",
-   "no email found"
-  ],
-  [
    "shop.artbylabrada.com",
-   "no email found"
-  ],
-  [
-   "snarkazm.com",
    "no email found"
   ],
   [
@@ -477,7 +414,19 @@
    "no email found"
   ],
   [
+   "fleursona.com",
+   "no email found"
+  ],
+  [
+   "harrys-shoes.com",
+   "no email found"
+  ],
+  [
    "budapow.com",
+   "no email found"
+  ],
+  [
+   "snarkazm.com",
    "no email found"
   ],
   [
@@ -493,5 +442,5 @@
    "no email found"
   ]
  ],
- "queue_total": 16
+ "queue_total": 4
 }
