@@ -1,5 +1,68 @@
 [
  {
+  "name": "A7X World : The Black Market",
+  "site": "https://a7xworld.com/",
+  "email": "support@a7xworld.com",
+  "category": "shopify store",
+  "city": "CA"
+ },
+ {
+  "name": "Minecraftshop",
+  "site": "https://minecraftshop.com/",
+  "email": "gpsr@sindenventures.com",
+  "category": "shopify store",
+  "city": ""
+ },
+ {
+  "name": "My Cup of Hue",
+  "site": "https://mycupofhue.studio/",
+  "email": "info@mycupofhue.studio",
+  "category": "shopify store",
+  "city": ""
+ },
+ {
+  "name": "My Pet Chicken",
+  "site": "https://mypetchicken.com/",
+  "email": "flockcare@mypetchicken.com",
+  "category": "shopify store",
+  "city": ""
+ },
+ {
+  "name": "Shop Us",
+  "site": "https://shop-us.kurzgesagt.org/",
+  "email": "kurzgesagt@dftba.com",
+  "category": "shopify store",
+  "city": ""
+ },
+ {
+  "name": "NATF Clothing",
+  "site": "https://natfclothing.com/",
+  "email": "natf.clothing@gmail.com",
+  "category": "shopify store",
+  "city": ""
+ },
+ {
+  "name": "Animapeptides",
+  "site": "https://animapeptides.com/",
+  "email": "hello@animapeptides.com",
+  "category": "woocommerce store",
+  "city": "CA"
+ },
+ {
+  "name": "Avalore Jewelry",
+  "site": "https://avalore-jewelry.com/",
+  "email": "support@avalore-jewelry.com",
+  "category": "shopify store",
+  "city": ""
+ },
+ {
+  "name": "Icanpublishing",
+  "site": "https://icanpublishing.com/",
+  "email": "admin@icanpublishing.com",
+  "category": "woocommerce store",
+  "city": ""
+ },
+ {
   "name": "Cosm",
   "site": "https://shop.cosm.org/",
   "email": "support@cosm.org",

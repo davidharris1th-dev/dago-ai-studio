@@ -1,35 +1,10 @@
 {
- "harvested_utc": "2026-12-06T19:55:57.096312+00:00",
+ "harvested_utc": "2026-12-09T11:46:04.191981+00:00",
  "sources": [
   {
    "url": "https://www.eachspy.com/woocommerce/stores/",
    "platform": "woocommerce",
    "us_rows": 2
-  },
-  {
-   "url": "https://www.eachspy.com/shopify/holiday-decor-stores/",
-   "platform": "shopify",
-   "us_rows": 5
-  },
-  {
-   "url": "https://www.eachspy.com/shopify/plants-stores/",
-   "platform": "shopify",
-   "us_rows": 12
-  },
-  {
-   "url": "https://www.eachspy.com/shopify/candles-stores/",
-   "platform": "shopify",
-   "us_rows": 8
-  },
-  {
-   "url": "https://www.eachspy.com/shopify/home-decor-stores/",
-   "platform": "shopify",
-   "us_rows": 7
-  },
-  {
-   "url": "https://www.eachspy.com/shopify/pillows-stores/",
-   "platform": "shopify",
-   "us_rows": 5
   },
   {
    "url": "https://www.eachspy.com/shopify/blankets-stores/",
@@ -39,7 +14,7 @@
   {
    "url": "https://www.eachspy.com/shopify/wall-art-stores/",
    "platform": "shopify",
-   "us_rows": 2
+   "us_rows": 4
   },
   {
    "url": "https://www.eachspy.com/shopify/posters-stores/",
@@ -50,143 +25,151 @@
    "url": "https://www.eachspy.com/shopify/string-lights-stores/",
    "platform": "shopify",
    "us_rows": 6
+  },
+  {
+   "url": "https://www.eachspy.com/shopify/holiday-decor-stores/",
+   "platform": "shopify",
+   "us_rows": 5
+  },
+  {
+   "url": "https://www.eachspy.com/shopify/plants-stores/",
+   "platform": "shopify",
+   "us_rows": 11
+  },
+  {
+   "url": "https://www.eachspy.com/shopify/soap-stores/",
+   "platform": "shopify",
+   "us_rows": 5
+  },
+  {
+   "url": "https://www.eachspy.com/shopify/stickers-stores/",
+   "platform": "shopify",
+   "us_rows": 8
+  },
+  {
+   "url": "https://www.eachspy.com/shopify/greeting-cards-stores/",
+   "platform": "shopify",
+   "us_rows": 6
+  },
+  {
+   "url": "https://www.eachspy.com/shopify/bedding-stores/",
+   "platform": "shopify",
+   "us_rows": 1
+  },
+  {
+   "url": "https://www.eachspy.com/shopify/essential-oils-stores/",
+   "platform": "shopify",
+   "us_rows": 6
+  },
+  {
+   "url": "https://www.eachspy.com/shopify/perfume-stores/",
+   "platform": "shopify",
+   "us_rows": 2
+  },
+  {
+   "url": "https://www.eachspy.com/shopify/jewelry-stores/",
+   "platform": "shopify",
+   "us_rows": 8
+  },
+  {
+   "url": "https://www.eachspy.com/shopify/hats-stores/",
+   "platform": "shopify",
+   "us_rows": 5
+  },
+  {
+   "url": "https://www.eachspy.com/shopify/shoes-stores/",
+   "platform": "shopify",
+   "us_rows": 4
+  },
+  {
+   "url": "https://www.eachspy.com/shopify/pet-supplies-stores/",
+   "platform": "shopify",
+   "us_rows": 2
+  },
+  {
+   "url": "https://www.eachspy.com/shopify/candles-stores/",
+   "platform": "shopify",
+   "us_rows": 6
+  },
+  {
+   "url": "https://www.eachspy.com/shopify/home-decor-stores/",
+   "platform": "shopify",
+   "us_rows": 6
+  },
+  {
+   "url": "https://www.eachspy.com/shopify/pillows-stores/",
+   "platform": "shopify",
+   "us_rows": 5
   }
  ],
  "new_leads": [
   {
-   "name": "CoSM Shop",
-   "site": "https://shop.cosm.org/",
-   "email": "support@cosm.org",
+   "name": "A7X World : The Black Market",
+   "site": "https://a7xworld.com/",
+   "email": "support@a7xworld.com",
+   "category": "shopify store",
+   "city": "CA"
+  },
+  {
+   "name": "Minecraftshop",
+   "site": "https://minecraftshop.com/",
+   "email": "gpsr@sindenventures.com",
    "category": "shopify store",
    "city": ""
   },
   {
-   "name": "American Carnival Mart",
-   "site": "https://funcarnival.com/",
-   "email": "info@funcarnival.com",
+   "name": "My Cup of Hue",
+   "site": "https://mycupofhue.studio/",
+   "email": "info@mycupofhue.studio",
    "category": "shopify store",
    "city": ""
   },
   {
-   "name": "South's Largest Christmas Shopping Village \u2013 Christmas Place",
-   "site": "https://christmasplace.com/",
-   "email": "santa@christmasplace.com",
+   "name": "My Pet Chicken",
+   "site": "https://mypetchicken.com/",
+   "email": "flockcare@mypetchicken.com",
    "category": "shopify store",
    "city": ""
   },
   {
-   "name": "LiveAquaria | Quality Aquarium Fish, Supplies & Equipment",
-   "site": "https://liveaquaria.com/",
-   "email": "customerservice@liveaquariastore.com",
+   "name": "Shop Us",
+   "site": "https://shop-us.kurzgesagt.org/",
+   "email": "kurzgesagt@dftba.com",
    "category": "shopify store",
    "city": ""
   },
   {
-   "name": "Fruiting, Rare & Tropical Plants for Sale at \u2026",
-   "site": "https://logees.com/",
-   "email": "info@logees.com",
+   "name": "NATF Clothing",
+   "site": "https://natfclothing.com/",
+   "email": "natf.clothing@gmail.com",
    "category": "shopify store",
    "city": ""
   },
   {
-   "name": "Houseplant Fertilizer & Plant Food | Houseplant Harmony",
-   "site": "https://houseplantharmony.shop/",
-   "email": "hello@houseplantharmony.shop",
+   "name": "Animapeptides",
+   "site": "https://animapeptides.com/",
+   "email": "hello@animapeptides.com",
+   "category": "woocommerce store",
+   "city": "CA"
+  },
+  {
+   "name": "Avalore Jewelry",
+   "site": "https://avalore-jewelry.com/",
+   "email": "support@avalore-jewelry.com",
    "category": "shopify store",
+   "city": ""
+  },
+  {
+   "name": "Icanpublishing",
+   "site": "https://icanpublishing.com/",
+   "email": "admin@icanpublishing.com",
+   "category": "woocommerce store",
    "city": ""
   }
  ],
  "dropped": [
   [
-   "atmosfx.com",
-   "no email found"
-  ],
-  [
-   "department56.com",
-   "no email found"
-  ],
-  [
-   "heirloomroses.com",
-   "no email found"
-  ],
-  [
-   "ajdesignllc.com",
-   "no email found"
-  ],
-  [
-   "sdmarketplace.us",
-   "no email found"
-  ],
-  [
-   "trilogeneseed.com",
-   "no email found"
-  ],
-  [
-   "trilodnaseeds.com",
-   "no email found"
-  ],
-  [
-   "trilogenelab.com",
-   "no email found"
-  ],
-  [
-   "trilogenseeds.com",
-   "no email found"
-  ],
-  [
-   "minecraftshop.com",
-   "no email found"
-  ],
-  [
-   "scentsplit.com",
-   "no email found"
-  ],
-  [
-   "laurelmercantile.com",
-   "no email found"
-  ],
-  [
-   "triloseeds.com",
-   "no email found"
-  ],
-  [
-   "thesatanictemple.com",
-   "no email found"
-  ],
-  [
-   "triloseed.com",
-   "no email found"
-  ],
-  [
-   "amazeumstore.org",
-   "no email found"
-  ],
-  [
-   "payneforward.com",
-   "no email found"
-  ],
-  [
-   "soapyfluff.com",
-   "no email found"
-  ],
-  [
-   "lkloset.com",
-   "no email found"
-  ],
-  [
-   "zulily.com",
-   "no email found"
-  ],
-  [
-   "maisonmariemargaux.com",
-   "no email found"
-  ],
-  [
-   "litfarms.com",
-   "no email found"
-  ],
-  [
-   "dailyusedly.com",
+   "shop.cinemark.com",
    "no email found"
   ],
   [
@@ -194,51 +177,11 @@
    "no email found"
   ],
   [
-   "redhen.org",
-   "no email found"
-  ],
-  [
-   "oakandlace.com",
-   "no email found"
-  ],
-  [
-   "casafebuspuertorico.com",
-   "no email found"
-  ],
-  [
-   "shop.hbomax.com",
-   "no email found"
-  ],
-  [
-   "shop.cinemark.com",
+   "vivacarpetsandhome.com",
    "no email found"
   ],
   [
    "merchandise.ford.com",
-   "no email found"
-  ],
-  [
-   "a7xworld.com",
-   "no email found"
-  ],
-  [
-   "mypetchicken.com",
-   "no email found"
-  ],
-  [
-   "mycupofhue.studio",
-   "no email found"
-  ],
-  [
-   "trilogenseeds.co",
-   "no email found"
-  ],
-  [
-   "shop-us.kurzgesagt.org",
-   "no email found"
-  ],
-  [
-   "mondoshop.com",
    "no email found"
   ],
   [
@@ -250,15 +193,7 @@
    "no email found"
   ],
   [
-   "arehouse-lighting.com",
-   "no email found"
-  ],
-  [
-   "pabstblueribbon.com",
-   "no email found"
-  ],
-  [
-   "outdoorsolaroutlet.com",
+   "mondoshop.com",
    "no email found"
   ],
   [
@@ -266,7 +201,19 @@
    "no email found"
   ],
   [
+   "outdoorsolaroutlet.com",
+   "no email found"
+  ],
+  [
+   "pabstblueribbon.com",
+   "no email found"
+  ],
+  [
    "infinityx1.com",
+   "no email found"
+  ],
+  [
+   "taverns-to-go.com",
    "no email found"
   ],
   [
@@ -278,13 +225,273 @@
    "no email found"
   ],
   [
+   "atmosfx.com",
+   "no email found"
+  ],
+  [
+   "heirloomroses.com",
+   "no email found"
+  ],
+  [
+   "buceplant.com",
+   "no email found"
+  ],
+  [
+   "tmbs.shop",
+   "no email found"
+  ],
+  [
+   "ajdesignllc.com",
+   "no email found"
+  ],
+  [
+   "thealkalinegoddess.com",
+   "no email found"
+  ],
+  [
+   "cypressapothecary.com",
+   "no email found"
+  ],
+  [
+   "houseofparterre.com",
+   "no email found"
+  ],
+  [
+   "plantationnaturals.shop",
+   "no email found"
+  ],
+  [
+   "soapyfluff.com",
+   "no email found"
+  ],
+  [
+   "kaidohouse.com",
+   "no email found"
+  ],
+  [
+   "trilogenseeds.com",
+   "no email found"
+  ],
+  [
+   "trilogeneseed.com",
+   "no email found"
+  ],
+  [
+   "trilodnaseeds.com",
+   "no email found"
+  ],
+  [
+   "stickiiclub.com",
+   "no email found"
+  ],
+  [
+   "mandudeco.com",
+   "no email found"
+  ],
+  [
+   "simplygilded.com",
+   "no email found"
+  ],
+  [
+   "lblyxir.com",
+   "no email found"
+  ],
+  [
+   "trippydraws.com",
+   "no email found"
+  ],
+  [
+   "spookylakes.com",
+   "no email found"
+  ],
+  [
+   "explodingkittens.com",
+   "no email found"
+  ],
+  [
+   "littlecraftplace.com",
+   "no email found"
+  ],
+  [
+   "thepapermouse.com",
+   "no email found"
+  ],
+  [
+   "leanintree.com",
+   "no email found"
+  ],
+  [
+   "theartofpants.com",
+   "no email found"
+  ],
+  [
+   "emandfriends.com",
+   "no email found"
+  ],
+  [
+   "gracemercantile.com",
+   "no email found"
+  ],
+  [
+   "laurelmercantile.com",
+   "no email found"
+  ],
+  [
+   "pipingrock.com",
+   "no email found"
+  ],
+  [
+   "department56.com",
+   "no email found"
+  ],
+  [
+   "elefair.io",
+   "no email found"
+  ],
+  [
+   "luxcutdesigns.com",
+   "no email found"
+  ],
+  [
+   "facebeautylabs.com",
+   "no email found"
+  ],
+  [
+   "wellingtonfragrance.com",
+   "no email found"
+  ],
+  [
+   "willowandwatch.com",
+   "no email found"
+  ],
+  [
+   "scentsplit.com",
+   "no email found"
+  ],
+  [
+   "shop.simon.com",
+   "no email found"
+  ],
+  [
+   "aromory.com",
+   "no email found"
+  ],
+  [
+   "store.oliviarodrigo.com",
+   "no email found"
+  ],
+  [
+   "betseyjohnson.com",
+   "no email found"
+  ],
+  [
+   "katelynmariejewelry.com",
+   "no email found"
+  ],
+  [
+   "maisonraksha.com",
+   "no email found"
+  ],
+  [
+   "de.goldenbirdjewels.com",
+   "no email found"
+  ],
+  [
+   "lumosjewelry.com",
+   "no email found"
+  ],
+  [
+   "kith.com",
+   "no email found"
+  ],
+  [
+   "bristolbarberbeauty.com",
+   "no email found"
+  ],
+  [
+   "shop.thewhyfiles.com",
+   "no email found"
+  ],
+  [
+   "podunkplace.com",
+   "no email found"
+  ],
+  [
+   "trophybucksofiowa.com",
+   "no email found"
+  ],
+  [
+   "anodyneshoes.com",
+   "no email found"
+  ],
+  [
+   "harrys-shoes.com",
+   "no email found"
+  ],
+  [
+   "us.ocun.com",
+   "no email found"
+  ],
+  [
+   "buguno.com",
+   "no email found"
+  ],
+  [
+   "jefferspet.com",
+   "no email found"
+  ],
+  [
+   "thesatanictemple.com",
+   "no email found"
+  ],
+  [
+   "lkloset.com",
+   "no email found"
+  ],
+  [
+   "zulily.com",
+   "no email found"
+  ],
+  [
+   "thecozyhomecandle.com",
+   "no email found"
+  ],
+  [
+   "litfarms.com",
+   "no email found"
+  ],
+  [
+   "fleursona.com",
+   "no email found"
+  ],
+  [
+   "shop.artbylabrada.com",
+   "no email found"
+  ],
+  [
+   "snarkazm.com",
+   "no email found"
+  ],
+  [
+   "casafebuspuertorico.com",
+   "no email found"
+  ],
+  [
+   "budapow.com",
+   "no email found"
+  ],
+  [
+   "oakandlace.com",
+   "no email found"
+  ],
+  [
    "duttonbrown.live",
    "MX dead"
   ],
   [
-   "dawnsouthart.com",
+   "trilogenelab.com",
    "no email found"
   ]
  ],
- "queue_total": 7
+ "queue_total": 16
 }
