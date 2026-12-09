@@ -1,7 +1,9 @@
 name: Auto Reply Agent
 on:
-  schedule:
-    - cron: "0 * * * *"  # hourly; script filters leads by recipient-local 9:00-11:30 AM weekday window
+    # KILL SWITCH ACTIVE: schedule removed at operator request.
+    # Bots run ONLY when someone clicks "Run workflow".
+    # To restore full automation, un-comment these lines:
+    # schedule:
   workflow_dispatch:
 
 permissions:
